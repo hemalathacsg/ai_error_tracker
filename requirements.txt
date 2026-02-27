@@ -1,0 +1,52 @@
+# CAD Error Extraction - Dependencies
+
+# PPTX Processing
+python-pptx
+
+# Image Processing
+opencv-python
+Pillow
+numpy
+
+# PDF Processing (optional / future use)
+pdf2image
+
+# Excel / Data Handling
+pandas
+openpyxl
+
+# API Clients / LLMs
+openai
+anthropic
+google-generativeai
+ollama
+
+# Configuration
+pyyaml
+python-dotenv
+
+# Data Validation
+pydantic
+
+# Retry Logic
+tenacity
+
+# Logging
+loguru
+PyYAML
+scikit-image
+easyocr
+llama-cpp-python
+openpyxl
+requests
+
+# Note: For EasyOCR, first install PyTorch:
+# CPU only:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# GPU (CUDA 11.8):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# For Tesseract, install system package:
+# Ubuntu/Debian: sudo apt-get install tesseract-ocr
+# macOS: brew install tesseract
+# Windows: Download installer from https://github.com/UB-Mannheim/tesseract/wiki

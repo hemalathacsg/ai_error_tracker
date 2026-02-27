@@ -1,0 +1,11 @@
+{
+  "total_candidates": 20,
+  "vlm_candidates": 11,
+  "skipped_candidates": 9,
+  "merged_candidates": 0,
+  "vlm_percentage": 55.0,
+  "candidates_with_text": 17,
+  "text_percentage": 85.0,
+  "avg_quality_score": 43.78,
+  "avg_marks_per_cluster": 4.35
+}

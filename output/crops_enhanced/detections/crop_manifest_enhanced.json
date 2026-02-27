@@ -1,0 +1,7579 @@
+{
+  "slide_002_red_001": {
+    "crop_id": "slide_002_red_001",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_001.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_001",
+    "mark_type": "red",
+    "original_bbox": [
+      199,
+      877,
+      141,
+      86
+    ],
+    "crop_bbox": [
+      0,
+      625,
+      528,
+      1063
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 23.207664718524263,
+    "quality_metrics": {
+      "overall_score": 23.21,
+      "white_space_ratio": 0.751,
+      "white_space_score": 0.249,
+      "content_density": 0.113,
+      "text_present": false,
+      "text_confidence": 0.0,
+      "contrast": 0.646,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Its chopping",
+        "confidence": 0.982403393414896
+      },
+      {
+        "text": "edge, dim not req",
+        "confidence": 0.7018567224376319
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999489184017407
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_002": {
+    "crop_id": "slide_002_red_002",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_002.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_002",
+    "mark_type": "red",
+    "original_bbox": [
+      1777,
+      702,
+      124,
+      76
+    ],
+    "crop_bbox": [
+      1589,
+      422,
+      2103,
+      1090
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.19642408487891,
+    "quality_metrics": {
+      "overall_score": 45.2,
+      "white_space_ratio": 0.825,
+      "white_space_score": 0.175,
+      "content_density": 0.147,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.563,
+      "sharpness": 0.472
+    },
+    "text_detected": [
+      {
+        "text": "20 0",
+        "confidence": 0.7010127305984497
+      },
+      {
+        "text": "DW",
+        "confidence": 0.9998843510064617
+      },
+      {
+        "text": "10",
+        "confidence": 0.5806964450733249
+      },
+      {
+        "text": "KOQ",
+        "confidence": 0.5601358558527556
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_003": {
+    "crop_id": "slide_002_red_003",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_003.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_003",
+    "mark_type": "red",
+    "original_bbox": [
+      1351,
+      696,
+      27,
+      25
+    ],
+    "crop_bbox": [
+      972,
+      510,
+      1606,
+      1080
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.86842152751553,
+    "quality_metrics": {
+      "overall_score": 47.87,
+      "white_space_ratio": 0.797,
+      "white_space_score": 0.203,
+      "content_density": 0.184,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.609,
+      "sharpness": 0.534
+    },
+    "text_detected": [
+      {
+        "text": "R !0",
+        "confidence": 0.7345147868425447
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999694826547056
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.711712658405304
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998504051651418
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999868502085879
+      },
+      {
+        "text": "3",
+        "confidence": 0.6140119163160875
+      },
+      {
+        "text": "3",
+        "confidence": 0.8845280688261745
+      },
+      {
+        "text": "5.D",
+        "confidence": 0.4103238410825422
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_004": {
+    "crop_id": "slide_002_red_004",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_004.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_004",
+    "mark_type": "red",
+    "original_bbox": [
+      1304,
+      694,
+      32,
+      42
+    ],
+    "crop_bbox": [
+      973,
+      510,
+      1605,
+      1005
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.49752424553011,
+    "quality_metrics": {
+      "overall_score": 44.5,
+      "white_space_ratio": 0.827,
+      "white_space_score": 0.173,
+      "content_density": 0.145,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.534,
+      "sharpness": 0.443
+    },
+    "text_detected": [
+      {
+        "text": "R !0",
+        "confidence": 0.7298517008166668
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999163168295269
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.6766029000282288
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999033808708191
+      },
+      {
+        "text": "5.0",
+        "confidence": 0.5525436830115463
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "2",
+        "confidence": 0.7421945139309152
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_005": {
+    "crop_id": "slide_002_red_005",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_005.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_005",
+    "mark_type": "red",
+    "original_bbox": [
+      1410,
+      687,
+      123,
+      76
+    ],
+    "crop_bbox": [
+      1197,
+      511,
+      1634,
+      1083
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 46.68565275599737,
+    "quality_metrics": {
+      "overall_score": 46.69,
+      "white_space_ratio": 0.831,
+      "white_space_score": 0.169,
+      "content_density": 0.215,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.563,
+      "sharpness": 0.899
+    },
+    "text_detected": [
+      {
+        "text": "R",
+        "confidence": 0.9999399194205125
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.8785526752471924
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999777465365097
+      },
+      {
+        "text": "2",
+        "confidence": 0.7573121124792728
+      },
+      {
+        "text": "3",
+        "confidence": 0.8808581925777617
+      },
+      {
+        "text": "8",
+        "confidence": 0.43823034817455664
+      },
+      {
+        "text": "5.0",
+        "confidence": 0.6566358524180779
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_006": {
+    "crop_id": "slide_002_red_006",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_006.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_006",
+    "mark_type": "red",
+    "original_bbox": [
+      1247,
+      687,
+      63,
+      41
+    ],
+    "crop_bbox": [
+      972,
+      511,
+      1606,
+      1013
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.50806411334864,
+    "quality_metrics": {
+      "overall_score": 44.51,
+      "white_space_ratio": 0.828,
+      "white_space_score": 0.172,
+      "content_density": 0.146,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.534,
+      "sharpness": 0.435
+    },
+    "text_detected": [
+      {
+        "text": "R !0",
+        "confidence": 0.683417767475903
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999674561287328
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.7558922171592712
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998283982276917
+      },
+      {
+        "text": "5.0",
+        "confidence": 0.7416818128124156
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "8",
+        "confidence": 0.699649667112002
+      },
+      {
+        "text": "8",
+        "confidence": 0.44521728280941275
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_007": {
+    "crop_id": "slide_002_red_007",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_007.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_007",
+    "mark_type": "red",
+    "original_bbox": [
+      1047,
+      687,
+      195,
+      87
+    ],
+    "crop_bbox": [
+      945,
+      387,
+      1513,
+      1011
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.26052595390175,
+    "quality_metrics": {
+      "overall_score": 47.26,
+      "white_space_ratio": 0.799,
+      "white_space_score": 0.201,
+      "content_density": 0.184,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.582,
+      "sharpness": 0.521
+    },
+    "text_detected": [
+      {
+        "text": "20.0",
+        "confidence": 0.8598184217659057
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.683417767475903
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999674561287328
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.7558922171592712
+      },
+      {
+        "text": "5.0",
+        "confidence": 0.7187721711044106
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998283982276917
+      },
+      {
+        "text": "8",
+        "confidence": 0.5533428725536318
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_008": {
+    "crop_id": "slide_002_red_008",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_008.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_008",
+    "mark_type": "red",
+    "original_bbox": [
+      72,
+      626,
+      684,
+      218
+    ],
+    "crop_bbox": [
+      0,
+      526,
+      856,
+      1043
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 41.05616837134904,
+    "quality_metrics": {
+      "overall_score": 41.06,
+      "white_space_ratio": 0.867,
+      "white_space_score": 0.133,
+      "content_density": 0.092,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.488,
+      "sharpness": 0.55
+    },
+    "text_detected": [
+      {
+        "text": "Its chopping",
+        "confidence": 0.9999919987989304
+      },
+      {
+        "text": "edge, dim not req",
+        "confidence": 0.9744732048731151
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999764821395298
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_009": {
+    "crop_id": "slide_002_red_009",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_009.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_009",
+    "mark_type": "red",
+    "original_bbox": [
+      836,
+      588,
+      53,
+      10
+    ],
+    "crop_bbox": [
+      564,
+      384,
+      1199,
+      826
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.23973937008989,
+    "quality_metrics": {
+      "overall_score": 44.24,
+      "white_space_ratio": 0.829,
+      "white_space_score": 0.171,
+      "content_density": 0.152,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.515,
+      "sharpness": 0.428
+    },
+    "text_detected": [
+      {
+        "text": "20.0",
+        "confidence": 0.9933298230171204
+      },
+      {
+        "text": "RFF",
+        "confidence": 0.9026936157217054
+      },
+      {
+        "text": "2.5",
+        "confidence": 0.44669168066200937
+      },
+      {
+        "text": "CONTAC",
+        "confidence": 0.9995653338907899
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_010": {
+    "crop_id": "slide_002_red_010",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_010.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_010",
+    "mark_type": "red",
+    "original_bbox": [
+      765,
+      587,
+      26,
+      21
+    ],
+    "crop_bbox": [
+      563,
+      422,
+      923,
+      857
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.77884197216239,
+    "quality_metrics": {
+      "overall_score": 44.78,
+      "white_space_ratio": 0.811,
+      "white_space_score": 0.189,
+      "content_density": 0.18,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.481,
+      "sharpness": 0.653
+    },
+    "text_detected": [
+      {
+        "text": "RFF",
+        "confidence": 0.9980905428377966
+      },
+      {
+        "text": "24.5",
+        "confidence": 0.4408148527145386
+      },
+      {
+        "text": "X",
+        "confidence": 0.6462125708284852
+      },
+      {
+        "text": "CONTAC",
+        "confidence": 0.9799831219949786
+      },
+      {
+        "text": "SURFA",
+        "confidence": 0.9240233285731186
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_011": {
+    "crop_id": "slide_002_red_011",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_011.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_011",
+    "mark_type": "red",
+    "original_bbox": [
+      806,
+      583,
+      43,
+      41
+    ],
+    "crop_bbox": [
+      562,
+      354,
+      1198,
+      855
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.20215117859584,
+    "quality_metrics": {
+      "overall_score": 45.2,
+      "white_space_ratio": 0.819,
+      "white_space_score": 0.181,
+      "content_density": 0.16,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.538,
+      "sharpness": 0.403
+    },
+    "text_detected": [
+      {
+        "text": "60",
+        "confidence": 0.8946168112774339
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.5612673646335484
+      },
+      {
+        "text": "RFF",
+        "confidence": 0.9926336712380306
+      },
+      {
+        "text": "25",
+        "confidence": 0.9535653028364143
+      },
+      {
+        "text": "X",
+        "confidence": 0.6120335707091726
+      },
+      {
+        "text": "U",
+        "confidence": 0.5342484275402946
+      },
+      {
+        "text": "CONTAC",
+        "confidence": 0.9968792047056823
+      },
+      {
+        "text": "SURFAC",
+        "confidence": 0.9063427864141637
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_012": {
+    "crop_id": "slide_002_red_012",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_012.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_012",
+    "mark_type": "red",
+    "original_bbox": [
+      1109,
+      511,
+      14,
+      25
+    ],
+    "crop_bbox": [
+      920,
+      164,
+      1453,
+      854
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "medium",
+    "quality_score": 46.8333801416463,
+    "quality_metrics": {
+      "overall_score": 46.83,
+      "white_space_ratio": 0.8,
+      "white_space_score": 0.2,
+      "content_density": 0.175,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.574,
+      "sharpness": 0.644
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9995805839950714
+      },
+      {
+        "text": "5 43",
+        "confidence": 0.7112845778465271
+      },
+      {
+        "text": "Kk",
+        "confidence": 0.8487292950818077
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.9536120891571045
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.683417767475903
+      },
+      {
+        "text": "R",
+        "confidence": 0.999934435965443
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998283982276917
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_013": {
+    "crop_id": "slide_002_red_013",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_013.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_013",
+    "mark_type": "red",
+    "original_bbox": [
+      1083,
+      508,
+      27,
+      35
+    ],
+    "crop_bbox": [
+      880,
+      163,
+      1453,
+      853
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.741634327275534,
+    "quality_metrics": {
+      "overall_score": 47.74,
+      "white_space_ratio": 0.791,
+      "white_space_score": 0.209,
+      "content_density": 0.19,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.586,
+      "sharpness": 0.674
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.999735951423645
+      },
+      {
+        "text": "5 43",
+        "confidence": 0.732181966304779
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.6152683443975515
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.7019165737285503
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999705555222285
+      },
+      {
+        "text": "9",
+        "confidence": 0.5268615768868337
+      },
+      {
+        "text": "U",
+        "confidence": 0.4022260922467922
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998504051651418
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_014": {
+    "crop_id": "slide_002_red_014",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_014.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_014",
+    "mark_type": "red",
+    "original_bbox": [
+      1125,
+      498,
+      32,
+      53
+    ],
+    "crop_bbox": [
+      929,
+      163,
+      1513,
+      853
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 48.27358626295566,
+    "quality_metrics": {
+      "overall_score": 48.27,
+      "white_space_ratio": 0.782,
+      "white_space_score": 0.218,
+      "content_density": 0.193,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.594,
+      "sharpness": 0.721
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9998737573623657
+      },
+      {
+        "text": "543",
+        "confidence": 0.8798812627792358
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.6390137879923911
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.7345147868425447
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999302637814402
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.711712658405304
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9150311324691005
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_015": {
+    "crop_id": "slide_002_red_015",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_015.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_015",
+    "mark_type": "red",
+    "original_bbox": [
+      1149,
+      491,
+      27,
+      52
+    ],
+    "crop_bbox": [
+      929,
+      164,
+      1513,
+      854
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 48.25621951755949,
+    "quality_metrics": {
+      "overall_score": 48.26,
+      "white_space_ratio": 0.782,
+      "white_space_score": 0.218,
+      "content_density": 0.194,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.594,
+      "sharpness": 0.724
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9845593405895113
+      },
+      {
+        "text": "543",
+        "confidence": 0.8724701070448058
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.8598184217659057
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.683417767475903
+      },
+      {
+        "text": "R",
+        "confidence": 0.999934435965443
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.7558922171592712
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998283982276917
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_016": {
+    "crop_id": "slide_002_red_016",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_016.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_016",
+    "mark_type": "red",
+    "original_bbox": [
+      1856,
+      480,
+      28,
+      33
+    ],
+    "crop_bbox": [
+      1590,
+      192,
+      2334,
+      861
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 42.85853903902175,
+    "quality_metrics": {
+      "overall_score": 42.86,
+      "white_space_ratio": 0.742,
+      "white_space_score": 0.258,
+      "content_density": 0.184,
+      "text_present": true,
+      "text_confidence": 0.65,
+      "contrast": 0.713,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "BO_",
+        "confidence": 0.9526385679478422
+      },
+      {
+        "text": "start not req here",
+        "confidence": 0.865940373714822
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999838156485313
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.8319083452224731
+      },
+      {
+        "text": "DW",
+        "confidence": 0.959039992262109
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_017": {
+    "crop_id": "slide_002_red_017",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_017.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_017",
+    "mark_type": "red",
+    "original_bbox": [
+      1789,
+      475,
+      28,
+      39
+    ],
+    "crop_bbox": [
+      1591,
+      195,
+      1995,
+      862
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 36.373509877312785,
+    "quality_metrics": {
+      "overall_score": 36.37,
+      "white_space_ratio": 0.833,
+      "white_space_score": 0.167,
+      "content_density": 0.129,
+      "text_present": true,
+      "text_confidence": 0.65,
+      "contrast": 0.594,
+      "sharpness": 0.521
+    },
+    "text_detected": [
+      {
+        "text": "BO",
+        "confidence": 0.8894856139225994
+      },
+      {
+        "text": "XX",
+        "confidence": 0.7498077650569038
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.4047111735504778
+      },
+      {
+        "text": "DW",
+        "confidence": 0.9997587599627273
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_018": {
+    "crop_id": "slide_002_red_018",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_018.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_018",
+    "mark_type": "red",
+    "original_bbox": [
+      1818,
+      464,
+      38,
+      49
+    ],
+    "crop_bbox": [
+      1590,
+      200,
+      2306,
+      861
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 43.64632932019079,
+    "quality_metrics": {
+      "overall_score": 43.65,
+      "white_space_ratio": 0.73,
+      "white_space_score": 0.27,
+      "content_density": 0.189,
+      "text_present": true,
+      "text_confidence": 0.65,
+      "contrast": 0.729,
+      "sharpness": 0.988
+    },
+    "text_detected": [
+      {
+        "text": "start not req her",
+        "confidence": 0.6525358159618654
+      },
+      {
+        "text": "X",
+        "confidence": 0.9700020582253934
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.8319083452224731
+      },
+      {
+        "text": "DW",
+        "confidence": 0.9998835080981493
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_019": {
+    "crop_id": "slide_002_red_019",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_019.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_019",
+    "mark_type": "red",
+    "original_bbox": [
+      1894,
+      462,
+      28,
+      51
+    ],
+    "crop_bbox": [
+      1590,
+      143,
+      2344,
+      861
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.94869529672593,
+    "quality_metrics": {
+      "overall_score": 44.95,
+      "white_space_ratio": 0.721,
+      "white_space_score": 0.279,
+      "content_density": 0.189,
+      "text_present": true,
+      "text_confidence": 0.7,
+      "contrast": 0.718,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "ordinate given,",
+        "confidence": 0.8452212711192096
+      },
+      {
+        "text": "BO_",
+        "confidence": 0.5363408676061238
+      },
+      {
+        "text": "start not req here",
+        "confidence": 0.839225243234461
+      },
+      {
+        "text": "X",
+        "confidence": 0.9445563319201291
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999838156485313
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.8319083452224731
+      },
+      {
+        "text": "DW",
+        "confidence": 0.9998835080981493
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_020": {
+    "crop_id": "slide_002_red_020",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_020.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_020",
+    "mark_type": "red",
+    "original_bbox": [
+      1813,
+      438,
+      32,
+      34
+    ],
+    "crop_bbox": [
+      1591,
+      192,
+      2295,
+      572
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 41.22979790353174,
+    "quality_metrics": {
+      "overall_score": 41.23,
+      "white_space_ratio": 0.755,
+      "white_space_score": 0.245,
+      "content_density": 0.152,
+      "text_present": true,
+      "text_confidence": 0.65,
+      "contrast": 0.691,
+      "sharpness": 0.816
+    },
+    "text_detected": [
+      {
+        "text": "BO",
+        "confidence": 0.9424726676693904
+      },
+      {
+        "text": "start not req h",
+        "confidence": 0.9990228707022005
+      },
+      {
+        "text": "X",
+        "confidence": 0.9846465811938856
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_021": {
+    "crop_id": "slide_002_red_021",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_021.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_021",
+    "mark_type": "red",
+    "original_bbox": [
+      1854,
+      432,
+      32,
+      32
+    ],
+    "crop_bbox": [
+      1590,
+      143,
+      2336,
+      648
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 42.45384903731049,
+    "quality_metrics": {
+      "overall_score": 42.45,
+      "white_space_ratio": 0.742,
+      "white_space_score": 0.258,
+      "content_density": 0.172,
+      "text_present": true,
+      "text_confidence": 0.65,
+      "contrast": 0.708,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "ordinate given;",
+        "confidence": 0.7554362293017164
+      },
+      {
+        "text": "BO",
+        "confidence": 0.9943784564101386
+      },
+      {
+        "text": "start not req here",
+        "confidence": 0.6297402542417049
+      },
+      {
+        "text": "X",
+        "confidence": 0.9686359144338077
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999838156485313
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.762460470199585
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_022": {
+    "crop_id": "slide_002_red_022",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_022.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_022",
+    "mark_type": "red",
+    "original_bbox": [
+      1630,
+      424,
+      131,
+      113
+    ],
+    "crop_bbox": [
+      1473,
+      95,
+      1995,
+      648
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 52.185531081299445,
+    "quality_metrics": {
+      "overall_score": 52.19,
+      "white_space_ratio": 0.718,
+      "white_space_score": 0.282,
+      "content_density": 0.262,
+      "text_present": true,
+      "text_confidence": 0.9,
+      "contrast": 0.734,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9592414985998433
+      },
+      {
+        "text": "BO_",
+        "confidence": 0.9526385679478422
+      },
+      {
+        "text": "X",
+        "confidence": 0.9380382364320781
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.8319083452224731
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_023": {
+    "crop_id": "slide_002_red_023",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_023.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_023",
+    "mark_type": "red",
+    "original_bbox": [
+      2062,
+      408,
+      141,
+      87
+    ],
+    "crop_bbox": [
+      1753,
+      88,
+      2511,
+      595
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 53.39912937962177,
+    "quality_metrics": {
+      "overall_score": 53.4,
+      "white_space_ratio": 0.73,
+      "white_space_score": 0.27,
+      "content_density": 0.233,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.725,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Cut dim 20.0",
+        "confidence": 0.7879061208921669
+      },
+      {
+        "text": "ordinate given;",
+        "confidence": 0.8508560109385477
+      },
+      {
+        "text": "start not req here",
+        "confidence": 0.839225243234461
+      },
+      {
+        "text": "Wrl",
+        "confidence": 0.49992646663356144
+      },
+      {
+        "text": "X",
+        "confidence": 0.9686359144338077
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999838156485313
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_024": {
+    "crop_id": "slide_002_red_024",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_024.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_024",
+    "mark_type": "red",
+    "original_bbox": [
+      1070,
+      389,
+      30,
+      38
+    ],
+    "crop_bbox": [
+      928,
+      71,
+      1370,
+      739
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 46.4138130400426,
+    "quality_metrics": {
+      "overall_score": 46.41,
+      "white_space_ratio": 0.808,
+      "white_space_score": 0.192,
+      "content_density": 0.16,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.583,
+      "sharpness": 0.565
+    },
+    "text_detected": [
+      {
+        "text": "134.0",
+        "confidence": 0.4777176168986127
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.999951958656311
+      },
+      {
+        "text": "5 43\"",
+        "confidence": 0.40661159083920523
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.9924349784851074
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.48509722732221483
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_025": {
+    "crop_id": "slide_002_red_025",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_025.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_025",
+    "mark_type": "red",
+    "original_bbox": [
+      1018,
+      387,
+      60,
+      61
+    ],
+    "crop_bbox": [
+      918,
+      102,
+      1335,
+      739
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.42311106820477,
+    "quality_metrics": {
+      "overall_score": 45.42,
+      "white_space_ratio": 0.819,
+      "white_space_score": 0.181,
+      "content_density": 0.152,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.56,
+      "sharpness": 0.515
+    },
+    "text_detected": [
+      {
+        "text": "RE",
+        "confidence": 0.5769927131701378
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.999951958656311
+      },
+      {
+        "text": "5 43",
+        "confidence": 0.8200594186782837
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.9924349784851074
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.48509722732221483
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_026": {
+    "crop_id": "slide_002_red_026",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_026.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_026",
+    "mark_type": "red",
+    "original_bbox": [
+      1092,
+      385,
+      28,
+      59
+    ],
+    "crop_bbox": [
+      929,
+      71,
+      1508,
+      739
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 50.4286058665741,
+    "quality_metrics": {
+      "overall_score": 50.43,
+      "white_space_ratio": 0.755,
+      "white_space_score": 0.245,
+      "content_density": 0.208,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.644,
+      "sharpness": 0.774
+    },
+    "text_detected": [
+      {
+        "text": "134.0",
+        "confidence": 0.8136069642951175
+      },
+      {
+        "text": "RE",
+        "confidence": 0.5769927131701378
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.999951958656311
+      },
+      {
+        "text": "SURFACE",
+        "confidence": 0.9995412419628082
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.5612673646335484
+      },
+      {
+        "text": "R",
+        "confidence": 0.999485201349902
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_027": {
+    "crop_id": "slide_002_red_027",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_027.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_027",
+    "mark_type": "red",
+    "original_bbox": [
+      1004,
+      240,
+      195,
+      87
+    ],
+    "crop_bbox": [
+      904,
+      72,
+      1526,
+      612
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.12206294648867,
+    "quality_metrics": {
+      "overall_score": 49.12,
+      "white_space_ratio": 0.78,
+      "white_space_score": 0.22,
+      "content_density": 0.197,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.631,
+      "sharpness": 0.622
+    },
+    "text_detected": [
+      {
+        "text": "134.0",
+        "confidence": 0.710459726222363
+      },
+      {
+        "text": "R=",
+        "confidence": 0.5445972005631566
+      },
+      {
+        "text": "MOUNTING",
+        "confidence": 0.8948146384539297
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998539090156555
+      },
+      {
+        "text": "SURFACE",
+        "confidence": 0.9993371424063862
+      },
+      {
+        "text": "543'",
+        "confidence": 0.732209324836731
+      },
+      {
+        "text": "2.0",
+        "confidence": 0.9821272541650324
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_028": {
+    "crop_id": "slide_002_red_028",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_028.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_028",
+    "mark_type": "red",
+    "original_bbox": [
+      1745,
+      236,
+      64,
+      69
+    ],
+    "crop_bbox": [
+      1472,
+      86,
+      2259,
+      648
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 46.47393533418012,
+    "quality_metrics": {
+      "overall_score": 46.47,
+      "white_space_ratio": 0.744,
+      "white_space_score": 0.256,
+      "content_density": 0.186,
+      "text_present": true,
+      "text_confidence": 0.8,
+      "contrast": 0.707,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9999634623527527
+      },
+      {
+        "text": "Cut dim 20_",
+        "confidence": 0.9090801457906458
+      },
+      {
+        "text": "ordinate give",
+        "confidence": 0.959595263005365
+      },
+      {
+        "text": "BO",
+        "confidence": 0.9424726676693904
+      },
+      {
+        "text": "start not req",
+        "confidence": 0.8675725167832183
+      },
+      {
+        "text": "X",
+        "confidence": 0.9417054961122631
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.7010127305984497
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_029": {
+    "crop_id": "slide_002_red_029",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_029.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_029",
+    "mark_type": "red",
+    "original_bbox": [
+      1548,
+      172,
+      195,
+      87
+    ],
+    "crop_bbox": [
+      1098,
+      0,
+      1843,
+      422
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 46.1030436426091,
+    "quality_metrics": {
+      "overall_score": 46.1,
+      "white_space_ratio": 0.808,
+      "white_space_score": 0.192,
+      "content_density": 0.14,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.592,
+      "sharpness": 0.756
+    },
+    "text_detected": [
+      {
+        "text": "Jpdated-Nithyanantham",
+        "confidence": 0.8827984606463238
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999428987503052
+      },
+      {
+        "text": "BO_",
+        "confidence": 0.9526385679478422
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_030": {
+    "crop_id": "slide_002_red_030",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_030.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_030",
+    "mark_type": "red",
+    "original_bbox": [
+      1898,
+      166,
+      375,
+      287
+    ],
+    "crop_bbox": [
+      1753,
+      66,
+      2373,
+      575
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 53.184472818820524,
+    "quality_metrics": {
+      "overall_score": 53.18,
+      "white_space_ratio": 0.7,
+      "white_space_score": 0.3,
+      "content_density": 0.165,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.753,
+      "sharpness": 0.714
+    },
+    "text_detected": [
+      {
+        "text": "Cut dim 20.0",
+        "confidence": 0.7879061208921669
+      },
+      {
+        "text": "ordinate given,",
+        "confidence": 0.6419757698171823
+      },
+      {
+        "text": "start not req here",
+        "confidence": 0.839225243234461
+      },
+      {
+        "text": "X",
+        "confidence": 0.9380382364320781
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999838156485313
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_031": {
+    "crop_id": "slide_002_red_031",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_031.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_031",
+    "mark_type": "red",
+    "original_bbox": [
+      124,
+      131,
+      305,
+      76
+    ],
+    "crop_bbox": [
+      24,
+      31,
+      529,
+      445
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 25.65741709440605,
+    "quality_metrics": {
+      "overall_score": 25.66,
+      "white_space_ratio": 0.744,
+      "white_space_score": 0.256,
+      "content_density": 0.115,
+      "text_present": false,
+      "text_confidence": 0.0,
+      "contrast": 0.754,
+      "sharpness": 0.969
+    },
+    "text_detected": [
+      {
+        "text": "Back check-OK",
+        "confidence": 0.831672570755388
+      },
+      {
+        "text": "REWORK",
+        "confidence": 0.9998297596167471
+      },
+      {
+        "text": "done",
+        "confidence": 0.9999983310699463
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_red_032": {
+    "crop_id": "slide_002_red_032",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_red_032.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_red_032",
+    "mark_type": "red",
+    "original_bbox": [
+      1146,
+      30,
+      518,
+      86
+    ],
+    "crop_bbox": [
+      1046,
+      0,
+      1809,
+      401
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.69658445755159,
+    "quality_metrics": {
+      "overall_score": 45.7,
+      "white_space_ratio": 0.814,
+      "white_space_score": 0.186,
+      "content_density": 0.135,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.587,
+      "sharpness": 0.734
+    },
+    "text_detected": [
+      {
+        "text": "Updated-Nithyanantham",
+        "confidence": 0.9594423893703179
+      },
+      {
+        "text": "134.0",
+        "confidence": 0.8702462547586043
+      },
+      {
+        "text": "R=",
+        "confidence": 0.5445972005631566
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9592414985998433
+      },
+      {
+        "text": "MOUNIING",
+        "confidence": 0.7510331735596921
+      },
+      {
+        "text": "SURFACE",
+        "confidence": 0.9862889867569449
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_001": {
+    "crop_id": "slide_002_yellow_001",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_001.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_001",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1676,
+      1466,
+      43,
+      32
+    ],
+    "crop_bbox": [
+      1286,
+      1168,
+      1819,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.448310864365226,
+    "quality_metrics": {
+      "overall_score": 44.45,
+      "white_space_ratio": 0.835,
+      "white_space_score": 0.165,
+      "content_density": 0.172,
+      "text_present": true,
+      "text_confidence": 0.9,
+      "contrast": 0.636,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "To",
+        "confidence": 0.43887053833628686
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.9443312842563354
+      },
+      {
+        "text": "CONFIDENTIA",
+        "confidence": 0.9987570153726208
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_002": {
+    "crop_id": "slide_002_yellow_002",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_002.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_002",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2658,
+      1465,
+      115,
+      33
+    ],
+    "crop_bbox": [
+      2558,
+      1365,
+      2997,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 39.842776812355844,
+    "quality_metrics": {
+      "overall_score": 39.84,
+      "white_space_ratio": 0.91,
+      "white_space_score": 0.09,
+      "content_density": 0.125,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.451,
+      "sharpness": 0.415
+    },
+    "text_detected": [
+      {
+        "text": "2",
+        "confidence": 1.0
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_003": {
+    "crop_id": "slide_002_yellow_003",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_003.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_003",
+    "mark_type": "yellow",
+    "original_bbox": [
+      994,
+      1465,
+      205,
+      33
+    ],
+    "crop_bbox": [
+      744,
+      1215,
+      1449,
+      1688
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 20.48354536788507,
+    "quality_metrics": {
+      "overall_score": 20.48,
+      "white_space_ratio": 0.946,
+      "white_space_score": 0.054,
+      "content_density": 0.059,
+      "text_present": true,
+      "text_confidence": 0.4,
+      "contrast": 0.369,
+      "sharpness": 0.346
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_004": {
+    "crop_id": "slide_002_yellow_004",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_004.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_004",
+    "mark_type": "yellow",
+    "original_bbox": [
+      860,
+      1465,
+      131,
+      33
+    ],
+    "crop_bbox": [
+      610,
+      1215,
+      1241,
+      1688
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 26.64196010834926,
+    "quality_metrics": {
+      "overall_score": 26.64,
+      "white_space_ratio": 0.925,
+      "white_space_score": 0.075,
+      "content_density": 0.067,
+      "text_present": true,
+      "text_confidence": 0.6,
+      "contrast": 0.386,
+      "sharpness": 0.269
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_005": {
+    "crop_id": "slide_002_yellow_005",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_005.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_005",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2405,
+      1464,
+      110,
+      34
+    ],
+    "crop_bbox": [
+      2305,
+      1364,
+      2737,
+      1600
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.994747464546776,
+    "quality_metrics": {
+      "overall_score": 49.99,
+      "white_space_ratio": 0.814,
+      "white_space_score": 0.186,
+      "content_density": 0.258,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.648,
+      "sharpness": 0.814
+    },
+    "text_detected": [
+      {
+        "text": "ettinas to",
+        "confidence": 0.9768785916939707
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_006": {
+    "crop_id": "slide_002_yellow_006",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_006.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_006",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1597,
+      1464,
+      37,
+      32
+    ],
+    "crop_bbox": [
+      1285,
+      1168,
+      2006,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 43.202427618266896,
+    "quality_metrics": {
+      "overall_score": 43.2,
+      "white_space_ratio": 0.872,
+      "white_space_score": 0.128,
+      "content_density": 0.134,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.55,
+      "sharpness": 0.668
+    },
+    "text_detected": [
+      {
+        "text": "To",
+        "confidence": 0.6266099901393135
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.8888428298102538
+      },
+      {
+        "text": "64",
+        "confidence": 0.4892825725536443
+      },
+      {
+        "text": "CONFIDENTIA",
+        "confidence": 0.9979825118685255
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_007": {
+    "crop_id": "slide_002_yellow_007",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_007.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_007",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1551,
+      1464,
+      42,
+      33
+    ],
+    "crop_bbox": [
+      1287,
+      1166,
+      1723,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 41.65012318880633,
+    "quality_metrics": {
+      "overall_score": 41.65,
+      "white_space_ratio": 0.853,
+      "white_space_score": 0.147,
+      "content_density": 0.147,
+      "text_present": true,
+      "text_confidence": 0.85,
+      "contrast": 0.616,
+      "sharpness": 0.941
+    },
+    "text_detected": [
+      {
+        "text": "To",
+        "confidence": 0.6266099901393135
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.929702075039567
+      },
+      {
+        "text": "CONFIDENTIA",
+        "confidence": 0.997476253136725
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_008": {
+    "crop_id": "slide_002_yellow_008",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_008.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_008",
+    "mark_type": "yellow",
+    "original_bbox": [
+      746,
+      1462,
+      111,
+      36
+    ],
+    "crop_bbox": [
+      487,
+      1362,
+      957,
+      1598
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 25.101779711450572,
+    "quality_metrics": {
+      "overall_score": 25.1,
+      "white_space_ratio": 0.891,
+      "white_space_score": 0.109,
+      "content_density": 0.105,
+      "text_present": true,
+      "text_confidence": 0.4,
+      "contrast": 0.46,
+      "sharpness": 0.465
+    },
+    "text_detected": [
+      {
+        "text": "ONE",
+        "confidence": 0.5343795568700918
+      },
+      {
+        "text": "C",
+        "confidence": 0.615188525234899
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_009": {
+    "crop_id": "slide_002_yellow_009",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_009.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_009",
+    "mark_type": "yellow",
+    "original_bbox": [
+      651,
+      1462,
+      93,
+      33
+    ],
+    "crop_bbox": [
+      321,
+      1362,
+      906,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 40.087786168384596,
+    "quality_metrics": {
+      "overall_score": 40.09,
+      "white_space_ratio": 0.875,
+      "white_space_score": 0.125,
+      "content_density": 0.116,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.421,
+      "sharpness": 0.496
+    },
+    "text_detected": [
+      {
+        "text": "ONE",
+        "confidence": 0.49074675321165157
+      },
+      {
+        "text": "CSG",
+        "confidence": 0.40088596164484547
+      },
+      {
+        "text": "C",
+        "confidence": 0.629469545646888
+      },
+      {
+        "text": "GAOLP",
+        "confidence": 0.6199285934109156
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_010": {
+    "crop_id": "slide_002_yellow_010",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_010.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_010",
+    "mark_type": "yellow",
+    "original_bbox": [
+      585,
+      1462,
+      63,
+      33
+    ],
+    "crop_bbox": [
+      135,
+      1362,
+      906,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 38.25764099809181,
+    "quality_metrics": {
+      "overall_score": 38.26,
+      "white_space_ratio": 0.895,
+      "white_space_score": 0.105,
+      "content_density": 0.076,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.411,
+      "sharpness": 0.231
+    },
+    "text_detected": [
+      {
+        "text": "ONE",
+        "confidence": 0.49074675321165157
+      },
+      {
+        "text": "CSG",
+        "confidence": 0.40088596164484547
+      },
+      {
+        "text": "0",
+        "confidence": 0.7472049281205386
+      },
+      {
+        "text": "CREATIVE",
+        "confidence": 0.9776529495650544
+      },
+      {
+        "text": "GaOLP",
+        "confidence": 0.6652401746013699
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_011": {
+    "crop_id": "slide_002_yellow_011",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_011.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_011",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2102,
+      1459,
+      141,
+      39
+    ],
+    "crop_bbox": [
+      1852,
+      1209,
+      2493,
+      1688
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 53.75732259360502,
+    "quality_metrics": {
+      "overall_score": 53.76,
+      "white_space_ratio": 0.764,
+      "white_space_score": 0.236,
+      "content_density": 0.308,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.699,
+      "sharpness": 0.886
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_012": {
+    "crop_id": "slide_002_yellow_012",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_012.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_012",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1721,
+      1459,
+      135,
+      39
+    ],
+    "crop_bbox": [
+      1459,
+      1169,
+      2006,
+      1598
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.163284274055144,
+    "quality_metrics": {
+      "overall_score": 45.16,
+      "white_space_ratio": 0.798,
+      "white_space_score": 0.202,
+      "content_density": 0.221,
+      "text_present": true,
+      "text_confidence": 0.85,
+      "contrast": 0.617,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "FOL",
+        "confidence": 0.8723804979504712
+      },
+      {
+        "text": "6u",
+        "confidence": 0.456121631952127
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_013": {
+    "crop_id": "slide_002_yellow_013",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_013.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_013",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1859,
+      1458,
+      240,
+      40
+    ],
+    "crop_bbox": [
+      1759,
+      1331,
+      2199,
+      1598
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.09180898365421,
+    "quality_metrics": {
+      "overall_score": 47.09,
+      "white_space_ratio": 0.817,
+      "white_space_score": 0.183,
+      "content_density": 0.193,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.588,
+      "sharpness": 0.709
+    },
+    "text_detected": [
+      {
+        "text": "mi;",
+        "confidence": 0.5709180993859428
+      },
+      {
+        "text": "64",
+        "confidence": 0.4892825725536443
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_014": {
+    "crop_id": "slide_002_yellow_014",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_014.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_014",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2818,
+      1398,
+      13,
+      57
+    ],
+    "crop_bbox": [
+      2412,
+      1298,
+      2997,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.0232509104491,
+    "quality_metrics": {
+      "overall_score": 45.02,
+      "white_space_ratio": 0.87,
+      "white_space_score": 0.13,
+      "content_density": 0.215,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.538,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "ettinas to_",
+        "confidence": 0.6957736868529311
+      },
+      {
+        "text": "2",
+        "confidence": 1.0
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_015": {
+    "crop_id": "slide_002_yellow_015",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_015.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_015",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1493,
+      1332,
+      115,
+      79
+    ],
+    "crop_bbox": [
+      1285,
+      1168,
+      1721,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 39.11208932297944,
+    "quality_metrics": {
+      "overall_score": 39.11,
+      "white_space_ratio": 0.855,
+      "white_space_score": 0.145,
+      "content_density": 0.147,
+      "text_present": true,
+      "text_confidence": 0.75,
+      "contrast": 0.617,
+      "sharpness": 0.94
+    },
+    "text_detected": [
+      {
+        "text": "To",
+        "confidence": 0.6266099901393135
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.8676030002371408
+      },
+      {
+        "text": "CONFIDENTIA",
+        "confidence": 0.9979825118685255
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_016": {
+    "crop_id": "slide_002_yellow_016",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_016.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_016",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1942,
+      1328,
+      31,
+      29
+    ],
+    "crop_bbox": [
+      1671,
+      1033,
+      2073,
+      1457
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.78680077051862,
+    "quality_metrics": {
+      "overall_score": 49.79,
+      "white_space_ratio": 0.791,
+      "white_space_score": 0.209,
+      "content_density": 0.244,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.621,
+      "sharpness": 0.613
+    },
+    "text_detected": [
+      {
+        "text": "10.0",
+        "confidence": 0.7751595093306403
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_017": {
+    "crop_id": "slide_002_yellow_017",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_017.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_017",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1614,
+      1328,
+      88,
+      36
+    ],
+    "crop_bbox": [
+      1400,
+      1033,
+      1926,
+      1464
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 34.11130275932868,
+    "quality_metrics": {
+      "overall_score": 34.11,
+      "white_space_ratio": 0.813,
+      "white_space_score": 0.187,
+      "content_density": 0.195,
+      "text_present": true,
+      "text_confidence": 0.45,
+      "contrast": 0.618,
+      "sharpness": 0.649
+    },
+    "text_detected": [
+      {
+        "text": "10.0",
+        "confidence": 0.7751595093306403
+      },
+      {
+        "text": "To",
+        "confidence": 0.4295746202346064
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.9443312842563354
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_018": {
+    "crop_id": "slide_002_yellow_018",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_018.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_018",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1926,
+      1324,
+      14,
+      33
+    ],
+    "crop_bbox": [
+      1671,
+      1033,
+      2283,
+      1457
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "medium",
+    "quality_score": 48.07626550423851,
+    "quality_metrics": {
+      "overall_score": 48.08,
+      "white_space_ratio": 0.825,
+      "white_space_score": 0.175,
+      "content_density": 0.225,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.61,
+      "sharpness": 0.687
+    },
+    "text_detected": [
+      {
+        "text": "10.0",
+        "confidence": 0.7751595093306403
+      },
+      {
+        "text": "N",
+        "confidence": 0.5076383794926755
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_019": {
+    "crop_id": "slide_002_yellow_019",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_019.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_019",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1976,
+      1316,
+      34,
+      38
+    ],
+    "crop_bbox": [
+      1672,
+      1034,
+      2295,
+      1553
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 52.05128838971981,
+    "quality_metrics": {
+      "overall_score": 52.05,
+      "white_space_ratio": 0.761,
+      "white_space_score": 0.239,
+      "content_density": 0.257,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.673,
+      "sharpness": 0.654
+    },
+    "text_detected": [
+      {
+        "text": "10.0",
+        "confidence": 0.8875284538475273
+      },
+      {
+        "text": "770",
+        "confidence": 0.5139059681371677
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_020": {
+    "crop_id": "slide_002_yellow_020",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_020.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_020",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2234,
+      1278,
+      31,
+      22
+    ],
+    "crop_bbox": [
+      2134,
+      1178,
+      2421,
+      1473
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        384,
+        384
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 73.32574682871075,
+    "quality_metrics": {
+      "overall_score": 73.33,
+      "white_space_ratio": 0.528,
+      "white_space_score": 0.472,
+      "content_density": 0.63,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.921,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "04170",
+        "confidence": 0.4072304261384829
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_021": {
+    "crop_id": "slide_002_yellow_021",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_021.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_021",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1629,
+      1276,
+      89,
+      65
+    ],
+    "crop_bbox": [
+      1401,
+      1033,
+      2006,
+      1575
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.59590419816341,
+    "quality_metrics": {
+      "overall_score": 49.6,
+      "white_space_ratio": 0.776,
+      "white_space_score": 0.224,
+      "content_density": 0.183,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.665,
+      "sharpness": 0.392
+    },
+    "text_detected": [
+      {
+        "text": "10.0",
+        "confidence": 0.8273953034928018
+      },
+      {
+        "text": "To",
+        "confidence": 0.6266099901393135
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.8888428298102538
+      },
+      {
+        "text": "64",
+        "confidence": 0.4892825725536443
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_022": {
+    "crop_id": "slide_002_yellow_022",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_022.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_022",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2224,
+      1265,
+      110,
+      35
+    ],
+    "crop_bbox": [
+      2124,
+      945,
+      2566,
+      1400
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 66.03944998677753,
+    "quality_metrics": {
+      "overall_score": 66.04,
+      "white_space_ratio": 0.617,
+      "white_space_score": 0.383,
+      "content_density": 0.522,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.825,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "NC FINSER",
+        "confidence": 0.5673438622748286
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_023": {
+    "crop_id": "slide_002_yellow_023",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_023.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_023",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1672,
+      1249,
+      45,
+      47
+    ],
+    "crop_bbox": [
+      1400,
+      1035,
+      1924,
+      1401
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 28.19988514803925,
+    "quality_metrics": {
+      "overall_score": 28.2,
+      "white_space_ratio": 0.832,
+      "white_space_score": 0.168,
+      "content_density": 0.169,
+      "text_present": true,
+      "text_confidence": 0.3,
+      "contrast": 0.572,
+      "sharpness": 0.547
+    },
+    "text_detected": [
+      {
+        "text": "10.0",
+        "confidence": 0.7096187133333167
+      },
+      {
+        "text": "To",
+        "confidence": 0.4074079013672826
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.9424492730446415
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_024": {
+    "crop_id": "slide_002_yellow_024",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_024.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_024",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1457,
+      1247,
+      179,
+      59
+    ],
+    "crop_bbox": [
+      1357,
+      1147,
+      1736,
+      1406
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 38.358275212199416,
+    "quality_metrics": {
+      "overall_score": 38.36,
+      "white_space_ratio": 0.833,
+      "white_space_score": 0.167,
+      "content_density": 0.113,
+      "text_present": true,
+      "text_confidence": 0.8,
+      "contrast": 0.527,
+      "sharpness": 0.179
+    },
+    "text_detected": [
+      {
+        "text": "To",
+        "confidence": 0.5331605149243493
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.8723804979504712
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_025": {
+    "crop_id": "slide_002_yellow_025",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_025.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_025",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2397,
+      1183,
+      143,
+      232
+    ],
+    "crop_bbox": [
+      2180,
+      1083,
+      2737,
+      1605
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 63.99037908853602,
+    "quality_metrics": {
+      "overall_score": 63.99,
+      "white_space_ratio": 0.663,
+      "white_space_score": 0.337,
+      "content_density": 0.515,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.8,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "CL",
+        "confidence": 0.439862887212623
+      },
+      {
+        "text": "ettinas to",
+        "confidence": 0.6829661086292326
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_026": {
+    "crop_id": "slide_002_yellow_026",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_026.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_026",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1530,
+      1128,
+      69,
+      72
+    ],
+    "crop_bbox": [
+      1344,
+      834,
+      1926,
+      1400
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 52.26579028861242,
+    "quality_metrics": {
+      "overall_score": 52.27,
+      "white_space_ratio": 0.751,
+      "white_space_score": 0.249,
+      "content_density": 0.286,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.632,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "3",
+        "confidence": 0.9692337772868456
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.7751595093306403
+      },
+      {
+        "text": "To",
+        "confidence": 0.4295746202346064
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.9443312842563354
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_027": {
+    "crop_id": "slide_002_yellow_027",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_027.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_027",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1736,
+      1120,
+      119,
+      76
+    ],
+    "crop_bbox": [
+      1457,
+      855,
+      2107,
+      1402
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 50.61341643489653,
+    "quality_metrics": {
+      "overall_score": 50.61,
+      "white_space_ratio": 0.757,
+      "white_space_score": 0.243,
+      "content_density": 0.234,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.623,
+      "sharpness": 0.512
+    },
+    "text_detected": [
+      {
+        "text": "10",
+        "confidence": 0.938176872837136
+      },
+      {
+        "text": "BOD",
+        "confidence": 0.6711178486608401
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.9063562055845004
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.9345904901617649
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_028": {
+    "crop_id": "slide_002_yellow_028",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_028.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_028",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1645,
+      1072,
+      33,
+      40
+    ],
+    "crop_bbox": [
+      1343,
+      820,
+      1926,
+      1402
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 52.29468199489593,
+    "quality_metrics": {
+      "overall_score": 52.29,
+      "white_space_ratio": 0.749,
+      "white_space_score": 0.251,
+      "content_density": 0.285,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.633,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "3",
+        "confidence": 0.8571301881224294
+      },
+      {
+        "text": "3",
+        "confidence": 0.5489557444668982
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.7751595093306403
+      },
+      {
+        "text": "To",
+        "confidence": 0.6266099901393135
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.9621826001007507
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_029": {
+    "crop_id": "slide_002_yellow_029",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_029.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_029",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2348,
+      1058,
+      308,
+      86
+    ],
+    "crop_bbox": [
+      2098,
+      808,
+      2906,
+      1394
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.58754210078691,
+    "quality_metrics": {
+      "overall_score": 49.59,
+      "white_space_ratio": 0.817,
+      "white_space_score": 0.183,
+      "content_density": 0.27,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.617,
+      "sharpness": 1.0
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_030": {
+    "crop_id": "slide_002_yellow_030",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_030.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_030",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1645,
+      1030,
+      52,
+      74
+    ],
+    "crop_bbox": [
+      1343,
+      820,
+      2007,
+      1400
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.161356225508726,
+    "quality_metrics": {
+      "overall_score": 49.16,
+      "white_space_ratio": 0.773,
+      "white_space_score": 0.227,
+      "content_density": 0.212,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.602,
+      "sharpness": 0.463
+    },
+    "text_detected": [
+      {
+        "text": "3",
+        "confidence": 0.8845280688261745
+      },
+      {
+        "text": "3",
+        "confidence": 0.5489557444668982
+      },
+      {
+        "text": "10",
+        "confidence": 0.5806964450733249
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.9543638229370117
+      },
+      {
+        "text": "To",
+        "confidence": 0.6235189208181122
+      },
+      {
+        "text": "FOL",
+        "confidence": 0.8888428298102538
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_031": {
+    "crop_id": "slide_002_yellow_031",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_031.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_031",
+    "mark_type": "yellow",
+    "original_bbox": [
+      697,
+      1007,
+      85,
+      103
+    ],
+    "crop_bbox": [
+      597,
+      777,
+      1099,
+      1210
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 38.00549076301284,
+    "quality_metrics": {
+      "overall_score": 38.01,
+      "white_space_ratio": 0.902,
+      "white_space_score": 0.098,
+      "content_density": 0.1,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.377,
+      "sharpness": 0.342
+    },
+    "text_detected": [
+      {
+        "text": "STAMP'ETCH",
+        "confidence": 0.7193784562345165
+      },
+      {
+        "text": "THIS SIDE",
+        "confidence": 0.9717342401657856
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_032": {
+    "crop_id": "slide_002_yellow_032",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_032.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_032",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1711,
+      962,
+      65,
+      74
+    ],
+    "crop_bbox": [
+      1409,
+      625,
+      2105,
+      1263
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.47411923515108,
+    "quality_metrics": {
+      "overall_score": 47.47,
+      "white_space_ratio": 0.792,
+      "white_space_score": 0.208,
+      "content_density": 0.195,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.569,
+      "sharpness": 0.624
+    },
+    "text_detected": [
+      {
+        "text": "DW",
+        "confidence": 0.9998843510064617
+      },
+      {
+        "text": "3",
+        "confidence": 0.9230382407427129
+      },
+      {
+        "text": "KOQ",
+        "confidence": 0.5488987647445056
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.96390300989151
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_033": {
+    "crop_id": "slide_002_yellow_033",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_033.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_033",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1785,
+      958,
+      57,
+      40
+    ],
+    "crop_bbox": [
+      1673,
+      625,
+      2105,
+      1262
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 42.611697699848676,
+    "quality_metrics": {
+      "overall_score": 42.61,
+      "white_space_ratio": 0.847,
+      "white_space_score": 0.153,
+      "content_density": 0.13,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.488,
+      "sharpness": 0.349
+    },
+    "text_detected": [
+      {
+        "text": "DW",
+        "confidence": 0.9998843510064617
+      },
+      {
+        "text": "10",
+        "confidence": 0.5806964450733249
+      },
+      {
+        "text": "KOQ",
+        "confidence": 0.5488987647445056
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.7645076691039887
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_034": {
+    "crop_id": "slide_002_yellow_034",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_034.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_034",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1372,
+      944,
+      16,
+      36
+    ],
+    "crop_bbox": [
+      1193,
+      585,
+      1634,
+      1082
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.908426596644496,
+    "quality_metrics": {
+      "overall_score": 47.91,
+      "white_space_ratio": 0.804,
+      "white_space_score": 0.196,
+      "content_density": 0.215,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.582,
+      "sharpness": 0.785
+    },
+    "text_detected": [
+      {
+        "text": "5.0",
+        "confidence": 0.492323858249833
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "3",
+        "confidence": 0.9998936681404871
+      },
+      {
+        "text": "3",
+        "confidence": 0.9999929666642835
+      },
+      {
+        "text": "2",
+        "confidence": 0.6151852527196446
+      },
+      {
+        "text": "3",
+        "confidence": 0.9692337772868456
+      },
+      {
+        "text": "3",
+        "confidence": 0.8769844930584192
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_035": {
+    "crop_id": "slide_002_yellow_035",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_035.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_035",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1276,
+      941,
+      29,
+      37
+    ],
+    "crop_bbox": [
+      973,
+      585,
+      1634,
+      1081
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.595415612401524,
+    "quality_metrics": {
+      "overall_score": 44.6,
+      "white_space_ratio": 0.832,
+      "white_space_score": 0.168,
+      "content_density": 0.15,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.54,
+      "sharpness": 0.462
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9999465942382812
+      },
+      {
+        "text": "5.0",
+        "confidence": 0.6303278618716719
+      },
+      {
+        "text": "2",
+        "confidence": 0.7573121124792728
+      },
+      {
+        "text": "3",
+        "confidence": 0.9104121584351219
+      },
+      {
+        "text": "3",
+        "confidence": 0.7763419347472933
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_036": {
+    "crop_id": "slide_002_yellow_036",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_036.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_036",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1436,
+      934,
+      36,
+      44
+    ],
+    "crop_bbox": [
+      1336,
+      609,
+      1634,
+      1080
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 39.44108194607182,
+    "quality_metrics": {
+      "overall_score": 39.44,
+      "white_space_ratio": 0.851,
+      "white_space_score": 0.149,
+      "content_density": 0.153,
+      "text_present": true,
+      "text_confidence": 0.85,
+      "contrast": 0.495,
+      "sharpness": 0.484
+    },
+    "text_detected": [
+      {
+        "text": "DM",
+        "confidence": 0.999993087923841
+      },
+      {
+        "text": "3",
+        "confidence": 0.9660685534203282
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_037": {
+    "crop_id": "slide_002_yellow_037",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_037.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_037",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1829,
+      921,
+      179,
+      95
+    ],
+    "crop_bbox": [
+      1673,
+      624,
+      2108,
+      1261
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 42.707673982892366,
+    "quality_metrics": {
+      "overall_score": 42.71,
+      "white_space_ratio": 0.846,
+      "white_space_score": 0.154,
+      "content_density": 0.131,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.49,
+      "sharpness": 0.349
+    },
+    "text_detected": [
+      {
+        "text": "DW",
+        "confidence": 0.9998661442332183
+      },
+      {
+        "text": "I0",
+        "confidence": 0.41256180945463417
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.9712634086608887
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_038": {
+    "crop_id": "slide_002_yellow_038",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_038.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_038",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1491,
+      915,
+      44,
+      68
+    ],
+    "crop_bbox": [
+      1205,
+      610,
+      1867,
+      1133
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.18789741798578,
+    "quality_metrics": {
+      "overall_score": 47.19,
+      "white_space_ratio": 0.803,
+      "white_space_score": 0.197,
+      "content_density": 0.188,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.578,
+      "sharpness": 0.527
+    },
+    "text_detected": [
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "8",
+        "confidence": 0.699649667112002
+      },
+      {
+        "text": "3",
+        "confidence": 0.927998201801902
+      },
+      {
+        "text": "30\"0",
+        "confidence": 0.491279734664796
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_039": {
+    "crop_id": "slide_002_yellow_039",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_039.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_039",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1371,
+      911,
+      13,
+      31
+    ],
+    "crop_bbox": [
+      1192,
+      583,
+      1637,
+      1082
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "medium",
+    "quality_score": 47.94994182515027,
+    "quality_metrics": {
+      "overall_score": 47.95,
+      "white_space_ratio": 0.803,
+      "white_space_score": 0.197,
+      "content_density": 0.218,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.579,
+      "sharpness": 0.821
+    },
+    "text_detected": [
+      {
+        "text": "5.0",
+        "confidence": 0.5845764938903064
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "3",
+        "confidence": 0.7620717036249438
+      },
+      {
+        "text": "8",
+        "confidence": 0.4257451705103712
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_040": {
+    "crop_id": "slide_002_yellow_040",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_040.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_040",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1310,
+      893,
+      13,
+      21
+    ],
+    "crop_bbox": [
+      973,
+      588,
+      1637,
+      1082
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "medium",
+    "quality_score": 44.4700481141089,
+    "quality_metrics": {
+      "overall_score": 44.47,
+      "white_space_ratio": 0.834,
+      "white_space_score": 0.166,
+      "content_density": 0.15,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.538,
+      "sharpness": 0.476
+    },
+    "text_detected": [
+      {
+        "text": "5.0",
+        "confidence": 0.44087383142794734
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999465942382812
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999937622721186
+      },
+      {
+        "text": "2",
+        "confidence": 0.7573121124792728
+      },
+      {
+        "text": "3",
+        "confidence": 0.9104121584351219
+      },
+      {
+        "text": "8",
+        "confidence": 0.5858870593356755
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_041": {
+    "crop_id": "slide_002_yellow_041",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_041.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_041",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1583,
+      885,
+      119,
+      51
+    ],
+    "crop_bbox": [
+      1288,
+      611,
+      1972,
+      1079
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.85559786702497,
+    "quality_metrics": {
+      "overall_score": 44.86,
+      "white_space_ratio": 0.825,
+      "white_space_score": 0.175,
+      "content_density": 0.159,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.531,
+      "sharpness": 0.512
+    },
+    "text_detected": [
+      {
+        "text": "DM",
+        "confidence": 0.9999907277059185
+      },
+      {
+        "text": "DW",
+        "confidence": 0.999899523391673
+      },
+      {
+        "text": "3",
+        "confidence": 0.999993562708724
+      },
+      {
+        "text": "3",
+        "confidence": 0.927998201801902
+      },
+      {
+        "text": "3",
+        "confidence": 0.6770169731958617
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_042": {
+    "crop_id": "slide_002_yellow_042",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_042.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_042",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2558,
+      870,
+      11,
+      32
+    ],
+    "crop_bbox": [
+      2308,
+      620,
+      2819,
+      1152
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "medium",
+    "quality_score": 56.232043601378166,
+    "quality_metrics": {
+      "overall_score": 56.23,
+      "white_space_ratio": 0.709,
+      "white_space_score": 0.291,
+      "content_density": 0.351,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.686,
+      "sharpness": 1.0
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_043": {
+    "crop_id": "slide_002_yellow_043",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_043.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_043",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2573,
+      865,
+      170,
+      62
+    ],
+    "crop_bbox": [
+      2323,
+      615,
+      2993,
+      1177
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.457141213087425,
+    "quality_metrics": {
+      "overall_score": 47.46,
+      "white_space_ratio": 0.808,
+      "white_space_score": 0.192,
+      "content_density": 0.204,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.579,
+      "sharpness": 0.515
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_044": {
+    "crop_id": "slide_002_yellow_044",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_044.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_044",
+    "mark_type": "yellow",
+    "original_bbox": [
+      820,
+      856,
+      193,
+      90
+    ],
+    "crop_bbox": [
+      563,
+      593,
+      1113,
+      1046
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 43.17131459057393,
+    "quality_metrics": {
+      "overall_score": 43.17,
+      "white_space_ratio": 0.85,
+      "white_space_score": 0.15,
+      "content_density": 0.165,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.478,
+      "sharpness": 0.75
+    },
+    "text_detected": [
+      {
+        "text": "CONTAC",
+        "confidence": 0.9996839940201852
+      },
+      {
+        "text": "SURFA",
+        "confidence": 0.41320250007553755
+      },
+      {
+        "text": "STAMP'ETCH",
+        "confidence": 0.8178526024900562
+      },
+      {
+        "text": "THIS SIDE",
+        "confidence": 0.5861842709180082
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_045": {
+    "crop_id": "slide_002_yellow_045",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_045.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_045",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1755,
+      843,
+      87,
+      115
+    ],
+    "crop_bbox": [
+      1613,
+      622,
+      1972,
+      1261
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 41.21122871747097,
+    "quality_metrics": {
+      "overall_score": 41.21,
+      "white_space_ratio": 0.86,
+      "white_space_score": 0.14,
+      "content_density": 0.108,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.466,
+      "sharpness": 0.281
+    },
+    "text_detected": [
+      {
+        "text": "DW",
+        "confidence": 0.9997587599627273
+      },
+      {
+        "text": "30 0",
+        "confidence": 0.4794139862060547
+      },
+      {
+        "text": "10.0",
+        "confidence": 0.7331201774537911
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_046": {
+    "crop_id": "slide_002_yellow_046",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_046.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_046",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1390,
+      836,
+      16,
+      68
+    ],
+    "crop_bbox": [
+      1198,
+      510,
+      1605,
+      1080
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.85148807919456,
+    "quality_metrics": {
+      "overall_score": 45.85,
+      "white_space_ratio": 0.841,
+      "white_space_score": 0.159,
+      "content_density": 0.205,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.548,
+      "sharpness": 0.882
+    },
+    "text_detected": [
+      {
+        "text": "R",
+        "confidence": 0.9999187009169788
+      },
+      {
+        "text": "15 0",
+        "confidence": 0.411953866481781
+      },
+      {
+        "text": "5.0",
+        "confidence": 0.42876678800776186
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "2",
+        "confidence": 0.4471254657723911
+      },
+      {
+        "text": "3",
+        "confidence": 0.9692337772868456
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_047": {
+    "crop_id": "slide_002_yellow_047",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_047.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_047",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1468,
+      834,
+      21,
+      74
+    ],
+    "crop_bbox": [
+      1228,
+      510,
+      1634,
+      1078
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.92740873105246,
+    "quality_metrics": {
+      "overall_score": 45.93,
+      "white_space_ratio": 0.842,
+      "white_space_score": 0.158,
+      "content_density": 0.212,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.544,
+      "sharpness": 0.869
+    },
+    "text_detected": [
+      {
+        "text": "R 150",
+        "confidence": 0.5130240032414344
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "3",
+        "confidence": 0.9947862810723826
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_048": {
+    "crop_id": "slide_002_yellow_048",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_048.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_048",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1309,
+      824,
+      18,
+      67
+    ],
+    "crop_bbox": [
+      972,
+      510,
+      1635,
+      1082
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.110924056522066,
+    "quality_metrics": {
+      "overall_score": 47.11,
+      "white_space_ratio": 0.811,
+      "white_space_score": 0.189,
+      "content_density": 0.181,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.595,
+      "sharpness": 0.586
+    },
+    "text_detected": [
+      {
+        "text": "R 160",
+        "confidence": 0.6863801273137491
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9150311324691005
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999868502085879
+      },
+      {
+        "text": "3",
+        "confidence": 0.9981616847090322
+      },
+      {
+        "text": "3",
+        "confidence": 0.8571301881224294
+      },
+      {
+        "text": "3",
+        "confidence": 0.5489557444668982
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_049": {
+    "crop_id": "slide_002_yellow_049",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_049.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_049",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2573,
+      761,
+      170,
+      62
+    ],
+    "crop_bbox": [
+      2323,
+      511,
+      2993,
+      1073
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.452494184976736,
+    "quality_metrics": {
+      "overall_score": 45.45,
+      "white_space_ratio": 0.836,
+      "white_space_score": 0.164,
+      "content_density": 0.179,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.553,
+      "sharpness": 0.459
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_050": {
+    "crop_id": "slide_002_yellow_050",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_050.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_050",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1778,
+      703,
+      122,
+      74
+    ],
+    "crop_bbox": [
+      1590,
+      423,
+      2000,
+      877
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 32.069053352461665,
+    "quality_metrics": {
+      "overall_score": 32.07,
+      "white_space_ratio": 0.826,
+      "white_space_score": 0.174,
+      "content_density": 0.155,
+      "text_present": true,
+      "text_confidence": 0.45,
+      "contrast": 0.586,
+      "sharpness": 0.583
+    },
+    "text_detected": [
+      {
+        "text": "20 0",
+        "confidence": 0.4988337151486124
+      },
+      {
+        "text": "DW",
+        "confidence": 0.9999040751203855
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_051": {
+    "crop_id": "slide_002_yellow_051",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_051.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_051",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1411,
+      688,
+      121,
+      74
+    ],
+    "crop_bbox": [
+      1227,
+      510,
+      1635,
+      1080
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.91803380578192,
+    "quality_metrics": {
+      "overall_score": 45.92,
+      "white_space_ratio": 0.843,
+      "white_space_score": 0.157,
+      "content_density": 0.211,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.545,
+      "sharpness": 0.891
+    },
+    "text_detected": [
+      {
+        "text": "R",
+        "confidence": 0.9999694826547056
+      },
+      {
+        "text": "150",
+        "confidence": 0.9827392411444876
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999868502085879
+      },
+      {
+        "text": "3",
+        "confidence": 0.9999808073964722
+      },
+      {
+        "text": "3",
+        "confidence": 0.8171938798341358
+      },
+      {
+        "text": "3",
+        "confidence": 0.9711320836379436
+      },
+      {
+        "text": "3",
+        "confidence": 0.9180560472433541
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_052": {
+    "crop_id": "slide_002_yellow_052",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_052.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_052",
+    "mark_type": "yellow",
+    "original_bbox": [
+      640,
+      670,
+      143,
+      93
+    ],
+    "crop_bbox": [
+      540,
+      421,
+      1100,
+      1038
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.38361988424959,
+    "quality_metrics": {
+      "overall_score": 45.38,
+      "white_space_ratio": 0.813,
+      "white_space_score": 0.187,
+      "content_density": 0.167,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.53,
+      "sharpness": 0.424
+    },
+    "text_detected": [
+      {
+        "text": "RFF",
+        "confidence": 0.9026936157217054
+      },
+      {
+        "text": "2.5",
+        "confidence": 0.44669168066200937
+      },
+      {
+        "text": "X",
+        "confidence": 0.7181984055006438
+      },
+      {
+        "text": "CONTAC",
+        "confidence": 0.9995653338907899
+      },
+      {
+        "text": "SURFA",
+        "confidence": 0.8592363426910291
+      },
+      {
+        "text": "STAMP'ETCH",
+        "confidence": 0.6234328025381974
+      },
+      {
+        "text": "THIS SIDE",
+        "confidence": 0.5861842709180082
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_053": {
+    "crop_id": "slide_002_yellow_053",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_053.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_053",
+    "mark_type": "yellow",
+    "original_bbox": [
+      969,
+      653,
+      36,
+      68
+    ],
+    "crop_bbox": [
+      563,
+      387,
+      1308,
+      1039
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.7600174222313,
+    "quality_metrics": {
+      "overall_score": 45.76,
+      "white_space_ratio": 0.821,
+      "white_space_score": 0.179,
+      "content_density": 0.18,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.544,
+      "sharpness": 0.709
+    },
+    "text_detected": [
+      {
+        "text": "20.0",
+        "confidence": 0.8598184217659057
+      },
+      {
+        "text": "25",
+        "confidence": 0.6319589432206867
+      },
+      {
+        "text": "R",
+        "confidence": 0.9992453092218625
+      },
+      {
+        "text": "CONTACT",
+        "confidence": 0.9968897380158217
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998283982276917
+      },
+      {
+        "text": "STAMP'ETCH",
+        "confidence": 0.6226384141366098
+      },
+      {
+        "text": "THIS SIDE",
+        "confidence": 0.9824031450037326
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_054": {
+    "crop_id": "slide_002_yellow_054",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_054.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_054",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2348,
+      609,
+      147,
+      99
+    ],
+    "crop_bbox": [
+      2248,
+      428,
+      2595,
+      808
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 56.549362701694236,
+    "quality_metrics": {
+      "overall_score": 56.55,
+      "white_space_ratio": 0.68,
+      "white_space_score": 0.32,
+      "content_density": 0.296,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.728,
+      "sharpness": 0.495
+    },
+    "text_detected": [
+      {
+        "text": "8",
+        "confidence": 0.9992467391939499
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_055": {
+    "crop_id": "slide_002_yellow_055",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_055.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_055",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2330,
+      609,
+      15,
+      65
+    ],
+    "crop_bbox": [
+      2230,
+      509,
+      2487,
+      994
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.60114409924895,
+    "quality_metrics": {
+      "overall_score": 44.6,
+      "white_space_ratio": 0.849,
+      "white_space_score": 0.151,
+      "content_density": 0.174,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.536,
+      "sharpness": 0.557
+    },
+    "text_detected": [
+      {
+        "text": "\"",
+        "confidence": 0.4975077499921099
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_056": {
+    "crop_id": "slide_002_yellow_056",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_056.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_056",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1312,
+      602,
+      121,
+      32
+    ],
+    "crop_bbox": [
+      973,
+      502,
+      1605,
+      1005
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.81721097704316,
+    "quality_metrics": {
+      "overall_score": 44.82,
+      "white_space_ratio": 0.824,
+      "white_space_score": 0.176,
+      "content_density": 0.151,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.538,
+      "sharpness": 0.446
+    },
+    "text_detected": [
+      {
+        "text": "R !0",
+        "confidence": 0.5378979935019904
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999187009169788
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.6766029000282288
+      },
+      {
+        "text": "5.D",
+        "confidence": 0.4029422479751063
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999212026596069
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      },
+      {
+        "text": "8",
+        "confidence": 0.4199426271700304
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_057": {
+    "crop_id": "slide_002_yellow_057",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_057.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_057",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1083,
+      600,
+      98,
+      44
+    ],
+    "crop_bbox": [
+      880,
+      258,
+      1513,
+      853
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.83203367413045,
+    "quality_metrics": {
+      "overall_score": 49.83,
+      "white_space_ratio": 0.765,
+      "white_space_score": 0.235,
+      "content_density": 0.205,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.632,
+      "sharpness": 0.657
+    },
+    "text_detected": [
+      {
+        "text": "5 43",
+        "confidence": 0.732181966304779
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.6390137879923911
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.7019165737285503
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999705555222285
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.711712658405304
+      },
+      {
+        "text": "U",
+        "confidence": 0.4022260922467922
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9150311324691005
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_058": {
+    "crop_id": "slide_002_yellow_058",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_058.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_058",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1525,
+      598,
+      51,
+      44
+    ],
+    "crop_bbox": [
+      1227,
+      498,
+      1676,
+      845
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 30.218962649483533,
+    "quality_metrics": {
+      "overall_score": 30.22,
+      "white_space_ratio": 0.857,
+      "white_space_score": 0.143,
+      "content_density": 0.126,
+      "text_present": true,
+      "text_confidence": 0.5,
+      "contrast": 0.513,
+      "sharpness": 0.525
+    },
+    "text_detected": [
+      {
+        "text": "R",
+        "confidence": 0.9999705555222285
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.711712658405304
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999902219451473
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_059": {
+    "crop_id": "slide_002_yellow_059",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_059.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_059",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1554,
+      562,
+      24,
+      53
+    ],
+    "crop_bbox": [
+      1228,
+      422,
+      1844,
+      845
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 41.22880483969591,
+    "quality_metrics": {
+      "overall_score": 41.23,
+      "white_space_ratio": 0.849,
+      "white_space_score": 0.151,
+      "content_density": 0.132,
+      "text_present": true,
+      "text_confidence": 0.9,
+      "contrast": 0.545,
+      "sharpness": 0.421
+    },
+    "text_detected": [
+      {
+        "text": "20 0",
+        "confidence": 0.762460470199585
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999163168295269
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.6766029000282288
+      },
+      {
+        "text": "DM",
+        "confidence": 0.9999836470619405
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_060": {
+    "crop_id": "slide_002_yellow_060",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_060.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_060",
+    "mark_type": "yellow",
+    "original_bbox": [
+      769,
+      536,
+      100,
+      34
+    ],
+    "crop_bbox": [
+      565,
+      352,
+      1197,
+      856
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 44.65215221098601,
+    "quality_metrics": {
+      "overall_score": 44.65,
+      "white_space_ratio": 0.82,
+      "white_space_score": 0.18,
+      "content_density": 0.162,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.511,
+      "sharpness": 0.423
+    },
+    "text_detected": [
+      {
+        "text": "60",
+        "confidence": 0.8615609939605293
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.6152683443975515
+      },
+      {
+        "text": "RFF",
+        "confidence": 0.9678334669119977
+      },
+      {
+        "text": "24.5",
+        "confidence": 0.46386536955833435
+      },
+      {
+        "text": "CONTACT",
+        "confidence": 0.9968313300923594
+      },
+      {
+        "text": "SURFAS",
+        "confidence": 0.45496163180919574
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_061": {
+    "crop_id": "slide_002_yellow_061",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_061.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_061",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2348,
+      532,
+      97,
+      65
+    ],
+    "crop_bbox": [
+      2248,
+      285,
+      2545,
+      697
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 58.05412849074055,
+    "quality_metrics": {
+      "overall_score": 58.05,
+      "white_space_ratio": 0.679,
+      "white_space_score": 0.321,
+      "content_density": 0.333,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.756,
+      "sharpness": 0.779
+    },
+    "text_detected": [
+      {
+        "text": "Wrl",
+        "confidence": 0.49992646663356144
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_062": {
+    "crop_id": "slide_002_yellow_062",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_062.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_062",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1766,
+      530,
+      33,
+      33
+    ],
+    "crop_bbox": [
+      1590,
+      192,
+      1995,
+      861
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 36.3631046335142,
+    "quality_metrics": {
+      "overall_score": 36.36,
+      "white_space_ratio": 0.831,
+      "white_space_score": 0.169,
+      "content_density": 0.127,
+      "text_present": true,
+      "text_confidence": 0.65,
+      "contrast": 0.594,
+      "sharpness": 0.523
+    },
+    "text_detected": [
+      {
+        "text": "BO_",
+        "confidence": 0.9526385679478422
+      },
+      {
+        "text": "X",
+        "confidence": 0.9445563319201291
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.762460470199585
+      },
+      {
+        "text": "DW",
+        "confidence": 0.959039992262109
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_063": {
+    "crop_id": "slide_002_yellow_063",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_063.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_063",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1673,
+      525,
+      89,
+      38
+    ],
+    "crop_bbox": [
+      1573,
+      193,
+      1994,
+      860
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 37.976246458170735,
+    "quality_metrics": {
+      "overall_score": 37.98,
+      "white_space_ratio": 0.828,
+      "white_space_score": 0.172,
+      "content_density": 0.132,
+      "text_present": true,
+      "text_confidence": 0.7,
+      "contrast": 0.601,
+      "sharpness": 0.53
+    },
+    "text_detected": [
+      {
+        "text": "BO",
+        "confidence": 0.9563328922137844
+      },
+      {
+        "text": "X",
+        "confidence": 0.9868252786810103
+      },
+      {
+        "text": "DW",
+        "confidence": 0.999899523391673
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_064": {
+    "crop_id": "slide_002_yellow_064",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_064.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_064",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2347,
+      489,
+      142,
+      34
+    ],
+    "crop_bbox": [
+      2097,
+      239,
+      2739,
+      773
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 57.59532853741995,
+    "quality_metrics": {
+      "overall_score": 57.6,
+      "white_space_ratio": 0.675,
+      "white_space_score": 0.325,
+      "content_density": 0.301,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.766,
+      "sharpness": 0.837
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_065": {
+    "crop_id": "slide_002_yellow_065",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_065.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_065",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1038,
+      479,
+      56,
+      35
+    ],
+    "crop_bbox": [
+      668,
+      164,
+      1307,
+      854
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 48.118977137750704,
+    "quality_metrics": {
+      "overall_score": 48.12,
+      "white_space_ratio": 0.776,
+      "white_space_score": 0.224,
+      "content_density": 0.196,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.575,
+      "sharpness": 0.648
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.999951958656311
+      },
+      {
+        "text": "543'",
+        "confidence": 0.5872576102256607
+      },
+      {
+        "text": "Kk",
+        "confidence": 0.6879704110574776
+      },
+      {
+        "text": "60",
+        "confidence": 0.8966135304258892
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.5738406090102449
+      },
+      {
+        "text": "25",
+        "confidence": 0.9535653028364143
+      },
+      {
+        "text": "R !0",
+        "confidence": 0.6441076359777159
+      },
+      {
+        "text": "U",
+        "confidence": 0.5342484275402946
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999465942382812
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_066": {
+    "crop_id": "slide_002_yellow_066",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_066.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_066",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1644,
+      476,
+      53,
+      49
+    ],
+    "crop_bbox": [
+      1544,
+      194,
+      1993,
+      648
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 50.839835669226694,
+    "quality_metrics": {
+      "overall_score": 50.84,
+      "white_space_ratio": 0.661,
+      "white_space_score": 0.339,
+      "content_density": 0.278,
+      "text_present": true,
+      "text_confidence": 0.7,
+      "contrast": 0.811,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "BO",
+        "confidence": 0.9177159383341531
+      },
+      {
+        "text": "X",
+        "confidence": 0.9492541544068764
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.762460470199585
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_067": {
+    "crop_id": "slide_002_yellow_067",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_067.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_067",
+    "mark_type": "yellow",
+    "original_bbox": [
+      680,
+      451,
+      83,
+      138
+    ],
+    "crop_bbox": [
+      562,
+      351,
+      922,
+      857
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 42.16629641698748,
+    "quality_metrics": {
+      "overall_score": 42.17,
+      "white_space_ratio": 0.857,
+      "white_space_score": 0.143,
+      "content_density": 0.157,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.447,
+      "sharpness": 0.757
+    },
+    "text_detected": [
+      {
+        "text": "RFF",
+        "confidence": 0.9926336712380306
+      },
+      {
+        "text": "25",
+        "confidence": 0.954327425777523
+      },
+      {
+        "text": "CONTAC",
+        "confidence": 0.9995568163274057
+      },
+      {
+        "text": "SURFA",
+        "confidence": 0.8630245324675005
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_068": {
+    "crop_id": "slide_002_yellow_068",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_068.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_068",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2424,
+      447,
+      345,
+      38
+    ],
+    "crop_bbox": [
+      2251,
+      347,
+      2869,
+      660
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.36424888144272,
+    "quality_metrics": {
+      "overall_score": 45.36,
+      "white_space_ratio": 0.84,
+      "white_space_score": 0.16,
+      "content_density": 0.167,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.57,
+      "sharpness": 0.376
+    },
+    "text_detected": [
+      {
+        "text": "8:",
+        "confidence": 0.7772618524516295
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_069": {
+    "crop_id": "slide_002_yellow_069",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_069.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_069",
+    "mark_type": "yellow",
+    "original_bbox": [
+      778,
+      443,
+      99,
+      39
+    ],
+    "crop_bbox": [
+      562,
+      257,
+      1216,
+      828
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.43727604417643,
+    "quality_metrics": {
+      "overall_score": 47.44,
+      "white_space_ratio": 0.791,
+      "white_space_score": 0.209,
+      "content_density": 0.177,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.587,
+      "sharpness": 0.523
+    },
+    "text_detected": [
+      {
+        "text": "5 43",
+        "confidence": 0.8200594186782837
+      },
+      {
+        "text": "Mk",
+        "confidence": 0.46724370586595587
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.5612673646335484
+      },
+      {
+        "text": "RFF",
+        "confidence": 0.9926336712380306
+      },
+      {
+        "text": "25",
+        "confidence": 0.954327425777523
+      },
+      {
+        "text": "X",
+        "confidence": 0.6052366966105751
+      },
+      {
+        "text": "CONTAC",
+        "confidence": 0.9994739760886818
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_070": {
+    "crop_id": "slide_002_yellow_070",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_070.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_070",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1731,
+      396,
+      65,
+      59
+    ],
+    "crop_bbox": [
+      1472,
+      95,
+      1994,
+      648
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 52.096647609607274,
+    "quality_metrics": {
+      "overall_score": 52.1,
+      "white_space_ratio": 0.719,
+      "white_space_score": 0.281,
+      "content_density": 0.26,
+      "text_present": true,
+      "text_confidence": 0.9,
+      "contrast": 0.733,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9999634623527527
+      },
+      {
+        "text": "0",
+        "confidence": 0.9694570110534642
+      },
+      {
+        "text": "BO_",
+        "confidence": 0.9247026796585864
+      },
+      {
+        "text": "M185",
+        "confidence": 0.401231586933136
+      },
+      {
+        "text": "X",
+        "confidence": 0.9886032289078663
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.7010127305984497
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_071": {
+    "crop_id": "slide_002_yellow_071",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_071.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_071",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1645,
+      385,
+      76,
+      101
+    ],
+    "crop_bbox": [
+      1474,
+      96,
+      1994,
+      649
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 52.16213653078577,
+    "quality_metrics": {
+      "overall_score": 52.16,
+      "white_space_ratio": 0.719,
+      "white_space_score": 0.281,
+      "content_density": 0.264,
+      "text_present": true,
+      "text_confidence": 0.9,
+      "contrast": 0.733,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9999280571937561
+      },
+      {
+        "text": "BO",
+        "confidence": 0.9388793509300202
+      },
+      {
+        "text": "X",
+        "confidence": 0.9657139143080862
+      },
+      {
+        "text": "20 0",
+        "confidence": 0.4047111735504778
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_072": {
+    "crop_id": "slide_002_yellow_072",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_072.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_072",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1000,
+      342,
+      84,
+      46
+    ],
+    "crop_bbox": [
+      900,
+      72,
+      1370,
+      614
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 50.49347224776327,
+    "quality_metrics": {
+      "overall_score": 50.49,
+      "white_space_ratio": 0.773,
+      "white_space_score": 0.227,
+      "content_density": 0.24,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.633,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "134.0",
+        "confidence": 0.7744950435031832
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999626278877258
+      },
+      {
+        "text": "543",
+        "confidence": 0.8627821207046509
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.5497086515872911
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_073": {
+    "crop_id": "slide_002_yellow_073",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_073.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_073",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2645,
+      336,
+      96,
+      18
+    ],
+    "crop_bbox": [
+      2395,
+      86,
+      2991,
+      604
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 58.174086037416,
+    "quality_metrics": {
+      "overall_score": 58.17,
+      "white_space_ratio": 0.725,
+      "white_space_score": 0.275,
+      "content_density": 0.433,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.705,
+      "sharpness": 1.0
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_074": {
+    "crop_id": "slide_002_yellow_074",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_074.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_074",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2492,
+      336,
+      149,
+      18
+    ],
+    "crop_bbox": [
+      2281,
+      236,
+      2741,
+      499
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 59.72449900358586,
+    "quality_metrics": {
+      "overall_score": 59.72,
+      "white_space_ratio": 0.685,
+      "white_space_score": 0.315,
+      "content_density": 0.386,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.781,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Wrl",
+        "confidence": 0.49992646663356144
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_075": {
+    "crop_id": "slide_002_yellow_075",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_075.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_075",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2645,
+      315,
+      125,
+      17
+    ],
+    "crop_bbox": [
+      2395,
+      65,
+      3000,
+      582
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 55.57496699477582,
+    "quality_metrics": {
+      "overall_score": 55.57,
+      "white_space_ratio": 0.715,
+      "white_space_score": 0.285,
+      "content_density": 0.316,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.706,
+      "sharpness": 0.649
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_076": {
+    "crop_id": "slide_002_yellow_076",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_076.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_076",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2491,
+      315,
+      150,
+      17
+    ],
+    "crop_bbox": [
+      2250,
+      215,
+      2741,
+      499
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 59.15102486623659,
+    "quality_metrics": {
+      "overall_score": 59.15,
+      "white_space_ratio": 0.696,
+      "white_space_score": 0.304,
+      "content_density": 0.396,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.756,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "L",
+        "confidence": 0.4574484322471086
+      },
+      {
+        "text": "Wrl",
+        "confidence": 0.49011508777252527
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_077": {
+    "crop_id": "slide_002_yellow_077",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_077.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_077",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2645,
+      293,
+      125,
+      18
+    ],
+    "crop_bbox": [
+      2395,
+      43,
+      3000,
+      561
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 56.05533391429297,
+    "quality_metrics": {
+      "overall_score": 56.06,
+      "white_space_ratio": 0.714,
+      "white_space_score": 0.286,
+      "content_density": 0.32,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.724,
+      "sharpness": 0.678
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_yellow_078": {
+    "crop_id": "slide_002_yellow_078",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_078.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_078",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2492,
+      293,
+      149,
+      18
+    ],
+    "crop_bbox": [
+      2281,
+      193,
+      2741,
+      499
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 62.326984813886156,
+    "quality_metrics": {
+      "overall_score": 62.33,
+      "white_space_ratio": 0.651,
+      "white_space_score": 0.349,
+      "content_density": 0.442,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.792,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Wrl",
+        "confidence": 0.49992646663356144
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_079": {
+    "crop_id": "slide_002_yellow_079",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_079.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_079",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1639,
+      285,
+      101,
+      34
+    ],
+    "crop_bbox": [
+      1474,
+      95,
+      1994,
+      569
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 51.01908471006962,
+    "quality_metrics": {
+      "overall_score": 51.02,
+      "white_space_ratio": 0.707,
+      "white_space_score": 0.293,
+      "content_density": 0.258,
+      "text_present": true,
+      "text_confidence": 0.85,
+      "contrast": 0.726,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "DONE",
+        "confidence": 0.9999268054962158
+      },
+      {
+        "text": "0",
+        "confidence": 0.9696508063146645
+      },
+      {
+        "text": "M185",
+        "confidence": 0.4713350236415863
+      },
+      {
+        "text": "X",
+        "confidence": 0.9479903345891358
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_080": {
+    "crop_id": "slide_002_yellow_080",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_080.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_080",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1238,
+      240,
+      210,
+      129
+    ],
+    "crop_bbox": [
+      929,
+      0,
+      1734,
+      469
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 46.810218360589076,
+    "quality_metrics": {
+      "overall_score": 46.81,
+      "white_space_ratio": 0.805,
+      "white_space_score": 0.195,
+      "content_density": 0.163,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.595,
+      "sharpness": 0.828
+    },
+    "text_detected": [
+      {
+        "text": "Updated-Nithyanantham",
+        "confidence": 0.9594423893703179
+      },
+      {
+        "text": "134.0",
+        "confidence": 0.8702462547586043
+      },
+      {
+        "text": "R=",
+        "confidence": 0.5445972005631566
+      },
+      {
+        "text": "MOUNTING",
+        "confidence": 0.8948146384539297
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9998539090156555
+      },
+      {
+        "text": "SURFACE",
+        "confidence": 0.9993371424063862
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_081": {
+    "crop_id": "slide_002_yellow_081",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_081.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_081",
+    "mark_type": "yellow",
+    "original_bbox": [
+      1198,
+      159,
+      101,
+      53
+    ],
+    "crop_bbox": [
+      928,
+      0,
+      1733,
+      486
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.14210566625712,
+    "quality_metrics": {
+      "overall_score": 47.14,
+      "white_space_ratio": 0.802,
+      "white_space_score": 0.198,
+      "content_density": 0.171,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.597,
+      "sharpness": 0.815
+    },
+    "text_detected": [
+      {
+        "text": "Updated-Nithyanantham",
+        "confidence": 0.7476571446691894
+      },
+      {
+        "text": "134.0",
+        "confidence": 0.8702462547586043
+      },
+      {
+        "text": "R=",
+        "confidence": 0.5445972005631566
+      },
+      {
+        "text": "MOUNTING",
+        "confidence": 0.8948146384539297
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999626278877258
+      },
+      {
+        "text": "SURFACE",
+        "confidence": 0.9993371424063862
+      },
+      {
+        "text": "543'",
+        "confidence": 0.6798743605613708
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_yellow_082": {
+    "crop_id": "slide_002_yellow_082",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_yellow_082.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_yellow_082",
+    "mark_type": "yellow",
+    "original_bbox": [
+      2352,
+      68,
+      63,
+      31
+    ],
+    "crop_bbox": [
+      2102,
+      0,
+      2665,
+      349
+    ],
+    "padding_applied": {
+      "left": 250,
+      "right": 250,
+      "top": 250,
+      "bottom": 250
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 37.50199346447246,
+    "quality_metrics": {
+      "overall_score": 37.5,
+      "white_space_ratio": 0.732,
+      "white_space_score": 0.268,
+      "content_density": 0.312,
+      "text_present": true,
+      "text_confidence": 0.3,
+      "contrast": 0.708,
+      "sharpness": 1.0
+    },
+    "text_detected": [],
+    "text_aware": false
+  },
+  "slide_002_green_001": {
+    "crop_id": "slide_002_green_001",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_001.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_001",
+    "mark_type": "green",
+    "original_bbox": [
+      113,
+      1556,
+      93,
+      80
+    ],
+    "crop_bbox": [
+      13,
+      1436,
+      648,
+      1688
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 39.99953369487659,
+    "quality_metrics": {
+      "overall_score": 40.0,
+      "white_space_ratio": 0.867,
+      "white_space_score": 0.133,
+      "content_density": 0.066,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.468,
+      "sharpness": 0.082
+    },
+    "text_detected": [
+      {
+        "text": "CREATIVE",
+        "confidence": 0.9945252321264213
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_002": {
+    "crop_id": "slide_002_green_002",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_002.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_002",
+    "mark_type": "green",
+    "original_bbox": [
+      200,
+      878,
+      139,
+      84
+    ],
+    "crop_bbox": [
+      0,
+      623,
+      528,
+      1062
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 23.20372794956358,
+    "quality_metrics": {
+      "overall_score": 23.2,
+      "white_space_ratio": 0.751,
+      "white_space_score": 0.249,
+      "content_density": 0.113,
+      "text_present": false,
+      "text_confidence": 0.0,
+      "contrast": 0.646,
+      "sharpness": 0.996
+    },
+    "text_detected": [
+      {
+        "text": "Its chopping",
+        "confidence": 0.9999928253716692
+      },
+      {
+        "text": "edge, dim not req",
+        "confidence": 0.9764278683908332
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999764821395298
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_003": {
+    "crop_id": "slide_002_green_003",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_003.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_003",
+    "mark_type": "green",
+    "original_bbox": [
+      73,
+      703,
+      393,
+      140
+    ],
+    "crop_bbox": [
+      0,
+      603,
+      566,
+      1042
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 22.6482411570336,
+    "quality_metrics": {
+      "overall_score": 22.65,
+      "white_space_ratio": 0.776,
+      "white_space_score": 0.224,
+      "content_density": 0.122,
+      "text_present": false,
+      "text_confidence": 0.0,
+      "contrast": 0.643,
+      "sharpness": 0.994
+    },
+    "text_detected": [
+      {
+        "text": "Its chopping",
+        "confidence": 0.982403393414896
+      },
+      {
+        "text": "edge, dim not req",
+        "confidence": 0.7018567224376319
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999489184017407
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_004": {
+    "crop_id": "slide_002_green_004",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_004.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_004",
+    "mark_type": "green",
+    "original_bbox": [
+      1048,
+      688,
+      193,
+      85
+    ],
+    "crop_bbox": [
+      948,
+      510,
+      1512,
+      1003
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 47.24050505102721,
+    "quality_metrics": {
+      "overall_score": 47.24,
+      "white_space_ratio": 0.803,
+      "white_space_score": 0.197,
+      "content_density": 0.211,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.553,
+      "sharpness": 0.933
+    },
+    "text_detected": [
+      {
+        "text": "R !0",
+        "confidence": 0.5378979935019904
+      },
+      {
+        "text": "R",
+        "confidence": 0.9999187009169788
+      },
+      {
+        "text": "15.0",
+        "confidence": 0.6766029000282288
+      },
+      {
+        "text": "5.0",
+        "confidence": 0.4700567323863876
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999130964279175
+      },
+      {
+        "text": "3",
+        "confidence": 0.9998545699546071
+      },
+      {
+        "text": "2",
+        "confidence": 0.6151852527196446
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_005": {
+    "crop_id": "slide_002_green_005",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_005.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_005",
+    "mark_type": "green",
+    "original_bbox": [
+      2063,
+      409,
+      139,
+      85
+    ],
+    "crop_bbox": [
+      1756,
+      87,
+      2343,
+      594
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 42.05043029252986,
+    "quality_metrics": {
+      "overall_score": 42.05,
+      "white_space_ratio": 0.694,
+      "white_space_score": 0.306,
+      "content_density": 0.212,
+      "text_present": true,
+      "text_confidence": 0.5,
+      "contrast": 0.754,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Cut dim 20.0",
+        "confidence": 0.9919660684660966
+      },
+      {
+        "text": "ordinate given,",
+        "confidence": 0.851491545947716
+      },
+      {
+        "text": "start not req here",
+        "confidence": 0.9986743123726266
+      },
+      {
+        "text": "X",
+        "confidence": 0.9615359130693832
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999677999595818
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_006": {
+    "crop_id": "slide_002_green_006",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_006.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_006",
+    "mark_type": "green",
+    "original_bbox": [
+      1005,
+      241,
+      193,
+      85
+    ],
+    "crop_bbox": [
+      905,
+      70,
+      1523,
+      612
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 49.39418030953821,
+    "quality_metrics": {
+      "overall_score": 49.39,
+      "white_space_ratio": 0.778,
+      "white_space_score": 0.222,
+      "content_density": 0.198,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.639,
+      "sharpness": 0.679
+    },
+    "text_detected": [
+      {
+        "text": "134.0",
+        "confidence": 0.8934889457128973
+      },
+      {
+        "text": "R=",
+        "confidence": 0.5754854609189889
+      },
+      {
+        "text": "MOUNTING",
+        "confidence": 0.8047720535835635
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.999735951423645
+      },
+      {
+        "text": "SURFACE",
+        "confidence": 0.9992182179480077
+      },
+      {
+        "text": "5 43'",
+        "confidence": 0.5599391446560821
+      },
+      {
+        "text": "20.0",
+        "confidence": 0.6152683443975515
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_007": {
+    "crop_id": "slide_002_green_007",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_007.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_007",
+    "mark_type": "green",
+    "original_bbox": [
+      142,
+      241,
+      269,
+      120
+    ],
+    "crop_bbox": [
+      42,
+      49,
+      511,
+      461
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 27.829270802192084,
+    "quality_metrics": {
+      "overall_score": 27.83,
+      "white_space_ratio": 0.705,
+      "white_space_score": 0.295,
+      "content_density": 0.124,
+      "text_present": false,
+      "text_confidence": 0.0,
+      "contrast": 0.794,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Back check-OK",
+        "confidence": 0.831672570755388
+      },
+      {
+        "text": "REWORK",
+        "confidence": 0.9998297596167471
+      },
+      {
+        "text": "done",
+        "confidence": 0.9999983310699463
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_008": {
+    "crop_id": "slide_002_green_008",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_008.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_008",
+    "mark_type": "green",
+    "original_bbox": [
+      268,
+      218,
+      184,
+      21
+    ],
+    "crop_bbox": [
+      51,
+      49,
+      552,
+      445
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 25.967125641494615,
+    "quality_metrics": {
+      "overall_score": 25.97,
+      "white_space_ratio": 0.739,
+      "white_space_score": 0.261,
+      "content_density": 0.119,
+      "text_present": false,
+      "text_confidence": 0.0,
+      "contrast": 0.758,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Back check-OK",
+        "confidence": 0.831672570755388
+      },
+      {
+        "text": "REWORK",
+        "confidence": 0.9998297596167471
+      },
+      {
+        "text": "done",
+        "confidence": 0.9999983310699463
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_009": {
+    "crop_id": "slide_002_green_009",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_009.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_009",
+    "mark_type": "green",
+    "original_bbox": [
+      1549,
+      173,
+      193,
+      85
+    ],
+    "crop_bbox": [
+      1099,
+      0,
+      1842,
+      422
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.9160627393094,
+    "quality_metrics": {
+      "overall_score": 45.92,
+      "white_space_ratio": 0.809,
+      "white_space_score": 0.191,
+      "content_density": 0.133,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.593,
+      "sharpness": 0.78
+    },
+    "text_detected": [
+      {
+        "text": "Jpdated-Nithyanantham",
+        "confidence": 0.9349172498425525
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999634623527527
+      },
+      {
+        "text": "BO_",
+        "confidence": 0.9247026796585864
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_010": {
+    "crop_id": "slide_002_green_010",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_010.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_010",
+    "mark_type": "green",
+    "original_bbox": [
+      1899,
+      167,
+      373,
+      196
+    ],
+    "crop_bbox": [
+      1799,
+      67,
+      2372,
+      575
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        512,
+        512
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 52.2414074580103,
+    "quality_metrics": {
+      "overall_score": 52.24,
+      "white_space_ratio": 0.682,
+      "white_space_score": 0.318,
+      "content_density": 0.207,
+      "text_present": true,
+      "text_confidence": 0.9,
+      "contrast": 0.751,
+      "sharpness": 1.0
+    },
+    "text_detected": [
+      {
+        "text": "Cut dim 20.0",
+        "confidence": 0.8893723218568741
+      },
+      {
+        "text": "ordinate given,",
+        "confidence": 0.8781080902752161
+      },
+      {
+        "text": "start not req here",
+        "confidence": 0.9070566743529558
+      },
+      {
+        "text": "NA",
+        "confidence": 0.9999887889567027
+      }
+    ],
+    "text_aware": true
+  },
+  "slide_002_green_011": {
+    "crop_id": "slide_002_green_011",
+    "crop_files": {
+      "default": "output\\crops_enhanced\\detections\\slide_002_green_011.png"
+    },
+    "source_image": "slide_002",
+    "mark_id": "slide_002_green_011",
+    "mark_type": "green",
+    "original_bbox": [
+      1147,
+      31,
+      516,
+      84
+    ],
+    "crop_bbox": [
+      1047,
+      0,
+      1810,
+      401
+    ],
+    "padding_applied": {
+      "uniform": 100
+    },
+    "crop_sizes": {
+      "default": [
+        768,
+        768
+      ]
+    },
+    "confidence": "high",
+    "quality_score": 45.67890238891828,
+    "quality_metrics": {
+      "overall_score": 45.68,
+      "white_space_ratio": 0.814,
+      "white_space_score": 0.186,
+      "content_density": 0.135,
+      "text_present": true,
+      "text_confidence": 1.0,
+      "contrast": 0.587,
+      "sharpness": 0.733
+    },
+    "text_detected": [
+      {
+        "text": "Updated-Nithyanantham",
+        "confidence": 0.8971116012965885
+      },
+      {
+        "text": "R=",
+        "confidence": 0.5754854609189889
+      },
+      {
+        "text": "DONE",
+        "confidence": 0.9999669194221497
+      },
+      {
+        "text": "MOUNTING",
+        "confidence": 0.7934202006608139
+      },
+      {
+        "text": "SURFACE",
+        "confidence": 0.9982654100769313
+      }
+    ],
+    "text_aware": true
+  }
+}

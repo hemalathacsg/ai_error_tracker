@@ -1,0 +1,301 @@
+[
+  {
+    "cluster_id": "slide_002_cluster_001",
+    "slide": "slide_002",
+    "bbox": [
+      1576,
+      421,
+      113,
+      481
+    ],
+    "quality_score": 51.05,
+    "has_text": true,
+    "text_preview": "rect information in title block in GA"
+  },
+  {
+    "cluster_id": "slide_003_cluster_001",
+    "slide": "slide_003",
+    "bbox": [
+      855,
+      563,
+      86,
+      110
+    ],
+    "quality_score": 40.82,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_004_cluster_001",
+    "slide": "slide_004",
+    "bbox": [
+      885,
+      425,
+      731,
+      1005
+    ],
+    "quality_score": 46.96,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_005_cluster_001",
+    "slide": "slide_005",
+    "bbox": [
+      2322,
+      1142,
+      542,
+      356
+    ],
+    "quality_score": 46.95,
+    "has_text": true,
+    "text_preview": "5"
+  },
+  {
+    "cluster_id": "slide_005_cluster_002",
+    "slide": "slide_005",
+    "bbox": [
+      349,
+      851,
+      1144,
+      293
+    ],
+    "quality_score": 51.07,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_005_cluster_003",
+    "slide": "slide_005",
+    "bbox": [
+      1296,
+      706,
+      968,
+      484
+    ],
+    "quality_score": 56.31,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_005_cluster_004",
+    "slide": "slide_005",
+    "bbox": [
+      876,
+      0,
+      1191,
+      618
+    ],
+    "quality_score": 58.38,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_006_cluster_001",
+    "slide": "slide_006",
+    "bbox": [
+      1039,
+      112,
+      1961,
+      1122
+    ],
+    "quality_score": 48.22,
+    "has_text": true,
+    "text_preview": "Add correct pa"
+  },
+  {
+    "cluster_id": "slide_008_cluster_002",
+    "slide": "slide_008",
+    "bbox": [
+      716,
+      155,
+      818,
+      663
+    ],
+    "quality_score": 47.32,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_008_cluster_003",
+    "slide": "slide_008",
+    "bbox": [
+      1868,
+      100,
+      774,
+      686
+    ],
+    "quality_score": 44.51,
+    "has_text": true,
+    "text_preview": "THIS SIDE"
+  },
+  {
+    "cluster_id": "slide_009_cluster_001",
+    "slide": "slide_009",
+    "bbox": [
+      2218,
+      1022,
+      573,
+      407
+    ],
+    "quality_score": 46.69,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_009_cluster_003",
+    "slide": "slide_009",
+    "bbox": [
+      778,
+      673,
+      1345,
+      532
+    ],
+    "quality_score": 56.67,
+    "has_text": true,
+    "text_preview": "quired"
+  },
+  {
+    "cluster_id": "slide_009_cluster_004",
+    "slide": "slide_009",
+    "bbox": [
+      1307,
+      544,
+      193,
+      71
+    ],
+    "quality_score": 55.33,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_009_cluster_005",
+    "slide": "slide_009",
+    "bbox": [
+      1456,
+      19,
+      968,
+      596
+    ],
+    "quality_score": 55.28,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_009_cluster_006",
+    "slide": "slide_009",
+    "bbox": [
+      749,
+      6,
+      562,
+      537
+    ],
+    "quality_score": 53.45,
+    "has_text": true,
+    "text_preview": "avantha"
+  },
+  {
+    "cluster_id": "slide_010_cluster_001",
+    "slide": "slide_010",
+    "bbox": [
+      1039,
+      70,
+      1928,
+      1164
+    ],
+    "quality_score": 48.0,
+    "has_text": true,
+    "text_preview": "002"
+  },
+  {
+    "cluster_id": "slide_012_cluster_004",
+    "slide": "slide_012",
+    "bbox": [
+      1597,
+      377,
+      502,
+      187
+    ],
+    "quality_score": 45.72,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_013_cluster_003",
+    "slide": "slide_013",
+    "bbox": [
+      710,
+      130,
+      524,
+      1127
+    ],
+    "quality_score": 44.8,
+    "has_text": true,
+    "text_preview": "dimension"
+  },
+  {
+    "cluster_id": "slide_015_cluster_001",
+    "slide": "slide_015",
+    "bbox": [
+      914,
+      53,
+      628,
+      858
+    ],
+    "quality_score": 51.06,
+    "has_text": true,
+    "text_preview": "Finger"
+  },
+  {
+    "cluster_id": "slide_018_cluster_002",
+    "slide": "slide_018",
+    "bbox": [
+      2745,
+      335,
+      94,
+      109
+    ],
+    "quality_score": 51.14,
+    "has_text": true,
+    "text_preview": "Done"
+  },
+  {
+    "cluster_id": "slide_021_cluster_001",
+    "slide": "slide_021",
+    "bbox": [
+      1579,
+      524,
+      150,
+      126
+    ],
+    "quality_score": 40.99,
+    "has_text": true,
+    "text_preview": "3060275410-A"
+  },
+  {
+    "cluster_id": "slide_022_cluster_001",
+    "slide": "slide_022",
+    "bbox": [
+      395,
+      779,
+      2254,
+      130
+    ],
+    "quality_score": 43.08,
+    "has_text": true,
+    "text_preview": "NAME"
+  },
+  {
+    "cluster_id": "slide_022_cluster_002",
+    "slide": "slide_022",
+    "bbox": [
+      2114,
+      155,
+      511,
+      442
+    ],
+    "quality_score": 56.08,
+    "has_text": true,
+    "text_preview": "3"
+  }
+]

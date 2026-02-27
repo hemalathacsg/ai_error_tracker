@@ -1,0 +1,4 @@
+2026-01-30 14:43:30.493 | INFO     | src.utils.text_detection:__init__:44 - EasyOCR initialized successfully
+2026-01-30 14:43:30.493 | INFO     | __main__:__init__:99 - ✅ Text detection enabled
+2026-01-30 14:43:30.493 | INFO     | __main__:__init__:105 - ✅ Quality assessment enabled
+2026-01-30 14:43:30.495 | INFO     | __main__:process_batch:334 - Batch routing from: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\red_detections.json

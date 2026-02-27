@@ -1,0 +1,160 @@
+2026-01-30 15:18:17.266 | INFO     | __main__:detect_batch:219 - Batch red detection: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.266 | INFO     | __main__:detect_batch:234 - Found 22 images to process
+2026-01-30 15:18:17.266 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.266 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_enhanced.png
+2026-01-30 15:18:17.323 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.337 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.349 | DEBUG    | __main__:detect_red:112 - Red detection: 22322 pixels
+2026-01-30 15:18:17.350 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.387 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_red_mask.png
+2026-01-30 15:18:17.387 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 22,322 pixels
+2026-01-30 15:18:17.389 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_enhanced.png
+2026-01-30 15:18:17.422 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.425 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.435 | DEBUG    | __main__:detect_red:112 - Red detection: 10214 pixels
+2026-01-30 15:18:17.435 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.466 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_red_mask.png
+2026-01-30 15:18:17.466 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 10,214 pixels
+2026-01-30 15:18:17.466 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_enhanced.png
+2026-01-30 15:18:17.498 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.506 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.516 | DEBUG    | __main__:detect_red:112 - Red detection: 6301 pixels
+2026-01-30 15:18:17.518 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.556 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_red_mask.png
+2026-01-30 15:18:17.557 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 6,301 pixels
+2026-01-30 15:18:17.558 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_enhanced.png
+2026-01-30 15:18:17.587 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.597 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.611 | DEBUG    | __main__:detect_red:112 - Red detection: 18177 pixels
+2026-01-30 15:18:17.611 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.635 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_red_mask.png
+2026-01-30 15:18:17.635 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 18,177 pixels
+2026-01-30 15:18:17.647 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_enhanced.png
+2026-01-30 15:18:17.683 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.688 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.688 | DEBUG    | __main__:detect_red:112 - Red detection: 53153 pixels
+2026-01-30 15:18:17.699 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.733 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_red_mask.png
+2026-01-30 15:18:17.733 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 53,153 pixels
+2026-01-30 15:18:17.735 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_enhanced.png
+2026-01-30 15:18:17.762 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.773 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.778 | DEBUG    | __main__:detect_red:112 - Red detection: 49423 pixels
+2026-01-30 15:18:17.778 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.818 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_red_mask.png
+2026-01-30 15:18:17.820 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 49,423 pixels
+2026-01-30 15:18:17.822 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_enhanced.png
+2026-01-30 15:18:17.857 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.861 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.871 | DEBUG    | __main__:detect_red:112 - Red detection: 12857 pixels
+2026-01-30 15:18:17.871 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.902 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_red_mask.png
+2026-01-30 15:18:17.902 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 12,857 pixels
+2026-01-30 15:18:17.902 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_enhanced.png
+2026-01-30 15:18:17.934 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:17.946 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:17.952 | DEBUG    | __main__:detect_red:112 - Red detection: 26391 pixels
+2026-01-30 15:18:17.952 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:17.992 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_red_mask.png
+2026-01-30 15:18:17.992 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 26,391 pixels
+2026-01-30 15:18:17.995 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_enhanced.png
+2026-01-30 15:18:18.029 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.034 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.045 | DEBUG    | __main__:detect_red:112 - Red detection: 49951 pixels
+2026-01-30 15:18:18.045 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.078 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_red_mask.png
+2026-01-30 15:18:18.078 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 49,951 pixels
+2026-01-30 15:18:18.078 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_enhanced.png
+2026-01-30 15:18:18.110 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.118 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.125 | DEBUG    | __main__:detect_red:112 - Red detection: 42938 pixels
+2026-01-30 15:18:18.125 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.157 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_red_mask.png
+2026-01-30 15:18:18.157 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 42,938 pixels
+2026-01-30 15:18:18.157 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_enhanced.png
+2026-01-30 15:18:18.189 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.197 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.205 | DEBUG    | __main__:detect_red:112 - Red detection: 12171 pixels
+2026-01-30 15:18:18.205 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.237 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_red_mask.png
+2026-01-30 15:18:18.237 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 12,171 pixels
+2026-01-30 15:18:18.237 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_enhanced.png
+2026-01-30 15:18:18.269 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.284 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.284 | DEBUG    | __main__:detect_red:112 - Red detection: 30110 pixels
+2026-01-30 15:18:18.284 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.323 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_red_mask.png
+2026-01-30 15:18:18.323 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 30,110 pixels
+2026-01-30 15:18:18.336 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_enhanced.png
+2026-01-30 15:18:18.377 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.382 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.390 | DEBUG    | __main__:detect_red:112 - Red detection: 38802 pixels
+2026-01-30 15:18:18.390 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.423 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_red_mask.png
+2026-01-30 15:18:18.423 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 38,802 pixels
+2026-01-30 15:18:18.423 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_enhanced.png
+2026-01-30 15:18:18.449 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.459 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.465 | DEBUG    | __main__:detect_red:112 - Red detection: 6643 pixels
+2026-01-30 15:18:18.465 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.497 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_red_mask.png
+2026-01-30 15:18:18.497 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 6,643 pixels
+2026-01-30 15:18:18.497 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_enhanced.png
+2026-01-30 15:18:18.529 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.545 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.551 | DEBUG    | __main__:detect_red:112 - Red detection: 6428 pixels
+2026-01-30 15:18:18.551 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.577 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_red_mask.png
+2026-01-30 15:18:18.577 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 6,428 pixels
+2026-01-30 15:18:18.577 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_enhanced.png
+2026-01-30 15:18:18.625 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.628 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.628 | DEBUG    | __main__:detect_red:112 - Red detection: 25988 pixels
+2026-01-30 15:18:18.641 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.673 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_red_mask.png
+2026-01-30 15:18:18.673 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 25,988 pixels
+2026-01-30 15:18:18.679 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_enhanced.png
+2026-01-30 15:18:18.705 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.717 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.723 | DEBUG    | __main__:detect_red:112 - Red detection: 21854 pixels
+2026-01-30 15:18:18.723 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.768 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_red_mask.png
+2026-01-30 15:18:18.768 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 21,854 pixels
+2026-01-30 15:18:18.768 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_enhanced.png
+2026-01-30 15:18:18.806 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.810 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.820 | DEBUG    | __main__:detect_red:112 - Red detection: 18019 pixels
+2026-01-30 15:18:18.824 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.859 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_red_mask.png
+2026-01-30 15:18:18.859 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 18,019 pixels
+2026-01-30 15:18:18.861 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_enhanced.png
+2026-01-30 15:18:18.887 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.899 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:18.911 | DEBUG    | __main__:detect_red:112 - Red detection: 40855 pixels
+2026-01-30 15:18:18.913 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:18.952 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_red_mask.png
+2026-01-30 15:18:18.952 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 40,855 pixels
+2026-01-30 15:18:18.952 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_enhanced.png
+2026-01-30 15:18:18.984 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:18.998 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:19.000 | DEBUG    | __main__:detect_red:112 - Red detection: 34074 pixels
+2026-01-30 15:18:19.000 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:19.048 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_red_mask.png
+2026-01-30 15:18:19.048 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 34,074 pixels
+2026-01-30 15:18:19.048 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_enhanced.png
+2026-01-30 15:18:19.070 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.082 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:19.082 | DEBUG    | __main__:detect_red:112 - Red detection: 8438 pixels
+2026-01-30 15:18:19.082 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:19.128 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_red_mask.png
+2026-01-30 15:18:19.128 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 8,438 pixels
+2026-01-30 15:18:19.128 | INFO     | __main__:detect_red_marks:131 - Detecting red marks: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_enhanced.png
+2026-01-30 15:18:19.160 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.171 | DEBUG    | __main__:detect_red_marks:155 - Converted to HSV: (1688, 3000, 3)
+2026-01-30 15:18:19.176 | DEBUG    | __main__:detect_red:112 - Red detection: 55573 pixels
+2026-01-30 15:18:19.176 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:19.208 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_red_mask.png
+2026-01-30 15:18:19.208 | INFO     | __main__:detect_red_marks:179 - ✅ Red detection complete: 55,573 pixels
+2026-01-30 15:18:19.208 | INFO     | __main__:detect_batch:274 - ✅ Saved detection summary: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\red_detections.json
+2026-01-30 15:18:19.208 | INFO     | __main__:detect_batch:275 - ✅ Batch complete: 22/22 successful
+2026-01-30 15:18:19.208 | INFO     | __main__:detect_batch:276 -    Total red pixels detected: 590,682

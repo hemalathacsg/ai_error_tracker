@@ -1,0 +1,131 @@
+2026-01-28 14:41:58.130 | INFO     | src.utils.text_detection:__init__:44 - EasyOCR initialized successfully
+2026-01-28 14:41:58.131 | INFO     | __main__:__init__:44 - ✅ Text-aware cropping enabled
+2026-01-28 14:41:58.131 | INFO     | __main__:process_vlm_queue:246 - Processing VLM queue: output/routing/2D-QC_T100309-U06-LR-001_SM_With-short-Codes/vlm_queue.json
+2026-01-28 14:41:58.133 | INFO     | __main__:process_vlm_queue:252 - VLM queue has 14 candidates
+2026-01-28 14:41:58.134 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output/crops/routing
+2026-01-28 14:41:58.135 | INFO     | __main__:process_vlm_queue:278 - Processing slide comparison_slide_002: 6 candidates
+2026-01-28 14:41:58.247 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\comparison_slide_002_enhanced.png, Shape: (1688, 6000, 3)
+2026-01-28 14:41:58.250 | INFO     | __main__:crop_candidate:197 - Cropping comparison_slide_002_cluster_001
+2026-01-28 14:41:58.250 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [3365, 0, 4736, 1136]
+2026-01-28 14:42:10.952 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 30 text regions
+2026-01-28 14:42:10.953 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 19 relevant text regions near mark
+2026-01-28 14:42:10.953 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 19 text regions
+2026-01-28 14:42:10.954 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [3563, 103, 4513, 1038]
+2026-01-28 14:42:11.014 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\comparison_slide_002_cluster_001.png
+2026-01-28 14:42:11.016 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\comparison_slide_002_cluster_001.png
+2026-01-28 14:42:11.016 | INFO     | __main__:crop_candidate:197 - Cropping comparison_slide_002_cluster_002
+2026-01-28 14:42:11.017 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [364, 0, 1736, 1136]
+2026-01-28 14:42:21.288 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 25 text regions
+2026-01-28 14:42:21.288 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 15 relevant text regions near mark
+2026-01-28 14:42:21.289 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 15 text regions
+2026-01-28 14:42:21.289 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [562, 162, 1512, 1038]
+2026-01-28 14:42:21.321 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\comparison_slide_002_cluster_002.png
+2026-01-28 14:42:21.322 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\comparison_slide_002_cluster_002.png
+2026-01-28 14:42:21.322 | INFO     | __main__:crop_candidate:197 - Cropping comparison_slide_002_cluster_003
+2026-01-28 14:42:21.322 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [2672, 226, 4156, 1244]
+2026-01-28 14:42:30.113 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 17 text regions
+2026-01-28 14:42:30.113 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 7 relevant text regions near mark
+2026-01-28 14:42:30.114 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 7 text regions
+2026-01-28 14:42:30.114 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [2972, 421, 3894, 1043]
+2026-01-28 14:42:30.144 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\comparison_slide_002_cluster_003.png
+2026-01-28 14:42:30.144 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\comparison_slide_002_cluster_003.png
+2026-01-28 14:42:30.145 | INFO     | __main__:crop_candidate:197 - Cropping comparison_slide_002_cluster_004
+2026-01-28 14:42:30.145 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [0, 226, 1156, 1244]
+2026-01-28 14:42:36.024 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 17 text regions
+2026-01-28 14:42:36.025 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 7 relevant text regions near mark
+2026-01-28 14:42:36.025 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 7 text regions
+2026-01-28 14:42:36.026 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [0, 421, 896, 1043]
+2026-01-28 14:42:36.049 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\comparison_slide_002_cluster_004.png
+2026-01-28 14:42:36.050 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\comparison_slide_002_cluster_004.png
+2026-01-28 14:42:36.050 | INFO     | __main__:crop_candidate:197 - Cropping comparison_slide_002_cluster_005
+2026-01-28 14:42:36.051 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [4230, 0, 5673, 937]
+2026-01-28 14:42:44.440 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 17 text regions
+2026-01-28 14:42:44.441 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 14:42:44.441 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 8 text regions
+2026-01-28 14:42:44.441 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [4472, 66, 5373, 648]
+2026-01-28 14:42:44.473 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\comparison_slide_002_cluster_005.png
+2026-01-28 14:42:44.473 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\comparison_slide_002_cluster_005.png
+2026-01-28 14:42:44.474 | INFO     | __main__:crop_candidate:197 - Cropping comparison_slide_002_cluster_006
+2026-01-28 14:42:44.474 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1230, 0, 2673, 938]
+2026-01-28 14:42:53.128 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 20 text regions
+2026-01-28 14:42:53.129 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 14:42:53.129 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 8 text regions
+2026-01-28 14:42:53.129 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [1473, 66, 2373, 648]
+2026-01-28 14:42:53.154 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\comparison_slide_002_cluster_006.png
+2026-01-28 14:42:53.154 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\comparison_slide_002_cluster_006.png
+2026-01-28 14:42:53.155 | INFO     | __main__:process_vlm_queue:278 - Processing slide slide_002: 3 candidates
+2026-01-28 14:42:53.218 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_002_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 14:42:53.221 | INFO     | __main__:crop_candidate:197 - Cropping slide_002_cluster_001
+2026-01-28 14:42:53.221 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [365, 0, 1736, 1136]
+2026-01-28 14:43:00.998 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 30 text regions
+2026-01-28 14:43:00.999 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 19 relevant text regions near mark
+2026-01-28 14:43:00.999 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 19 text regions
+2026-01-28 14:43:00.999 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [563, 103, 1513, 1038]
+2026-01-28 14:43:01.034 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_002_cluster_001.png
+2026-01-28 14:43:01.035 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_002_cluster_001.png
+2026-01-28 14:43:01.035 | INFO     | __main__:crop_candidate:197 - Cropping slide_002_cluster_002
+2026-01-28 14:43:01.035 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [0, 226, 1156, 1244]
+2026-01-28 14:43:06.837 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 17 text regions
+2026-01-28 14:43:06.838 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 7 relevant text regions near mark
+2026-01-28 14:43:06.838 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 7 text regions
+2026-01-28 14:43:06.838 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [0, 421, 894, 1043]
+2026-01-28 14:43:06.873 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_002_cluster_002.png
+2026-01-28 14:43:06.874 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_002_cluster_002.png
+2026-01-28 14:43:06.874 | INFO     | __main__:crop_candidate:197 - Cropping slide_002_cluster_003
+2026-01-28 14:43:06.874 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1230, 0, 2673, 937]
+2026-01-28 14:43:15.113 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 17 text regions
+2026-01-28 14:43:15.114 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 14:43:15.114 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 8 text regions
+2026-01-28 14:43:15.115 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [1472, 66, 2373, 648]
+2026-01-28 14:43:15.142 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_002_cluster_003.png
+2026-01-28 14:43:15.143 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_002_cluster_003.png
+2026-01-28 14:43:15.143 | INFO     | __main__:process_vlm_queue:278 - Processing slide slide_004: 1 candidates
+2026-01-28 14:43:15.202 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_004_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 14:43:15.204 | INFO     | __main__:crop_candidate:197 - Cropping slide_004_cluster_001
+2026-01-28 14:43:15.204 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [925, 860, 2346, 1688]
+2026-01-28 14:43:22.028 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 12 text regions
+2026-01-28 14:43:22.029 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 4 relevant text regions near mark
+2026-01-28 14:43:22.029 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 4 text regions
+2026-01-28 14:43:22.030 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [1202, 1160, 2074, 1688]
+2026-01-28 14:43:22.052 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_004_cluster_001.png
+2026-01-28 14:43:22.053 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_004_cluster_001.png
+2026-01-28 14:43:22.054 | INFO     | __main__:process_vlm_queue:278 - Processing slide slide_006: 1 candidates
+2026-01-28 14:43:22.096 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_006_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 14:43:22.098 | INFO     | __main__:crop_candidate:197 - Cropping slide_006_cluster_001
+2026-01-28 14:43:22.098 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1411, 0, 2234, 708]
+2026-01-28 14:43:25.181 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 9 text regions
+2026-01-28 14:43:25.182 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 9 relevant text regions near mark
+2026-01-28 14:43:25.182 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 9 text regions
+2026-01-28 14:43:25.183 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [1311, 33, 2308, 432]
+2026-01-28 14:43:25.199 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_006_cluster_001.png
+2026-01-28 14:43:25.200 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_006_cluster_001.png
+2026-01-28 14:43:25.200 | INFO     | __main__:process_vlm_queue:278 - Processing slide slide_007: 1 candidates
+2026-01-28 14:43:25.252 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_007_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 14:43:25.254 | INFO     | __main__:crop_candidate:197 - Cropping slide_007_cluster_002
+2026-01-28 14:43:25.254 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1591, 0, 2467, 665]
+2026-01-28 14:43:29.168 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 25 text regions
+2026-01-28 14:43:29.168 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 17 relevant text regions near mark
+2026-01-28 14:43:29.169 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 17 text regions
+2026-01-28 14:43:29.169 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [1549, 0, 2539, 570]
+2026-01-28 14:43:29.195 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_007_cluster_002.png
+2026-01-28 14:43:29.196 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_007_cluster_002.png
+2026-01-28 14:43:29.196 | INFO     | __main__:process_vlm_queue:278 - Processing slide slide_008: 2 candidates
+2026-01-28 14:43:29.248 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_008_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 14:43:29.249 | INFO     | __main__:crop_candidate:197 - Cropping slide_008_cluster_001
+2026-01-28 14:43:29.250 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [2043, 0, 3000, 853]
+2026-01-28 14:43:33.675 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 11 text regions
+2026-01-28 14:43:33.676 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 14:43:33.676 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 8 text regions
+2026-01-28 14:43:33.677 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [2223, 0, 2778, 578]
+2026-01-28 14:43:33.705 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_008_cluster_001.png
+2026-01-28 14:43:33.705 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_008_cluster_001.png
+2026-01-28 14:43:33.706 | INFO     | __main__:crop_candidate:197 - Cropping slide_008_cluster_002
+2026-01-28 14:43:33.706 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [675, 0, 1966, 1184]
+2026-01-28 14:43:42.761 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 23 text regions
+2026-01-28 14:43:42.762 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 7 relevant text regions near mark
+2026-01-28 14:43:42.762 | DEBUG    | __main__:calculate_text_aware_bbox:102 - Found 7 text regions
+2026-01-28 14:43:42.763 | DEBUG    | src.utils.text_detection:calculate_text_aware_bbox:285 - Text-aware bbox: [975, 132, 1691, 884]
+2026-01-28 14:43:42.792 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\crops\routing\slide_008_cluster_002.png
+2026-01-28 14:43:42.792 | INFO     | __main__:crop_candidate:223 - ✅ Saved crop: output\crops\routing\slide_008_cluster_002.png
+2026-01-28 14:43:42.795 | INFO     | __main__:_update_candidates_csv:346 - Updated candidates.csv with 14 crop paths
+2026-01-28 14:43:42.795 | INFO     | __main__:process_vlm_queue:309 - ✅ Cropping complete: 14/14 successful

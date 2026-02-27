@@ -1,0 +1,158 @@
+2026-01-30 14:36:25.951 | INFO     | __main__:preprocess_batch:280 - Batch preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:25.964 | INFO     | __main__:preprocess_batch:295 - Found 22 images to preprocess
+2026-01-30 14:36:25.964 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output/preprocessed/2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:25.964 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001.png
+2026-01-30 14:36:26.046 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:26.225 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:26.439 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:26.439 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:26.884 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_enhanced.png
+2026-01-30 14:36:26.884 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_enhanced.png
+2026-01-30 14:36:26.884 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002.png
+2026-01-30 14:36:26.938 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:26.985 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:27.202 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:27.202 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:27.359 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_enhanced.png
+2026-01-30 14:36:27.359 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_enhanced.png
+2026-01-30 14:36:27.359 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003.png
+2026-01-30 14:36:27.407 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:27.459 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:27.687 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:27.695 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:27.829 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_enhanced.png
+2026-01-30 14:36:27.829 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_enhanced.png
+2026-01-30 14:36:27.843 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004.png
+2026-01-30 14:36:27.889 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:27.947 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:28.159 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:28.159 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:28.326 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_enhanced.png
+2026-01-30 14:36:28.326 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_enhanced.png
+2026-01-30 14:36:28.326 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005.png
+2026-01-30 14:36:28.389 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:28.444 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:28.688 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:28.693 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:28.906 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_enhanced.png
+2026-01-30 14:36:28.906 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_enhanced.png
+2026-01-30 14:36:28.906 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006.png
+2026-01-30 14:36:28.956 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:29.014 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:29.228 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:29.228 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:29.479 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_enhanced.png
+2026-01-30 14:36:29.479 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_enhanced.png
+2026-01-30 14:36:29.479 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007.png
+2026-01-30 14:36:29.543 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:29.603 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:29.863 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:29.866 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:30.008 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_enhanced.png
+2026-01-30 14:36:30.008 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_enhanced.png
+2026-01-30 14:36:30.008 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008.png
+2026-01-30 14:36:30.066 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:30.124 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:30.375 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:30.378 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:30.540 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_enhanced.png
+2026-01-30 14:36:30.540 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_enhanced.png
+2026-01-30 14:36:30.556 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009.png
+2026-01-30 14:36:30.620 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:30.680 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:30.926 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:30.929 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:31.102 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_enhanced.png
+2026-01-30 14:36:31.102 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_enhanced.png
+2026-01-30 14:36:31.102 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010.png
+2026-01-30 14:36:31.168 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:31.222 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:31.443 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:31.443 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:31.651 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_enhanced.png
+2026-01-30 14:36:31.651 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_enhanced.png
+2026-01-30 14:36:31.651 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011.png
+2026-01-30 14:36:31.702 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:31.760 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:31.975 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:31.977 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:32.122 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_enhanced.png
+2026-01-30 14:36:32.122 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_enhanced.png
+2026-01-30 14:36:32.140 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012.png
+2026-01-30 14:36:32.202 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:32.254 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:32.478 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:32.483 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:32.665 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_enhanced.png
+2026-01-30 14:36:32.665 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_enhanced.png
+2026-01-30 14:36:32.669 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013.png
+2026-01-30 14:36:32.719 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:32.777 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:32.993 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:32.993 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:33.194 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_enhanced.png
+2026-01-30 14:36:33.194 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_enhanced.png
+2026-01-30 14:36:33.194 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014.png
+2026-01-30 14:36:33.242 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:33.291 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:33.519 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:33.519 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:33.655 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_enhanced.png
+2026-01-30 14:36:33.655 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_enhanced.png
+2026-01-30 14:36:33.655 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015.png
+2026-01-30 14:36:33.717 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:33.778 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:33.987 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:33.987 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:34.154 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_enhanced.png
+2026-01-30 14:36:34.161 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_enhanced.png
+2026-01-30 14:36:34.164 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016.png
+2026-01-30 14:36:34.209 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:34.260 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:34.464 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:34.476 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:34.677 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_enhanced.png
+2026-01-30 14:36:34.678 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_enhanced.png
+2026-01-30 14:36:34.681 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017.png
+2026-01-30 14:36:34.741 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:34.801 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:35.010 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:35.016 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:35.218 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_enhanced.png
+2026-01-30 14:36:35.218 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_enhanced.png
+2026-01-30 14:36:35.218 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018.png
+2026-01-30 14:36:35.267 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:35.324 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:35.542 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:35.544 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:35.710 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_enhanced.png
+2026-01-30 14:36:35.718 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_enhanced.png
+2026-01-30 14:36:35.718 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019.png
+2026-01-30 14:36:35.774 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:35.830 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:36.044 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:36.044 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:36.199 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_enhanced.png
+2026-01-30 14:36:36.199 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_enhanced.png
+2026-01-30 14:36:36.203 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020.png
+2026-01-30 14:36:36.265 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:36.318 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:36.530 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:36.530 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:36.717 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_enhanced.png
+2026-01-30 14:36:36.719 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_enhanced.png
+2026-01-30 14:36:36.721 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021.png
+2026-01-30 14:36:36.765 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:36.821 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:37.029 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:37.041 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:37.201 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_enhanced.png
+2026-01-30 14:36:37.201 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_enhanced.png
+2026-01-30 14:36:37.201 | INFO     | __main__:preprocess_image:187 - Preprocessing: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022.png
+2026-01-30 14:36:37.257 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022.png, Shape: (1688, 3000, 3)
+2026-01-30 14:36:37.310 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 14:36:37.530 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 14:36:37.530 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:36:37.717 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_enhanced.png
+2026-01-30 14:36:37.717 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_enhanced.png
+2026-01-30 14:36:37.717 | INFO     | __main__:preprocess_batch:318 - ✅ Batch complete: 22/22 successful

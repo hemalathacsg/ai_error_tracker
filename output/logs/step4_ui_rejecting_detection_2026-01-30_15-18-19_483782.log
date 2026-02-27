@@ -1,0 +1,290 @@
+2026-01-30 15:18:19.483 | INFO     | __main__:detect_batch:468 - Batch detection with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:19.483 | INFO     | __main__:detect_batch:473 - Found 22 slides
+2026-01-30 15:18:19.483 | INFO     | __main__:detect_slide:412 - Processing slide: slide_001
+2026-01-30 15:18:19.483 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_red_mask.png
+2026-01-30 15:18:19.499 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.563 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.563 | INFO     | __main__:detect_red_contours:354 - Found 25 raw contours
+2026-01-30 15:18:19.563 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=4.3)
+2026-01-30 15:18:19.563 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.5)
+2026-01-30 15:18:19.563 | INFO     | __main__:detect_red_contours:383 - Valid marks: 4, UI rejected: 2
+2026-01-30 15:18:19.563 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 0
+2026-01-30 15:18:19.563 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.563 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 2
+2026-01-30 15:18:19.563 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 4 red error marks
+2026-01-30 15:18:19.578 | INFO     | __main__:detect_slide:412 - Processing slide: slide_002
+2026-01-30 15:18:19.578 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_red_mask.png
+2026-01-30 15:18:19.584 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.610 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.610 | INFO     | __main__:detect_red_contours:354 - Found 4 raw contours
+2026-01-30 15:18:19.626 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.626 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.626 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 2
+2026-01-30 15:18:19.626 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 2
+2026-01-30 15:18:19.626 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.626 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:19.626 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:19.628 | INFO     | __main__:detect_slide:412 - Processing slide: slide_003
+2026-01-30 15:18:19.628 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_red_mask.png
+2026-01-30 15:18:19.642 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.658 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_red_contours:354 - Found 5 raw contours
+2026-01-30 15:18:19.674 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.674 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 2
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 2
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_slide:412 - Processing slide: slide_004
+2026-01-30 15:18:19.674 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_red_mask.png
+2026-01-30 15:18:19.674 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.725 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_red_contours:354 - Found 4 raw contours
+2026-01-30 15:18:19.725 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.725 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 2
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 2
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_slide:412 - Processing slide: slide_005
+2026-01-30 15:18:19.725 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_red_mask.png
+2026-01-30 15:18:19.738 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.790 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.794 | INFO     | __main__:detect_red_contours:354 - Found 12 raw contours
+2026-01-30 15:18:19.797 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.799 | INFO     | __main__:detect_red_contours:383 - Valid marks: 4, UI rejected: 1
+2026-01-30 15:18:19.799 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:19.799 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.799 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:19.799 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 4 red error marks
+2026-01-30 15:18:19.801 | INFO     | __main__:detect_slide:412 - Processing slide: slide_006
+2026-01-30 15:18:19.801 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_red_mask.png
+2026-01-30 15:18:19.808 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.853 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.856 | INFO     | __main__:detect_red_contours:354 - Found 3 raw contours
+2026-01-30 15:18:19.861 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 0
+2026-01-30 15:18:19.861 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 0
+2026-01-30 15:18:19.861 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.861 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:19.861 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:19.862 | INFO     | __main__:detect_slide:412 - Processing slide: slide_007
+2026-01-30 15:18:19.863 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_red_mask.png
+2026-01-30 15:18:19.868 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.900 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_red_contours:354 - Found 26 raw contours
+2026-01-30 15:18:19.900 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.3)
+2026-01-30 15:18:19.900 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.900 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_red_contours:383 - Valid marks: 3, UI rejected: 3
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 2
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 1
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 3 red error marks
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_slide:412 - Processing slide: slide_008
+2026-01-30 15:18:19.900 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_red_mask.png
+2026-01-30 15:18:19.925 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.966 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:19.969 | INFO     | __main__:detect_red_contours:354 - Found 18 raw contours
+2026-01-30 15:18:19.969 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.7)
+2026-01-30 15:18:19.969 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.1)
+2026-01-30 15:18:19.971 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:19.971 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.3)
+2026-01-30 15:18:19.971 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.1)
+2026-01-30 15:18:19.971 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.2)
+2026-01-30 15:18:19.971 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.1)
+2026-01-30 15:18:19.973 | INFO     | __main__:detect_red_contours:383 - Valid marks: 6, UI rejected: 7
+2026-01-30 15:18:19.973 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:19.974 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:19.974 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 6
+2026-01-30 15:18:19.974 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 6 red error marks
+2026-01-30 15:18:19.974 | INFO     | __main__:detect_slide:412 - Processing slide: slide_009
+2026-01-30 15:18:19.974 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_red_mask.png
+2026-01-30 15:18:19.985 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.026 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.026 | INFO     | __main__:detect_red_contours:354 - Found 14 raw contours
+2026-01-30 15:18:20.033 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.033 | INFO     | __main__:detect_red_contours:383 - Valid marks: 7, UI rejected: 1
+2026-01-30 15:18:20.033 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:20.033 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.033 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:20.033 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 7 red error marks
+2026-01-30 15:18:20.033 | INFO     | __main__:detect_slide:412 - Processing slide: slide_010
+2026-01-30 15:18:20.033 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_red_mask.png
+2026-01-30 15:18:20.049 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.082 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.082 | INFO     | __main__:detect_red_contours:354 - Found 4 raw contours
+2026-01-30 15:18:20.082 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.098 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 1
+2026-01-30 15:18:20.098 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:20.098 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.098 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:20.098 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:20.098 | INFO     | __main__:detect_slide:412 - Processing slide: slide_011
+2026-01-30 15:18:20.098 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_red_mask.png
+2026-01-30 15:18:20.098 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.130 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.130 | INFO     | __main__:detect_red_contours:354 - Found 10 raw contours
+2026-01-30 15:18:20.130 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.9)
+2026-01-30 15:18:20.130 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=4.0)
+2026-01-30 15:18:20.130 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.130 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.130 | INFO     | __main__:detect_red_contours:383 - Valid marks: 4, UI rejected: 4
+2026-01-30 15:18:20.130 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 2
+2026-01-30 15:18:20.130 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.130 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 2
+2026-01-30 15:18:20.130 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 4 red error marks
+2026-01-30 15:18:20.130 | INFO     | __main__:detect_slide:412 - Processing slide: slide_012
+2026-01-30 15:18:20.146 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_red_mask.png
+2026-01-30 15:18:20.151 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.193 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_red_contours:354 - Found 43 raw contours
+2026-01-30 15:18:20.193 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.193 | DEBUG    | __main__:is_uniform_fill:193 - Rejected: Uniform fill (std=1.2 < 15)
+2026-01-30 15:18:20.193 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=5.1)
+2026-01-30 15:18:20.193 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=5.9)
+2026-01-30 15:18:20.193 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.193 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_red_contours:383 - Valid marks: 11, UI rejected: 6
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 3
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 1
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 2
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 11 red error marks
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_slide:412 - Processing slide: slide_013
+2026-01-30 15:18:20.193 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_red_mask.png
+2026-01-30 15:18:20.208 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.257 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_red_contours:354 - Found 24 raw contours
+2026-01-30 15:18:20.257 | DEBUG    | __main__:is_uniform_fill:193 - Rejected: Uniform fill (std=8.3 < 15)
+2026-01-30 15:18:20.257 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.5)
+2026-01-30 15:18:20.257 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.257 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=4.5)
+2026-01-30 15:18:20.257 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.8)
+2026-01-30 15:18:20.257 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=4.5)
+2026-01-30 15:18:20.257 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=4.3)
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_red_contours:383 - Valid marks: 5, UI rejected: 7
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 1
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 5
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 5 red error marks
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_slide:412 - Processing slide: slide_014
+2026-01-30 15:18:20.257 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_red_mask.png
+2026-01-30 15:18:20.273 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.304 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_red_contours:354 - Found 21 raw contours
+2026-01-30 15:18:20.304 | DEBUG    | __main__:is_uniform_fill:193 - Rejected: Uniform fill (std=2.6 < 15)
+2026-01-30 15:18:20.304 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=5.8)
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_red_contours:383 - Valid marks: 0, UI rejected: 2
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 0
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 1
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 1
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 0 red error marks
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_slide:412 - Processing slide: slide_015
+2026-01-30 15:18:20.304 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_red_mask.png
+2026-01-30 15:18:20.321 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.356 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.359 | INFO     | __main__:detect_red_contours:354 - Found 93 raw contours
+2026-01-30 15:18:20.359 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.360 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 1
+2026-01-30 15:18:20.361 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:20.361 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.361 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:20.361 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:20.362 | INFO     | __main__:detect_slide:412 - Processing slide: slide_016
+2026-01-30 15:18:20.362 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_red_mask.png
+2026-01-30 15:18:20.368 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.400 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_red_contours:354 - Found 27 raw contours
+2026-01-30 15:18:20.400 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.400 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=4.5)
+2026-01-30 15:18:20.400 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=4.4)
+2026-01-30 15:18:20.400 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 4
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 2
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 2
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_slide:412 - Processing slide: slide_017
+2026-01-30 15:18:20.400 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_red_mask.png
+2026-01-30 15:18:20.416 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.448 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_red_contours:354 - Found 3 raw contours
+2026-01-30 15:18:20.464 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.464 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.464 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_red_contours:383 - Valid marks: 0, UI rejected: 3
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 3
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 0 red error marks
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_slide:412 - Processing slide: slide_018
+2026-01-30 15:18:20.464 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_red_mask.png
+2026-01-30 15:18:20.481 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.518 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_red_contours:354 - Found 5 raw contours
+2026-01-30 15:18:20.518 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_red_contours:383 - Valid marks: 3, UI rejected: 1
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 3 red error marks
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_slide:412 - Processing slide: slide_019
+2026-01-30 15:18:20.518 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_red_mask.png
+2026-01-30 15:18:20.536 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.566 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.566 | INFO     | __main__:detect_red_contours:354 - Found 29 raw contours
+2026-01-30 15:18:20.566 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.566 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.566 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.566 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 3
+2026-01-30 15:18:20.566 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 3
+2026-01-30 15:18:20.566 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.566 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:20.566 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:20.582 | INFO     | __main__:detect_slide:412 - Processing slide: slide_020
+2026-01-30 15:18:20.582 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_red_mask.png
+2026-01-30 15:18:20.598 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.630 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_red_contours:354 - Found 15 raw contours
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.1)
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.5)
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.2)
+2026-01-30 15:18:20.630 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.3)
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_red_contours:383 - Valid marks: 3, UI rejected: 8
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 4
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 4
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 3 red error marks
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_slide:412 - Processing slide: slide_021
+2026-01-30 15:18:20.630 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_red_mask.png
+2026-01-30 15:18:20.650 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.679 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.679 | INFO     | __main__:detect_red_contours:354 - Found 4 raw contours
+2026-01-30 15:18:20.679 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.679 | DEBUG    | __main__:is_ui_stroke:224 - Rejected: Consistent UI stroke (ratio=3.7)
+2026-01-30 15:18:20.679 | INFO     | __main__:detect_red_contours:383 - Valid marks: 1, UI rejected: 2
+2026-01-30 15:18:20.679 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 1
+2026-01-30 15:18:20.679 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.679 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 1
+2026-01-30 15:18:20.679 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 1 red error marks
+2026-01-30 15:18:20.693 | INFO     | __main__:detect_slide:412 - Processing slide: slide_022
+2026-01-30 15:18:20.693 | INFO     | __main__:detect_red_contours:335 - Detecting red marks with UI rejection: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_red_mask.png
+2026-01-30 15:18:20.709 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_red_mask.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.741 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:20.741 | INFO     | __main__:detect_red_contours:354 - Found 118 raw contours
+2026-01-30 15:18:20.741 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.741 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.741 | DEBUG    | __main__:is_rectangle:149 - Rejected: Perfect rectangle (UI element)
+2026-01-30 15:18:20.741 | INFO     | __main__:detect_red_contours:383 - Valid marks: 3, UI rejected: 3
+2026-01-30 15:18:20.741 | INFO     | __main__:detect_red_contours:384 -   Rectangles: 3
+2026-01-30 15:18:20.741 | INFO     | __main__:detect_red_contours:385 -   Uniform fills: 0
+2026-01-30 15:18:20.741 | INFO     | __main__:detect_red_contours:386 -   UI strokes: 0
+2026-01-30 15:18:20.741 | INFO     | __main__:detect_red_contours:407 - ✅ Final: 3 red error marks
+2026-01-30 15:18:20.741 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output/detections/2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:20.757 | INFO     | __main__:save_detections_json:530 - Saved: output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\red_detections.json
+2026-01-30 15:18:20.757 | INFO     | __main__:detect_batch:499 - ✅ Batch complete: 62 marks, 65 UI elements rejected

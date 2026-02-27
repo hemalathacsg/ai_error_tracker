@@ -1,0 +1,80 @@
+2026-01-30 14:48:51.323 | INFO     | __main__:_find_libreoffice:125 - Found LibreOffice at: C:\Program Files\LibreOffice\program\soffice.exe
+2026-01-30 14:48:51.329 | INFO     | __main__:convert:289 - Starting conversion: C:\CSG-Projects\AI Error Tracker\input\pptx_files\2D-QC_T100300-U06-LR-001_PS_With-short-Codes.pptx
+2026-01-30 14:48:51.329 | INFO     | __main__:validate_dependencies:150 - LibreOffice found
+2026-01-30 14:48:51.329 | INFO     | __main__:validate_dependencies:151 - pdf2image will handle Poppler internally
+2026-01-30 14:48:51.329 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:48:51.363 | INFO     | __main__:convert:305 - Output directory: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:48:51.365 | INFO     | __main__:convert:313 - Step 1/3: Converting PPTX to PDF...
+2026-01-30 14:48:51.365 | DEBUG    | __main__:convert_pptx_to_pdf:178 - Running LibreOffice: C:\Program Files\LibreOffice\program\soffice.exe --headless --convert-to pdf --outdir C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_ C:\CSG-Projects\AI Error Tracker\input\pptx_files\2D-QC_T100300-U06-LR-001_PS_With-short-Codes.pptx
+2026-01-30 14:48:57.600 | INFO     | __main__:convert_pptx_to_pdf:202 - PDF created: C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\presentation.pdf
+2026-01-30 14:48:57.600 | INFO     | __main__:convert:318 - Step 2/3: Converting PDF to images...
+2026-01-30 14:48:57.600 | DEBUG    | __main__:convert_pdf_to_images:218 - Converting PDF to images at 300 DPI
+2026-01-30 14:49:19.965 | INFO     | __main__:convert_pdf_to_images:237 - Generated 22 images
+2026-01-30 14:49:19.991 | INFO     | __main__:convert:324 - Step 3/3: Processing and enhancing images...
+2026-01-30 14:49:19.993 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-1.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:21.174 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001.png
+2026-01-30 14:49:21.174 | INFO     | __main__:convert:335 - Slide 1: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001.png
+2026-01-30 14:49:21.174 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-2.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:21.510 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002.png
+2026-01-30 14:49:21.511 | INFO     | __main__:convert:335 - Slide 2: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002.png
+2026-01-30 14:49:21.511 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-3.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:21.783 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003.png
+2026-01-30 14:49:21.799 | INFO     | __main__:convert:335 - Slide 3: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003.png
+2026-01-30 14:49:21.800 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-4.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:22.280 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004.png
+2026-01-30 14:49:22.280 | INFO     | __main__:convert:335 - Slide 4: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004.png
+2026-01-30 14:49:22.280 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-5.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:22.726 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005.png
+2026-01-30 14:49:22.726 | INFO     | __main__:convert:335 - Slide 5: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005.png
+2026-01-30 14:49:22.726 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-6.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:23.142 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006.png
+2026-01-30 14:49:23.142 | INFO     | __main__:convert:335 - Slide 6: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006.png
+2026-01-30 14:49:23.158 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-7.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:23.536 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007.png
+2026-01-30 14:49:23.537 | INFO     | __main__:convert:335 - Slide 7: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007.png
+2026-01-30 14:49:23.537 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-8.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:23.952 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008.png
+2026-01-30 14:49:23.952 | INFO     | __main__:convert:335 - Slide 8: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008.png
+2026-01-30 14:49:23.952 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-9.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:24.460 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009.png
+2026-01-30 14:49:24.460 | INFO     | __main__:convert:335 - Slide 9: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009.png
+2026-01-30 14:49:24.462 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-10.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:24.910 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010.png
+2026-01-30 14:49:24.915 | INFO     | __main__:convert:335 - Slide 10: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010.png
+2026-01-30 14:49:24.915 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-11.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:25.197 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011.png
+2026-01-30 14:49:25.197 | INFO     | __main__:convert:335 - Slide 11: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011.png
+2026-01-30 14:49:25.209 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-12.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:25.613 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012.png
+2026-01-30 14:49:25.613 | INFO     | __main__:convert:335 - Slide 12: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012.png
+2026-01-30 14:49:25.624 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-13.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:26.166 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013.png
+2026-01-30 14:49:26.166 | INFO     | __main__:convert:335 - Slide 13: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013.png
+2026-01-30 14:49:26.173 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-14.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:26.412 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014.png
+2026-01-30 14:49:26.412 | INFO     | __main__:convert:335 - Slide 14: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014.png
+2026-01-30 14:49:26.423 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-15.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:26.785 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015.png
+2026-01-30 14:49:26.785 | INFO     | __main__:convert:335 - Slide 15: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015.png
+2026-01-30 14:49:26.785 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-16.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:27.157 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016.png
+2026-01-30 14:49:27.159 | INFO     | __main__:convert:335 - Slide 16: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016.png
+2026-01-30 14:49:27.159 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-17.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:27.557 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017.png
+2026-01-30 14:49:27.557 | INFO     | __main__:convert:335 - Slide 17: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017.png
+2026-01-30 14:49:27.557 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-18.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:27.946 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018.png
+2026-01-30 14:49:27.946 | INFO     | __main__:convert:335 - Slide 18: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018.png
+2026-01-30 14:49:27.946 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-19.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:28.340 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019.png
+2026-01-30 14:49:28.340 | INFO     | __main__:convert:335 - Slide 19: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019.png
+2026-01-30 14:49:28.340 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-20.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:28.758 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020.png
+2026-01-30 14:49:28.758 | INFO     | __main__:convert:335 - Slide 20: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020.png
+2026-01-30 14:49:28.758 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-21.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:29.043 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021.png
+2026-01-30 14:49:29.043 | INFO     | __main__:convert:335 - Slide 21: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021.png
+2026-01-30 14:49:29.052 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmp3_k5o4b_\slide-22.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 14:49:29.426 | DEBUG    | src.utils.image_utils:save_image_pil:84 - Saved image (PIL): C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022.png
+2026-01-30 14:49:29.426 | INFO     | __main__:convert:335 - Slide 22: Success - C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022.png
+2026-01-30 14:49:29.442 | INFO     | __main__:convert:357 - Conversion complete: 22/22 slides successful

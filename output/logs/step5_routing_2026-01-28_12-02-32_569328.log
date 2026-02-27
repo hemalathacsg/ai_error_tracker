@@ -1,0 +1,319 @@
+2026-01-28 12:02:34.636 | INFO     | src.utils.text_detection:__init__:44 - EasyOCR initialized successfully
+2026-01-28 12:02:34.636 | INFO     | __main__:__init__:99 - ✅ Text detection enabled
+2026-01-28 12:02:34.636 | INFO     | __main__:__init__:105 - ✅ Quality assessment enabled
+2026-01-28 12:02:34.636 | INFO     | __main__:process_batch:334 - Batch routing from: output/detections/2D-QC_T100309-U06-LR-001_SM_With-short-Codes/red_detections.json
+2026-01-28 12:02:34.636 | INFO     | __main__:process_batch:340 - Loaded detections for 11 slides
+2026-01-28 12:02:34.636 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output/routing/2D-QC_T100309-U06-LR-001_SM_With-short-Codes
+2026-01-28 12:02:34.636 | INFO     | __main__:process_slide:240 - Processing slide: comparison_slide_001
+2026-01-28 12:02:34.784 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\comparison_slide_001_enhanced.png, Shape: (1688, 6000, 3)
+2026-01-28 12:02:34.784 | INFO     | __main__:process_slide:254 - Processing 9 red marks
+2026-01-28 12:02:34.792 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 9 marks into 3 clusters
+2026-01-28 12:02:34.792 | INFO     | __main__:process_slide:258 - Created 3 clusters
+2026-01-28 12:02:34.792 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:02:34.792 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.005
+2026-01-28 12:02:34.825 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.078
+2026-01-28 12:02:34.827 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: False (confidence: 0.000)
+2026-01-28 12:02:34.827 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.849
+2026-01-28 12:02:34.834 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 0.025
+2026-01-28 12:02:34.834 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 48.8/100
+2026-01-28 12:02:34.834 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [4984, 1077, 5804, 1688]
+2026-01-28 12:02:37.921 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 0 text regions
+2026-01-28 12:02:37.923 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 0 relevant text regions near mark
+2026-01-28 12:02:37.923 | DEBUG    | __main__:process_slide:310 - comparison_slide_001_cluster_001: SKIP - Quality borderline (48.8) without strong text
+2026-01-28 12:02:37.923 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:02:37.923 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.006
+2026-01-28 12:02:37.923 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.080
+2026-01-28 12:02:37.929 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: False (confidence: 0.000)
+2026-01-28 12:02:37.930 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.780
+2026-01-28 12:02:37.930 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 0.019
+2026-01-28 12:02:37.930 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 47.4/100
+2026-01-28 12:02:37.938 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1982, 1043, 2802, 1688]
+2026-01-28 12:02:40.999 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 0 text regions
+2026-01-28 12:02:40.999 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 0 relevant text regions near mark
+2026-01-28 12:02:40.999 | DEBUG    | __main__:process_slide:310 - comparison_slide_001_cluster_002: SKIP - Quality borderline (47.4) without strong text
+2026-01-28 12:02:40.999 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:02:40.999 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.920
+2026-01-28 12:02:41.003 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.278
+2026-01-28 12:02:41.003 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.350)
+2026-01-28 12:02:41.003 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.607
+2026-01-28 12:02:41.003 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:02:41.003 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 30.2/100
+2026-01-28 12:02:41.003 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [0, 0, 472, 437]
+2026-01-28 12:02:42.375 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 2 text regions
+2026-01-28 12:02:42.375 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 2 relevant text regions near mark
+2026-01-28 12:02:42.383 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 2 text regions near cluster, preview: Original
+2026-01-28 12:02:42.383 | DEBUG    | __main__:process_slide:310 - comparison_slide_001_cluster_003: SKIP - Quality too low (30.2 < 40)
+2026-01-28 12:02:42.383 | INFO     | __main__:process_slide:317 - ✅ comparison_slide_001: 0 VLM, 3 SKIP, 0 MERGE
+2026-01-28 12:02:42.383 | INFO     | __main__:process_slide:240 - Processing slide: comparison_slide_002
+2026-01-28 12:02:42.514 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\comparison_slide_002_enhanced.png, Shape: (1688, 6000, 3)
+2026-01-28 12:02:42.516 | INFO     | __main__:process_slide:254 - Processing 45 red marks
+2026-01-28 12:02:42.516 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 45 marks into 7 clusters
+2026-01-28 12:02:42.516 | INFO     | __main__:process_slide:258 - Created 7 clusters
+2026-01-28 12:02:42.516 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:02:42.516 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.750
+2026-01-28 12:02:42.523 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.273
+2026-01-28 12:02:42.525 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 1.000)
+2026-01-28 12:02:42.527 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.632
+2026-01-28 12:02:42.533 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:02:42.533 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 52.0/100
+2026-01-28 12:02:42.533 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [3640, 150, 4460, 970]
+2026-01-28 12:02:48.601 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 16 text regions
+2026-01-28 12:02:48.601 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 15 relevant text regions near mark
+2026-01-28 12:02:48.601 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 15 text regions near cluster, preview: R
+2026-01-28 12:02:48.601 | DEBUG    | __main__:process_slide:310 - comparison_slide_002_cluster_001: VLM - High quality (52.0) with text context
+2026-01-28 12:02:48.601 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:02:48.601 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.750
+2026-01-28 12:02:48.601 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.269
+2026-01-28 12:02:48.609 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 1.000)
+2026-01-28 12:02:48.611 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.617
+2026-01-28 12:02:48.618 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:02:48.618 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 51.5/100
+2026-01-28 12:02:48.618 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [640, 150, 1460, 970]
+2026-01-28 12:02:53.320 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 16 text regions
+2026-01-28 12:02:53.320 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 15 relevant text regions near mark
+2026-01-28 12:02:53.323 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 15 text regions near cluster, preview: R
+2026-01-28 12:02:53.323 | DEBUG    | __main__:process_slide:310 - comparison_slide_002_cluster_002: VLM - High quality (51.5) with text context
+2026-01-28 12:02:53.323 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:02:53.323 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.705
+2026-01-28 12:02:53.323 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.159
+2026-01-28 12:02:53.327 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.750)
+2026-01-28 12:02:53.329 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.701
+2026-01-28 12:02:53.336 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:02:53.337 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 45.6/100
+2026-01-28 12:02:53.337 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [3004, 325, 3824, 1145]
+2026-01-28 12:02:57.530 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 9 text regions
+2026-01-28 12:02:57.530 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 7 relevant text regions near mark
+2026-01-28 12:02:57.530 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 7 text regions near cluster, preview: NA
+2026-01-28 12:02:57.530 | DEBUG    | __main__:process_slide:310 - comparison_slide_002_cluster_003: VLM - Acceptable quality (45.6) + high-confidence text
+2026-01-28 12:02:57.530 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:02:57.536 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.705
+2026-01-28 12:02:57.536 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.161
+2026-01-28 12:02:57.538 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.750)
+2026-01-28 12:02:57.540 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.687
+2026-01-28 12:02:57.548 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:02:57.548 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 45.4/100
+2026-01-28 12:02:57.549 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [4, 325, 824, 1145]
+2026-01-28 12:03:01.834 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 10 text regions
+2026-01-28 12:03:01.834 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 12:03:01.834 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 8 text regions near cluster, preview: NA
+2026-01-28 12:03:01.834 | DEBUG    | __main__:process_slide:310 - comparison_slide_002_cluster_004: VLM - Acceptable quality (45.4) + high-confidence text
+2026-01-28 12:03:01.834 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:01.834 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.614
+2026-01-28 12:03:01.834 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.225
+2026-01-28 12:03:01.843 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.750)
+2026-01-28 12:03:01.843 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.802
+2026-01-28 12:03:01.852 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:01.852 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 52.0/100
+2026-01-28 12:03:01.852 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [4541, 0, 5361, 761]
+2026-01-28 12:03:05.875 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 10 text regions
+2026-01-28 12:03:05.875 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 12:03:05.876 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 8 text regions near cluster, preview: NA
+2026-01-28 12:03:05.876 | DEBUG    | __main__:process_slide:310 - comparison_slide_002_cluster_005: VLM - High quality (52.0) with text context
+2026-01-28 12:03:05.878 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:05.880 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.614
+2026-01-28 12:03:05.881 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.227
+2026-01-28 12:03:05.884 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.800)
+2026-01-28 12:03:05.887 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.777
+2026-01-28 12:03:05.889 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:05.894 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 52.8/100
+2026-01-28 12:03:05.894 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1541, 0, 2361, 762]
+2026-01-28 12:03:09.793 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 12 text regions
+2026-01-28 12:03:09.793 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 9 relevant text regions near mark
+2026-01-28 12:03:09.793 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 9 text regions near cluster, preview: DONE
+2026-01-28 12:03:09.801 | DEBUG    | __main__:process_slide:310 - comparison_slide_002_cluster_006: VLM - High quality (52.8) with text context
+2026-01-28 12:03:09.801 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:09.801 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.920
+2026-01-28 12:03:09.801 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.278
+2026-01-28 12:03:09.801 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.350)
+2026-01-28 12:03:09.801 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.607
+2026-01-28 12:03:09.801 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:09.801 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 30.2/100
+2026-01-28 12:03:09.801 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [0, 0, 472, 437]
+2026-01-28 12:03:11.246 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 4 text regions
+2026-01-28 12:03:11.254 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 4 relevant text regions near mark
+2026-01-28 12:03:11.254 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 4 text regions near cluster, preview: done
+2026-01-28 12:03:11.254 | DEBUG    | __main__:process_slide:310 - comparison_slide_002_cluster_007: SKIP - Quality too low (30.2 < 40)
+2026-01-28 12:03:11.254 | INFO     | __main__:process_slide:317 - ✅ comparison_slide_002: 6 VLM, 1 SKIP, 0 MERGE
+2026-01-28 12:03:11.254 | INFO     | __main__:process_slide:240 - Processing slide: comparison_slide_003
+2026-01-28 12:03:11.368 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\comparison_slide_003_enhanced.png, Shape: (1688, 6000, 3)
+2026-01-28 12:03:11.368 | INFO     | __main__:process_slide:254 - Processing 1 red marks
+2026-01-28 12:03:11.375 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 1 marks into 1 clusters
+2026-01-28 12:03:11.377 | INFO     | __main__:process_slide:258 - Created 1 clusters
+2026-01-28 12:03:11.377 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:11.378 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.920
+2026-01-28 12:03:11.378 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.278
+2026-01-28 12:03:11.380 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.350)
+2026-01-28 12:03:11.382 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.607
+2026-01-28 12:03:11.382 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:11.384 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 30.2/100
+2026-01-28 12:03:11.385 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [0, 0, 472, 437]
+2026-01-28 12:03:12.905 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 4 text regions
+2026-01-28 12:03:12.905 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 2 relevant text regions near mark
+2026-01-28 12:03:12.905 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 2 text regions near cluster, preview: Original
+2026-01-28 12:03:12.905 | DEBUG    | __main__:process_slide:310 - comparison_slide_003_cluster_001: SKIP - Quality too low (30.2 < 40)
+2026-01-28 12:03:12.905 | INFO     | __main__:process_slide:317 - ✅ comparison_slide_003: 0 VLM, 1 SKIP, 0 MERGE
+2026-01-28 12:03:12.909 | INFO     | __main__:process_slide:240 - Processing slide: slide_001
+2026-01-28 12:03:13.007 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_001_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:13.007 | INFO     | __main__:process_slide:254 - Processing 4 red marks
+2026-01-28 12:03:13.007 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 4 marks into 1 clusters
+2026-01-28 12:03:13.011 | INFO     | __main__:process_slide:258 - Created 1 clusters
+2026-01-28 12:03:13.011 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:13.011 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.005
+2026-01-28 12:03:13.015 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.078
+2026-01-28 12:03:13.015 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: False (confidence: 0.000)
+2026-01-28 12:03:13.019 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.849
+2026-01-28 12:03:13.025 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 0.025
+2026-01-28 12:03:13.028 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 48.8/100
+2026-01-28 12:03:13.028 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1984, 1077, 2804, 1688]
+2026-01-28 12:03:15.885 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 0 text regions
+2026-01-28 12:03:15.885 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 0 relevant text regions near mark
+2026-01-28 12:03:15.885 | DEBUG    | __main__:process_slide:310 - slide_001_cluster_001: SKIP - Quality borderline (48.8) without strong text
+2026-01-28 12:03:15.885 | INFO     | __main__:process_slide:317 - ✅ slide_001: 0 VLM, 1 SKIP, 0 MERGE
+2026-01-28 12:03:15.885 | INFO     | __main__:process_slide:240 - Processing slide: slide_002
+2026-01-28 12:03:15.962 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_002_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:15.962 | INFO     | __main__:process_slide:254 - Processing 22 red marks
+2026-01-28 12:03:15.965 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 22 marks into 3 clusters
+2026-01-28 12:03:15.965 | INFO     | __main__:process_slide:258 - Created 3 clusters
+2026-01-28 12:03:15.966 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:15.966 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.750
+2026-01-28 12:03:15.970 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.273
+2026-01-28 12:03:15.972 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 1.000)
+2026-01-28 12:03:15.976 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.632
+2026-01-28 12:03:15.981 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:15.981 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 52.0/100
+2026-01-28 12:03:15.983 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [640, 150, 1460, 970]
+2026-01-28 12:03:20.647 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 16 text regions
+2026-01-28 12:03:20.647 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 15 relevant text regions near mark
+2026-01-28 12:03:20.647 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 15 text regions near cluster, preview: R
+2026-01-28 12:03:20.651 | DEBUG    | __main__:process_slide:310 - slide_002_cluster_001: VLM - High quality (52.0) with text context
+2026-01-28 12:03:20.651 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:20.651 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.705
+2026-01-28 12:03:20.651 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.159
+2026-01-28 12:03:20.656 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.750)
+2026-01-28 12:03:20.660 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.701
+2026-01-28 12:03:20.664 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:20.664 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 45.6/100
+2026-01-28 12:03:20.664 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [4, 325, 824, 1145]
+2026-01-28 12:03:24.732 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 9 text regions
+2026-01-28 12:03:24.734 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 7 relevant text regions near mark
+2026-01-28 12:03:24.734 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 7 text regions near cluster, preview: NA
+2026-01-28 12:03:24.734 | DEBUG    | __main__:process_slide:310 - slide_002_cluster_002: VLM - Acceptable quality (45.6) + high-confidence text
+2026-01-28 12:03:24.734 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:24.734 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.614
+2026-01-28 12:03:24.739 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.225
+2026-01-28 12:03:24.742 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.750)
+2026-01-28 12:03:24.744 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.802
+2026-01-28 12:03:24.750 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:24.750 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 52.0/100
+2026-01-28 12:03:24.750 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1541, 0, 2361, 761]
+2026-01-28 12:03:28.829 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 10 text regions
+2026-01-28 12:03:28.829 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 12:03:28.829 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 8 text regions near cluster, preview: NA
+2026-01-28 12:03:28.829 | DEBUG    | __main__:process_slide:310 - slide_002_cluster_003: VLM - High quality (52.0) with text context
+2026-01-28 12:03:28.829 | INFO     | __main__:process_slide:317 - ✅ slide_002: 3 VLM, 0 SKIP, 0 MERGE
+2026-01-28 12:03:28.829 | INFO     | __main__:process_slide:240 - Processing slide: slide_003
+2026-01-28 12:03:28.886 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_003_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:28.886 | WARNING  | __main__:process_slide:251 - No red marks found in slide_003
+2026-01-28 12:03:28.894 | INFO     | __main__:process_slide:240 - Processing slide: slide_004
+2026-01-28 12:03:28.968 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_004_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:28.968 | INFO     | __main__:process_slide:254 - Processing 2 red marks
+2026-01-28 12:03:28.968 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 2 marks into 1 clusters
+2026-01-28 12:03:28.968 | INFO     | __main__:process_slide:258 - Created 1 clusters
+2026-01-28 12:03:28.968 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:28.968 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.605
+2026-01-28 12:03:28.977 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.297
+2026-01-28 12:03:28.980 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: False (confidence: 0.200)
+2026-01-28 12:03:28.980 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.790
+2026-01-28 12:03:28.985 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:28.985 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 40.1/100
+2026-01-28 12:03:28.985 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1225, 932, 2045, 1688]
+2026-01-28 12:03:32.859 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 6 text regions
+2026-01-28 12:03:32.859 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 4 relevant text regions near mark
+2026-01-28 12:03:32.859 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 4 text regions near cluster, preview: CONFIDENTIA
+2026-01-28 12:03:32.859 | DEBUG    | __main__:process_slide:310 - slide_004_cluster_001: VLM - Acceptable quality (40.1) + high-confidence text
+2026-01-28 12:03:32.859 | INFO     | __main__:process_slide:317 - ✅ slide_004: 1 VLM, 0 SKIP, 0 MERGE
+2026-01-28 12:03:32.866 | INFO     | __main__:process_slide:240 - Processing slide: slide_005
+2026-01-28 12:03:32.925 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_005_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:32.925 | WARNING  | __main__:process_slide:251 - No red marks found in slide_005
+2026-01-28 12:03:32.928 | INFO     | __main__:process_slide:240 - Processing slide: slide_006
+2026-01-28 12:03:32.978 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_006_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:32.978 | INFO     | __main__:process_slide:254 - Processing 1 red marks
+2026-01-28 12:03:32.982 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 1 marks into 1 clusters
+2026-01-28 12:03:32.982 | INFO     | __main__:process_slide:258 - Created 1 clusters
+2026-01-28 12:03:32.982 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:32.982 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.741
+2026-01-28 12:03:32.982 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.409
+2026-01-28 12:03:32.982 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.300)
+2026-01-28 12:03:32.982 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.851
+2026-01-28 12:03:32.982 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:32.982 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 42.5/100
+2026-01-28 12:03:32.982 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1412, 0, 2232, 713]
+2026-01-28 12:03:36.663 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 9 text regions
+2026-01-28 12:03:36.663 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 9 relevant text regions near mark
+2026-01-28 12:03:36.663 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 9 text regions near cluster, preview: (SHOWN
+2026-01-28 12:03:36.663 | DEBUG    | __main__:process_slide:310 - slide_006_cluster_001: VLM - Acceptable quality (42.5) + high-confidence text
+2026-01-28 12:03:36.663 | INFO     | __main__:process_slide:317 - ✅ slide_006: 1 VLM, 0 SKIP, 0 MERGE
+2026-01-28 12:03:36.663 | INFO     | __main__:process_slide:240 - Processing slide: slide_007
+2026-01-28 12:03:36.729 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_007_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:36.729 | INFO     | __main__:process_slide:254 - Processing 2 red marks
+2026-01-28 12:03:36.732 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 2 marks into 2 clusters
+2026-01-28 12:03:36.732 | INFO     | __main__:process_slide:258 - Created 2 clusters
+2026-01-28 12:03:36.732 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:36.732 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.795
+2026-01-28 12:03:36.732 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.181
+2026-01-28 12:03:36.732 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: False (confidence: 0.000)
+2026-01-28 12:03:36.737 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.580
+2026-01-28 12:03:36.737 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:36.739 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 22.3/100
+2026-01-28 12:03:36.739 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [2202, 100, 3000, 920]
+2026-01-28 12:03:40.921 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 14 text regions
+2026-01-28 12:03:40.921 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 8 relevant text regions near mark
+2026-01-28 12:03:40.921 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 8 text regions near cluster, preview: BO
+2026-01-28 12:03:40.921 | DEBUG    | __main__:process_slide:310 - slide_007_cluster_001: SKIP - Quality too low (22.3 < 40)
+2026-01-28 12:03:40.921 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:40.921 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.702
+2026-01-28 12:03:40.921 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.403
+2026-01-28 12:03:40.921 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: False (confidence: 0.250)
+2026-01-28 12:03:40.929 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.830
+2026-01-28 12:03:40.930 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:40.930 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 41.9/100
+2026-01-28 12:03:40.930 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [1619, 0, 2439, 649]
+2026-01-28 12:03:45.112 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 21 text regions
+2026-01-28 12:03:45.115 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 17 relevant text regions near mark
+2026-01-28 12:03:45.115 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 17 text regions near cluster, preview: (SHOWN)
+2026-01-28 12:03:45.115 | DEBUG    | __main__:process_slide:310 - slide_007_cluster_002: VLM - Acceptable quality (41.9) + high-confidence text
+2026-01-28 12:03:45.115 | INFO     | __main__:process_slide:317 - ✅ slide_007: 1 VLM, 1 SKIP, 0 MERGE
+2026-01-28 12:03:45.119 | INFO     | __main__:process_slide:240 - Processing slide: slide_008
+2026-01-28 12:03:45.171 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: output\preprocessed\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\slide_008_enhanced.png, Shape: (1688, 3000, 3)
+2026-01-28 12:03:45.171 | INFO     | __main__:process_slide:254 - Processing 2 red marks
+2026-01-28 12:03:45.171 | INFO     | src.utils.clustering:cluster_marks:70 - Clustered 2 marks into 2 clusters
+2026-01-28 12:03:45.171 | INFO     | __main__:process_slide:258 - Created 2 clusters
+2026-01-28 12:03:45.171 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:45.171 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.533
+2026-01-28 12:03:45.171 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.393
+2026-01-28 12:03:45.180 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.300)
+2026-01-28 12:03:45.180 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.784
+2026-01-28 12:03:45.183 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:45.185 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 47.0/100
+2026-01-28 12:03:45.185 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [2150, 4, 2970, 824]
+2026-01-28 12:03:49.586 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 15 text regions
+2026-01-28 12:03:49.586 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 13 relevant text regions near mark
+2026-01-28 12:03:49.586 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 13 text regions near cluster, preview: 3
+2026-01-28 12:03:49.586 | DEBUG    | __main__:process_slide:310 - slide_008_cluster_001: VLM - Acceptable quality (47.0) + high-confidence text
+2026-01-28 12:03:49.586 | DEBUG    | src.utils.crop_quality:assess_quality:186 - Assessing crop quality...
+2026-01-28 12:03:49.586 | DEBUG    | src.utils.crop_quality:calculate_white_space_ratio:53 - White space ratio: 0.687
+2026-01-28 12:03:49.594 | DEBUG    | src.utils.crop_quality:calculate_content_density:83 - Content density: 0.376
+2026-01-28 12:03:49.596 | DEBUG    | src.utils.crop_quality:detect_text_presence:121 - Text presence: True (confidence: 0.750)
+2026-01-28 12:03:49.601 | DEBUG    | src.utils.crop_quality:calculate_contrast:147 - Contrast: 0.837
+2026-01-28 12:03:49.601 | DEBUG    | src.utils.crop_quality:calculate_blur_score:173 - Sharpness: 1.000
+2026-01-28 12:03:49.601 | INFO     | src.utils.crop_quality:assess_quality:220 - Quality score: 54.3/100
+2026-01-28 12:03:49.601 | DEBUG    | src.utils.text_detection:find_text_near_mark:197 - Searching for text in region: [910, 151, 1730, 971]
+2026-01-28 12:03:54.333 | DEBUG    | src.utils.text_detection:detect_text_easyocr:83 - EasyOCR detected 13 text regions
+2026-01-28 12:03:54.333 | DEBUG    | src.utils.text_detection:find_text_near_mark:227 - Found 7 relevant text regions near mark
+2026-01-28 12:03:54.333 | DEBUG    | __main__:detect_text_near_cluster:214 - Found 7 text regions near cluster, preview: COMAU
+2026-01-28 12:03:54.333 | DEBUG    | __main__:process_slide:310 - slide_008_cluster_002: VLM - High quality (54.3) with text context
+2026-01-28 12:03:54.333 | INFO     | __main__:process_slide:317 - ✅ slide_008: 2 VLM, 0 SKIP, 0 MERGE
+2026-01-28 12:03:54.342 | INFO     | __main__:save_candidates_csv:426 - Saved candidates CSV: output\routing\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\candidates.csv
+2026-01-28 12:03:54.345 | INFO     | __main__:save_vlm_queue:451 - Saved VLM queue: output\routing\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\vlm_queue.json (14 items)
+2026-01-28 12:03:54.345 | INFO     | __main__:save_routing_report:463 - Saved routing report: output\routing\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\routing_report.json
+2026-01-28 12:03:54.349 | INFO     | __main__:process_batch:378 - ✅ Routing complete: 21 clusters, 14 → VLM

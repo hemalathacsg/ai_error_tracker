@@ -1,0 +1,10 @@
+2026-01-30 14:49:51.877 | INFO     | src.utils.text_detection:__init__:44 - EasyOCR initialized successfully
+2026-01-30 14:49:51.877 | INFO     | __main__:__init__:99 - ✅ Text detection enabled
+2026-01-30 14:49:51.877 | INFO     | __main__:__init__:105 - ✅ Quality assessment enabled
+2026-01-30 14:49:51.877 | INFO     | __main__:process_batch:334 - Batch routing from: C:\CSG-Projects\AI Error Tracker\output\detections\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\red_detections.json
+2026-01-30 14:49:51.877 | INFO     | __main__:process_batch:340 - Loaded detections for 1 slides
+2026-01-30 14:49:51.884 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\routing\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 14:49:51.884 | WARNING  | __main__:process_batch:358 - Image not found: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slides.png
+2026-01-30 14:49:51.884 | INFO     | __main__:save_vlm_queue:451 - Saved VLM queue: C:\CSG-Projects\AI Error Tracker\output\routing\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\vlm_queue.json (0 items)
+2026-01-30 14:49:51.884 | INFO     | __main__:save_routing_report:463 - Saved routing report: C:\CSG-Projects\AI Error Tracker\output\routing\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\routing_report.json
+2026-01-30 14:49:51.884 | INFO     | __main__:process_batch:378 - ✅ Routing complete: 0 clusters, 0 → VLM

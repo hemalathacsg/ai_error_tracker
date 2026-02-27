@@ -1,0 +1,80 @@
+2026-01-30 13:22:43.585 | INFO     | __main__:_find_libreoffice:125 - Found LibreOffice at: C:\Program Files\LibreOffice\program\soffice.exe
+2026-01-30 13:22:43.585 | INFO     | __main__:convert:286 - Starting conversion: input\pptx_files\2D-QC_T100300-U06-LR-001_PS_With-short-Codes.pptx
+2026-01-30 13:22:43.589 | INFO     | __main__:validate_dependencies:150 - ✅ LibreOffice found
+2026-01-30 13:22:43.589 | INFO     | __main__:validate_dependencies:151 - ✅ pdf2image will handle Poppler internally
+2026-01-30 13:22:43.589 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: output/images/2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 13:22:43.622 | INFO     | __main__:convert:302 - Output directory: output/images/2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 13:22:43.630 | INFO     | __main__:convert:310 - Step 1/3: Converting PPTX to PDF...
+2026-01-30 13:22:43.630 | DEBUG    | __main__:convert_pptx_to_pdf:178 - Running LibreOffice: C:\Program Files\LibreOffice\program\soffice.exe --headless --convert-to pdf --outdir C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x input\pptx_files\2D-QC_T100300-U06-LR-001_PS_With-short-Codes.pptx
+2026-01-30 13:22:49.990 | INFO     | __main__:convert_pptx_to_pdf:202 - ✅ PDF created: C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\presentation.pdf
+2026-01-30 13:22:49.990 | INFO     | __main__:convert:315 - Step 2/3: Converting PDF to images...
+2026-01-30 13:22:49.990 | DEBUG    | __main__:convert_pdf_to_images:218 - Converting PDF to images at 300 DPI
+2026-01-30 13:23:15.908 | INFO     | __main__:convert_pdf_to_images:237 - ✅ Generated 22 images
+2026-01-30 13:23:15.947 | INFO     | __main__:convert:321 - Step 3/3: Processing and enhancing images...
+2026-01-30 13:23:15.950 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-1.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.950 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.952 | ERROR    | __main__:convert:341 - Slide 1: ❌ Processing failed
+2026-01-30 13:23:15.953 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-2.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.953 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.955 | ERROR    | __main__:convert:341 - Slide 2: ❌ Processing failed
+2026-01-30 13:23:15.955 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-3.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.955 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.955 | ERROR    | __main__:convert:341 - Slide 3: ❌ Processing failed
+2026-01-30 13:23:15.955 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-4.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.955 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.955 | ERROR    | __main__:convert:341 - Slide 4: ❌ Processing failed
+2026-01-30 13:23:15.962 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-5.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.962 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.962 | ERROR    | __main__:convert:341 - Slide 5: ❌ Processing failed
+2026-01-30 13:23:15.962 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-6.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.962 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.962 | ERROR    | __main__:convert:341 - Slide 6: ❌ Processing failed
+2026-01-30 13:23:15.968 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-7.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.969 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.970 | ERROR    | __main__:convert:341 - Slide 7: ❌ Processing failed
+2026-01-30 13:23:15.970 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-8.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.972 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.972 | ERROR    | __main__:convert:341 - Slide 8: ❌ Processing failed
+2026-01-30 13:23:15.973 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-9.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.973 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.973 | ERROR    | __main__:convert:341 - Slide 9: ❌ Processing failed
+2026-01-30 13:23:15.989 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-10.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:15.989 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:15.989 | ERROR    | __main__:convert:341 - Slide 10: ❌ Processing failed
+2026-01-30 13:23:15.995 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-11.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.011 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.012 | ERROR    | __main__:convert:341 - Slide 11: ❌ Processing failed
+2026-01-30 13:23:16.019 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-12.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.030 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.030 | ERROR    | __main__:convert:341 - Slide 12: ❌ Processing failed
+2026-01-30 13:23:16.045 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-13.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.046 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.046 | ERROR    | __main__:convert:341 - Slide 13: ❌ Processing failed
+2026-01-30 13:23:16.061 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-14.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.062 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.063 | ERROR    | __main__:convert:341 - Slide 14: ❌ Processing failed
+2026-01-30 13:23:16.079 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-15.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.079 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.079 | ERROR    | __main__:convert:341 - Slide 15: ❌ Processing failed
+2026-01-30 13:23:16.095 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-16.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.095 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.098 | ERROR    | __main__:convert:341 - Slide 16: ❌ Processing failed
+2026-01-30 13:23:16.114 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-17.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.115 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.115 | ERROR    | __main__:convert:341 - Slide 17: ❌ Processing failed
+2026-01-30 13:23:16.128 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-18.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.132 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.133 | ERROR    | __main__:convert:341 - Slide 18: ❌ Processing failed
+2026-01-30 13:23:16.145 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-19.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.145 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.149 | ERROR    | __main__:convert:341 - Slide 19: ❌ Processing failed
+2026-01-30 13:23:16.162 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-20.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.166 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.167 | ERROR    | __main__:convert:341 - Slide 20: ❌ Processing failed
+2026-01-30 13:23:16.178 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-21.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.183 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.184 | ERROR    | __main__:convert:341 - Slide 21: ❌ Processing failed
+2026-01-30 13:23:16.201 | DEBUG    | src.utils.image_utils:load_image_pil:32 - Loaded image (PIL): C:\Users\akashkv\AppData\Local\Temp\tmptm08z_5x\slide-22.png, Size: (3000, 1688), Mode: RGB
+2026-01-30 13:23:16.203 | ERROR    | __main__:process_image:281 - Image processing failed: 'enhance_contrast'
+2026-01-30 13:23:16.203 | ERROR    | __main__:convert:341 - Slide 22: ❌ Processing failed
+2026-01-30 13:23:16.211 | INFO     | __main__:convert:354 - ✅ Conversion complete: 0/22 slides successful

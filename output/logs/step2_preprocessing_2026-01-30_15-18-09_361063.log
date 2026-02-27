@@ -1,0 +1,158 @@
+2026-01-30 15:18:09.361 | INFO     | __main__:preprocess_batch:280 - Batch preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:09.361 | INFO     | __main__:preprocess_batch:295 - Found 22 images to preprocess
+2026-01-30 15:18:09.361 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:09.361 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001.png
+2026-01-30 15:18:09.411 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:09.547 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:09.680 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:09.680 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:09.975 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_enhanced.png
+2026-01-30 15:18:09.975 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_001_enhanced.png
+2026-01-30 15:18:09.975 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002.png
+2026-01-30 15:18:10.006 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:10.040 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:10.182 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:10.182 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:10.300 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_enhanced.png
+2026-01-30 15:18:10.300 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_002_enhanced.png
+2026-01-30 15:18:10.300 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003.png
+2026-01-30 15:18:10.330 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:10.362 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:10.491 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:10.491 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:10.602 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_enhanced.png
+2026-01-30 15:18:10.602 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_003_enhanced.png
+2026-01-30 15:18:10.602 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004.png
+2026-01-30 15:18:10.633 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:10.671 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:10.810 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:10.813 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:10.961 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_enhanced.png
+2026-01-30 15:18:10.961 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_004_enhanced.png
+2026-01-30 15:18:10.962 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005.png
+2026-01-30 15:18:10.993 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:11.026 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:11.149 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:11.166 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:11.308 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_enhanced.png
+2026-01-30 15:18:11.310 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_005_enhanced.png
+2026-01-30 15:18:11.311 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006.png
+2026-01-30 15:18:11.350 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:11.379 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:11.525 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:11.527 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:11.664 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_enhanced.png
+2026-01-30 15:18:11.664 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_006_enhanced.png
+2026-01-30 15:18:11.664 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007.png
+2026-01-30 15:18:11.699 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:11.732 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:11.858 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:11.874 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:11.997 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_enhanced.png
+2026-01-30 15:18:11.997 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_007_enhanced.png
+2026-01-30 15:18:11.997 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008.png
+2026-01-30 15:18:12.032 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:12.059 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:12.200 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:12.200 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:12.331 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_enhanced.png
+2026-01-30 15:18:12.331 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_008_enhanced.png
+2026-01-30 15:18:12.332 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009.png
+2026-01-30 15:18:12.358 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:12.395 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:12.518 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:12.518 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:12.665 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_enhanced.png
+2026-01-30 15:18:12.665 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_009_enhanced.png
+2026-01-30 15:18:12.665 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010.png
+2026-01-30 15:18:12.700 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:12.730 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:12.858 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:12.858 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:13.000 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_enhanced.png
+2026-01-30 15:18:13.000 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_010_enhanced.png
+2026-01-30 15:18:13.000 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011.png
+2026-01-30 15:18:13.031 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:13.063 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:13.187 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:13.187 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:13.317 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_enhanced.png
+2026-01-30 15:18:13.317 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_011_enhanced.png
+2026-01-30 15:18:13.318 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012.png
+2026-01-30 15:18:13.353 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:13.379 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:13.500 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:13.500 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:13.642 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_enhanced.png
+2026-01-30 15:18:13.642 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_012_enhanced.png
+2026-01-30 15:18:13.642 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013.png
+2026-01-30 15:18:13.672 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:13.712 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:13.860 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:13.860 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:14.002 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_enhanced.png
+2026-01-30 15:18:14.002 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_013_enhanced.png
+2026-01-30 15:18:14.002 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014.png
+2026-01-30 15:18:14.034 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:14.063 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:14.204 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:14.204 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:14.317 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_enhanced.png
+2026-01-30 15:18:14.317 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_014_enhanced.png
+2026-01-30 15:18:14.317 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015.png
+2026-01-30 15:18:14.348 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:14.377 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:14.507 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:14.507 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:14.627 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_enhanced.png
+2026-01-30 15:18:14.627 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_015_enhanced.png
+2026-01-30 15:18:14.627 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016.png
+2026-01-30 15:18:14.674 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:14.700 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:14.856 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:14.856 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:14.990 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_enhanced.png
+2026-01-30 15:18:14.990 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_016_enhanced.png
+2026-01-30 15:18:14.990 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017.png
+2026-01-30 15:18:15.021 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:15.056 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:15.198 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:15.200 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:15.327 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_enhanced.png
+2026-01-30 15:18:15.327 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_017_enhanced.png
+2026-01-30 15:18:15.328 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018.png
+2026-01-30 15:18:15.363 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:15.391 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:15.531 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:15.531 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:15.659 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_enhanced.png
+2026-01-30 15:18:15.659 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_018_enhanced.png
+2026-01-30 15:18:15.659 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019.png
+2026-01-30 15:18:15.691 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:15.732 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:15.872 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:15.872 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:16.000 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_enhanced.png
+2026-01-30 15:18:16.000 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_019_enhanced.png
+2026-01-30 15:18:16.000 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020.png
+2026-01-30 15:18:16.048 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:16.078 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:16.214 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:16.214 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:16.348 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_enhanced.png
+2026-01-30 15:18:16.348 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_020_enhanced.png
+2026-01-30 15:18:16.349 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021.png
+2026-01-30 15:18:16.372 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:16.403 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:16.529 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:16.529 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:16.656 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_enhanced.png
+2026-01-30 15:18:16.656 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_021_enhanced.png
+2026-01-30 15:18:16.656 | INFO     | __main__:preprocess_image:187 - Preprocessing: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022.png
+2026-01-30 15:18:16.688 | DEBUG    | src.utils.image_utils:load_image:21 - Loaded image: C:\CSG-Projects\AI Error Tracker\output\images\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022.png, Shape: (1688, 3000, 3)
+2026-01-30 15:18:16.720 | DEBUG    | __main__:apply_clahe:117 - Applied CLAHE: clip_limit=2.0, grid_size=(8, 8)
+2026-01-30 15:18:16.863 | DEBUG    | __main__:apply_bilateral_filter:144 - Applied bilateral filter: d=9, sigmaColor=75, sigmaSpace=75
+2026-01-30 15:18:16.864 | DEBUG    | src.utils.file_utils:create_directory:67 - Directory ready: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes
+2026-01-30 15:18:16.984 | DEBUG    | src.utils.image_utils:save_image:56 - Saved image: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_enhanced.png
+2026-01-30 15:18:16.984 | INFO     | __main__:preprocess_image:241 - ✅ Preprocessed: C:\CSG-Projects\AI Error Tracker\output\preprocessed\2D-QC_T100300-U06-LR-001_PS_With-short-Codes\slide_022_enhanced.png
+2026-01-30 15:18:16.984 | INFO     | __main__:preprocess_batch:318 - ✅ Batch complete: 22/22 successful

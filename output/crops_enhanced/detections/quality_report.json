@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "total_crops": 125,
+    "average_score": 45.30792463110892,
+    "min_score": 20.48354536788507,
+    "max_score": 73.32574682871075,
+    "excellent": 0,
+    "good": 4,
+    "acceptable": 97,
+    "poor": 24
+  },
+  "by_slide": {
+    "slide_002": {
+      "average_score": 45.30792463110892,
+      "min_score": 20.48354536788507,
+      "max_score": 73.32574682871075,
+      "excellent_count": 0,
+      "good_count": 4,
+      "acceptable_count": 97,
+      "poor_count": 24
+    }
+  }
+}

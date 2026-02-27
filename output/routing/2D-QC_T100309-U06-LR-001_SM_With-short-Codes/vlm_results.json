@@ -1,0 +1,178 @@
+{
+  "metadata": {},
+  "results": [
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Incorrect reference/dimension placement affecting part geometry",
+      "severity": "Major",
+      "location": "Left side near dimensions 6.9 and 20.0 on the drawing",
+      "affected_items": [],
+      "cluster_id": "comparison_slide_002_cluster_001",
+      "slide": "comparison_slide_002",
+      "crop_path": "output\\crops\\routing\\comparison_slide_002_cluster_001.png",
+      "quality_score": 51.96
+    },
+    {
+      "error_category": "Others",
+      "description": "Unable to classify error",
+      "severity": "Minor",
+      "location": "Unknown",
+      "affected_items": [],
+      "cluster_id": "comparison_slide_002_cluster_002",
+      "slide": "comparison_slide_002",
+      "crop_path": "output\\crops\\routing\\comparison_slide_002_cluster_002.png",
+      "quality_score": 51.54
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Unnecessary dimension for 'chopping edge' specified.",
+      "severity": "Minor",
+      "location": "On the dimension line related to the 'chopping edge' area.",
+      "affected_items": [
+        "Chopping edge dimension"
+      ],
+      "cluster_id": "comparison_slide_002_cluster_003",
+      "slide": "comparison_slide_002",
+      "crop_path": "output\\crops\\routing\\comparison_slide_002_cluster_003.png",
+      "quality_score": 45.58
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Unnecessary dimension on chopping edge marked as 'dim not req'",
+      "severity": "Major",
+      "location": "Right side of the drawing, near contact surface dimensions (6.9, 24.5)",
+      "affected_items": [],
+      "cluster_id": "comparison_slide_002_cluster_004",
+      "slide": "comparison_slide_002",
+      "crop_path": "output\\crops\\routing\\comparison_slide_002_cluster_004.png",
+      "quality_score": 45.37
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Incorrectly applied dimension 'Cut dim 20.0' with note about ordinate not required where specified.",
+      "severity": "Critical",
+      "location": "Dimension line for cut dim 20.0",
+      "affected_items": [],
+      "cluster_id": "comparison_slide_002_cluster_005",
+      "slide": "comparison_slide_002",
+      "crop_path": "output\\crops\\routing\\comparison_slide_002_cluster_005.png",
+      "quality_score": 52.02
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Incorrectly indicating that a cut dimension (cut dim) with value 20.0 is stated as 'start not req here', which misrepresents dimensional requirements.",
+      "severity": "Major",
+      "location": "Middle section of the drawing, within the green text box labeled 'Cut dim 20.0 ordinate given... start not req here'",
+      "affected_items": [],
+      "cluster_id": "comparison_slide_002_cluster_006",
+      "slide": "comparison_slide_002",
+      "crop_path": "output\\crops\\routing\\comparison_slide_002_cluster_006.png",
+      "quality_score": 52.81
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Red marks indicate incorrect dimensional values on the drawing, affecting the specified feature dimensions.",
+      "severity": "Critical",
+      "location": "On the main drawing body near dimension references 6.9 and 20.0",
+      "affected_items": [
+        "Dimensional reference for the feature"
+      ],
+      "cluster_id": "slide_002_cluster_001",
+      "slide": "slide_002",
+      "crop_path": "output\\crops\\routing\\slide_002_cluster_001.png",
+      "quality_score": 51.96
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Incorrect dimensioning for chopping edge; dimension not required but incorrectly applied.",
+      "severity": "Major",
+      "location": "Right-side contact surface area with associated dimensions near 'CONTACT SURFACE' label",
+      "affected_items": [],
+      "cluster_id": "slide_002_cluster_002",
+      "slide": "slide_002",
+      "crop_path": "output\\crops\\routing\\slide_002_cluster_002.png",
+      "quality_score": 45.58
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "A dimension (cut dim) is incorrectly labeled with '20.0 ordinate given' when it should not require start here.",
+      "severity": "Critical",
+      "location": "In the green note box labeled 'Cut dim 20.0 ordinate given, start not req here'",
+      "affected_items": [],
+      "cluster_id": "slide_002_cluster_003",
+      "slide": "slide_002",
+      "crop_path": "output\\crops\\routing\\slide_002_cluster_003.png",
+      "quality_score": 52.02
+    },
+    {
+      "error_category": "Dimensions Wrong",
+      "description": "Incorrect use of double decimal in dimension value (should be single decimal) indicated by red mark on 'TO' area with note 'Put double decimal.'",
+      "severity": "Major",
+      "location": "Dimension value '20.0' and associated annotation box near the 'TO' label",
+      "affected_items": [
+        "Dimension text '20.0'",
+        "Annotation box 'Put double decimal.'"
+      ],
+      "cluster_id": "slide_004_cluster_001",
+      "slide": "slide_004",
+      "crop_path": "output\\crops\\routing\\slide_004_cluster_001.png",
+      "quality_score": 40.05
+    },
+    {
+      "error_category": "BOM",
+      "description": "Incorrect text \"-LR\" in UNIT NO field under BOM section, mislabeling unit number.",
+      "severity": "Major",
+      "location": "UNIT NO row of BOM table area",
+      "affected_items": [
+        "U06 -LR (unit number entry)"
+      ],
+      "cluster_id": "slide_006_cluster_001",
+      "slide": "slide_006",
+      "crop_path": "output\\crops\\routing\\slide_006_cluster_001.png",
+      "quality_score": 42.5
+    },
+    {
+      "error_category": "BOM (Bill of Materials)",
+      "description": "Red mark indicating an error in the Bill of Materials section, specifically affecting the DESTACO material entry under the MATERIAL column.",
+      "severity": "Major",
+      "location": "BOM table, within the row for DESTACO material under the MATERIAL field",
+      "affected_items": [
+        "DESTACO material entry"
+      ],
+      "cluster_id": "slide_007_cluster_002",
+      "slide": "slide_007",
+      "crop_path": "output\\crops\\routing\\slide_007_cluster_002.png",
+      "quality_score": 41.88
+    },
+    {
+      "error_category": "BOM (Bill of Materials)",
+      "description": "The CSG (Component Structure Graph) related area in the Bill of Materials table has an error.",
+      "severity": "Major",
+      "location": "BOM table, CSG-related cell area",
+      "affected_items": [],
+      "cluster_id": "slide_008_cluster_001",
+      "slide": "slide_008",
+      "crop_path": "output\\crops\\routing\\slide_008_cluster_001.png",
+      "quality_score": 47.01
+    },
+    {
+      "error_category": "Dittos",
+      "description": "Incorrect component names 'NC Finger' and 'Blade' in the BOM table's NAME column for rows 1.",
+      "severity": "Critical",
+      "location": "BOM table, Name column",
+      "affected_items": [
+        "NC Finger row",
+        "Blade row"
+      ],
+      "cluster_id": "slide_008_cluster_002",
+      "slide": "slide_008",
+      "crop_path": "output\\crops\\routing\\slide_008_cluster_002.png",
+      "quality_score": 54.29
+    }
+  ],
+  "stats": {
+    "total": 14,
+    "elapsed_seconds": 3476.743589,
+    "avg_seconds_per_image": 248.3388277857143
+  }
+}

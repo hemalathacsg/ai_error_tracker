@@ -1,0 +1,1425 @@
+{
+  "comparison_slide_001": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\comparison_slide_001_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "comparison_slide_001_red_001",
+        "bbox": [
+          5350,
+          1593,
+          47,
+          84
+        ],
+        "center": [
+          5373,
+          1635
+        ],
+        "area": 3948,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_002",
+        "bbox": [
+          5586,
+          1557,
+          22,
+          42
+        ],
+        "center": [
+          5597,
+          1578
+        ],
+        "area": 924,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_003",
+        "bbox": [
+          2583,
+          1556,
+          24,
+          42
+        ],
+        "center": [
+          2595,
+          1577
+        ],
+        "area": 1008,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_004",
+        "bbox": [
+          5494,
+          1550,
+          21,
+          33
+        ],
+        "center": [
+          5504,
+          1566
+        ],
+        "area": 693,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_005",
+        "bbox": [
+          2257,
+          1492,
+          75,
+          101
+        ],
+        "center": [
+          2294,
+          1542
+        ],
+        "area": 7575,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_006",
+        "bbox": [
+          2487,
+          1332,
+          38,
+          54
+        ],
+        "center": [
+          2506,
+          1359
+        ],
+        "area": 2052,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_007",
+        "bbox": [
+          2177,
+          1308,
+          303,
+          262
+        ],
+        "center": [
+          2328,
+          1439
+        ],
+        "area": 79386,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_008",
+        "bbox": [
+          5180,
+          1298,
+          297,
+          273
+        ],
+        "center": [
+          5328,
+          1434
+        ],
+        "area": 81081,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_001_red_009",
+        "bbox": [
+          55,
+          15,
+          15,
+          24
+        ],
+        "center": [
+          62,
+          27
+        ],
+        "area": 360,
+        "confidence": "medium"
+      }
+    ],
+    "total_marks": 9,
+    "rejection_stats": {
+      "rectangles": 2,
+      "uniform": 3,
+      "ui_stroke": 6
+    }
+  },
+  "comparison_slide_002": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\comparison_slide_002_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "comparison_slide_002_red_001",
+        "bbox": [
+          4304,
+          694,
+          32,
+          42
+        ],
+        "center": [
+          4320,
+          715
+        ],
+        "area": 1344,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_002",
+        "bbox": [
+          1304,
+          694,
+          32,
+          42
+        ],
+        "center": [
+          1320,
+          715
+        ],
+        "area": 1344,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_003",
+        "bbox": [
+          4247,
+          687,
+          63,
+          41
+        ],
+        "center": [
+          4278,
+          707
+        ],
+        "area": 2583,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_004",
+        "bbox": [
+          1247,
+          687,
+          63,
+          41
+        ],
+        "center": [
+          1278,
+          707
+        ],
+        "area": 2583,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_005",
+        "bbox": [
+          3072,
+          626,
+          684,
+          218
+        ],
+        "center": [
+          3414,
+          735
+        ],
+        "area": 149112,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_006",
+        "bbox": [
+          72,
+          626,
+          684,
+          218
+        ],
+        "center": [
+          414,
+          735
+        ],
+        "area": 149112,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_007",
+        "bbox": [
+          3836,
+          588,
+          53,
+          10
+        ],
+        "center": [
+          3862,
+          593
+        ],
+        "area": 530,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_008",
+        "bbox": [
+          836,
+          588,
+          54,
+          10
+        ],
+        "center": [
+          863,
+          593
+        ],
+        "area": 540,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_009",
+        "bbox": [
+          3765,
+          587,
+          26,
+          21
+        ],
+        "center": [
+          3778,
+          597
+        ],
+        "area": 546,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_010",
+        "bbox": [
+          764,
+          587,
+          27,
+          21
+        ],
+        "center": [
+          777,
+          597
+        ],
+        "area": 567,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_011",
+        "bbox": [
+          3806,
+          583,
+          43,
+          41
+        ],
+        "center": [
+          3827,
+          603
+        ],
+        "area": 1763,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_012",
+        "bbox": [
+          806,
+          583,
+          43,
+          42
+        ],
+        "center": [
+          827,
+          604
+        ],
+        "area": 1806,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_013",
+        "bbox": [
+          4256,
+          536,
+          11,
+          147
+        ],
+        "center": [
+          4261,
+          609
+        ],
+        "area": 1617,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_014",
+        "bbox": [
+          1256,
+          536,
+          11,
+          147
+        ],
+        "center": [
+          1261,
+          609
+        ],
+        "area": 1617,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_015",
+        "bbox": [
+          4109,
+          511,
+          14,
+          25
+        ],
+        "center": [
+          4116,
+          523
+        ],
+        "area": 350,
+        "confidence": "medium"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_016",
+        "bbox": [
+          1109,
+          511,
+          14,
+          25
+        ],
+        "center": [
+          1116,
+          523
+        ],
+        "area": 350,
+        "confidence": "medium"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_017",
+        "bbox": [
+          4083,
+          508,
+          27,
+          35
+        ],
+        "center": [
+          4096,
+          525
+        ],
+        "area": 945,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_018",
+        "bbox": [
+          1082,
+          508,
+          28,
+          35
+        ],
+        "center": [
+          1096,
+          525
+        ],
+        "area": 980,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_019",
+        "bbox": [
+          4125,
+          498,
+          32,
+          53
+        ],
+        "center": [
+          4141,
+          524
+        ],
+        "area": 1696,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_020",
+        "bbox": [
+          1125,
+          498,
+          32,
+          53
+        ],
+        "center": [
+          1141,
+          524
+        ],
+        "area": 1696,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_021",
+        "bbox": [
+          4149,
+          491,
+          27,
+          52
+        ],
+        "center": [
+          4162,
+          517
+        ],
+        "area": 1404,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_022",
+        "bbox": [
+          1149,
+          491,
+          27,
+          52
+        ],
+        "center": [
+          1162,
+          517
+        ],
+        "area": 1404,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_023",
+        "bbox": [
+          4789,
+          475,
+          28,
+          39
+        ],
+        "center": [
+          4803,
+          494
+        ],
+        "area": 1092,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_024",
+        "bbox": [
+          1788,
+          475,
+          29,
+          39
+        ],
+        "center": [
+          1802,
+          494
+        ],
+        "area": 1131,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_025",
+        "bbox": [
+          4818,
+          464,
+          38,
+          49
+        ],
+        "center": [
+          4837,
+          488
+        ],
+        "area": 1862,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_026",
+        "bbox": [
+          1818,
+          464,
+          38,
+          49
+        ],
+        "center": [
+          1837,
+          488
+        ],
+        "area": 1862,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_027",
+        "bbox": [
+          4894,
+          462,
+          28,
+          51
+        ],
+        "center": [
+          4908,
+          487
+        ],
+        "area": 1428,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_028",
+        "bbox": [
+          1894,
+          462,
+          28,
+          51
+        ],
+        "center": [
+          1908,
+          487
+        ],
+        "area": 1428,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_029",
+        "bbox": [
+          4813,
+          438,
+          32,
+          34
+        ],
+        "center": [
+          4829,
+          455
+        ],
+        "area": 1088,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_030",
+        "bbox": [
+          1813,
+          437,
+          32,
+          35
+        ],
+        "center": [
+          1829,
+          454
+        ],
+        "area": 1120,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_031",
+        "bbox": [
+          4854,
+          432,
+          32,
+          32
+        ],
+        "center": [
+          4870,
+          448
+        ],
+        "area": 1024,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_032",
+        "bbox": [
+          1854,
+          432,
+          32,
+          32
+        ],
+        "center": [
+          1870,
+          448
+        ],
+        "area": 1024,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_033",
+        "bbox": [
+          4630,
+          424,
+          131,
+          113
+        ],
+        "center": [
+          4695,
+          480
+        ],
+        "area": 14803,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_034",
+        "bbox": [
+          1630,
+          424,
+          131,
+          114
+        ],
+        "center": [
+          1695,
+          481
+        ],
+        "area": 14934,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_035",
+        "bbox": [
+          4070,
+          389,
+          30,
+          38
+        ],
+        "center": [
+          4085,
+          408
+        ],
+        "area": 1140,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_036",
+        "bbox": [
+          1070,
+          389,
+          30,
+          38
+        ],
+        "center": [
+          1085,
+          408
+        ],
+        "area": 1140,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_037",
+        "bbox": [
+          4018,
+          387,
+          60,
+          61
+        ],
+        "center": [
+          4048,
+          417
+        ],
+        "area": 3660,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_038",
+        "bbox": [
+          1018,
+          387,
+          60,
+          61
+        ],
+        "center": [
+          1048,
+          417
+        ],
+        "area": 3660,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_039",
+        "bbox": [
+          4092,
+          385,
+          28,
+          59
+        ],
+        "center": [
+          4106,
+          414
+        ],
+        "area": 1652,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_040",
+        "bbox": [
+          1092,
+          385,
+          28,
+          59
+        ],
+        "center": [
+          1106,
+          414
+        ],
+        "area": 1652,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_041",
+        "bbox": [
+          4745,
+          236,
+          64,
+          69
+        ],
+        "center": [
+          4777,
+          270
+        ],
+        "area": 4416,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_042",
+        "bbox": [
+          1745,
+          236,
+          64,
+          69
+        ],
+        "center": [
+          1777,
+          270
+        ],
+        "area": 4416,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_043",
+        "bbox": [
+          4898,
+          166,
+          375,
+          287
+        ],
+        "center": [
+          5085,
+          309
+        ],
+        "area": 107625,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_044",
+        "bbox": [
+          1898,
+          166,
+          375,
+          287
+        ],
+        "center": [
+          2085,
+          309
+        ],
+        "area": 107625,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "comparison_slide_002_red_045",
+        "bbox": [
+          55,
+          15,
+          15,
+          24
+        ],
+        "center": [
+          62,
+          27
+        ],
+        "area": 360,
+        "confidence": "medium"
+      }
+    ],
+    "total_marks": 45,
+    "rejection_stats": {
+      "rectangles": 18,
+      "uniform": 0,
+      "ui_stroke": 6
+    }
+  },
+  "comparison_slide_003": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\comparison_slide_003_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "comparison_slide_003_red_001",
+        "bbox": [
+          55,
+          15,
+          15,
+          24
+        ],
+        "center": [
+          62,
+          27
+        ],
+        "area": 360,
+        "confidence": "medium"
+      }
+    ],
+    "total_marks": 1,
+    "rejection_stats": {
+      "rectangles": 4,
+      "uniform": 0,
+      "ui_stroke": 2
+    }
+  },
+  "slide_001": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_001_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "slide_001_red_001",
+        "bbox": [
+          2361,
+          1590,
+          39,
+          83
+        ],
+        "center": [
+          2380,
+          1631
+        ],
+        "area": 3237,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_001_red_002",
+        "bbox": [
+          2301,
+          1390,
+          127,
+          93
+        ],
+        "center": [
+          2364,
+          1436
+        ],
+        "area": 11811,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_001_red_003",
+        "bbox": [
+          2385,
+          1358,
+          59,
+          62
+        ],
+        "center": [
+          2414,
+          1389
+        ],
+        "area": 3658,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_001_red_004",
+        "bbox": [
+          2182,
+          1334,
+          193,
+          235
+        ],
+        "center": [
+          2278,
+          1451
+        ],
+        "area": 45355,
+        "confidence": "high"
+      }
+    ],
+    "total_marks": 4,
+    "rejection_stats": {
+      "rectangles": 1,
+      "uniform": 0,
+      "ui_stroke": 2
+    }
+  },
+  "slide_002": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_002_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "slide_002_red_001",
+        "bbox": [
+          1304,
+          694,
+          32,
+          42
+        ],
+        "center": [
+          1320,
+          715
+        ],
+        "area": 1344,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_002",
+        "bbox": [
+          1247,
+          687,
+          63,
+          41
+        ],
+        "center": [
+          1278,
+          707
+        ],
+        "area": 2583,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_003",
+        "bbox": [
+          72,
+          626,
+          684,
+          218
+        ],
+        "center": [
+          414,
+          735
+        ],
+        "area": 149112,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_004",
+        "bbox": [
+          836,
+          589,
+          53,
+          9
+        ],
+        "center": [
+          862,
+          593
+        ],
+        "area": 477,
+        "confidence": "medium"
+      },
+      {
+        "mark_id": "slide_002_red_005",
+        "bbox": [
+          765,
+          587,
+          25,
+          21
+        ],
+        "center": [
+          777,
+          597
+        ],
+        "area": 525,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_006",
+        "bbox": [
+          806,
+          583,
+          43,
+          41
+        ],
+        "center": [
+          827,
+          603
+        ],
+        "area": 1763,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_007",
+        "bbox": [
+          1256,
+          536,
+          11,
+          146
+        ],
+        "center": [
+          1261,
+          609
+        ],
+        "area": 1606,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_008",
+        "bbox": [
+          1109,
+          511,
+          14,
+          25
+        ],
+        "center": [
+          1116,
+          523
+        ],
+        "area": 350,
+        "confidence": "medium"
+      },
+      {
+        "mark_id": "slide_002_red_009",
+        "bbox": [
+          1083,
+          508,
+          27,
+          35
+        ],
+        "center": [
+          1096,
+          525
+        ],
+        "area": 945,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_010",
+        "bbox": [
+          1125,
+          498,
+          32,
+          52
+        ],
+        "center": [
+          1141,
+          524
+        ],
+        "area": 1664,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_011",
+        "bbox": [
+          1149,
+          491,
+          27,
+          53
+        ],
+        "center": [
+          1162,
+          517
+        ],
+        "area": 1431,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_012",
+        "bbox": [
+          1789,
+          475,
+          28,
+          38
+        ],
+        "center": [
+          1803,
+          494
+        ],
+        "area": 1064,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_013",
+        "bbox": [
+          1819,
+          464,
+          37,
+          49
+        ],
+        "center": [
+          1837,
+          488
+        ],
+        "area": 1813,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_014",
+        "bbox": [
+          1894,
+          462,
+          28,
+          51
+        ],
+        "center": [
+          1908,
+          487
+        ],
+        "area": 1428,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_015",
+        "bbox": [
+          1813,
+          438,
+          32,
+          34
+        ],
+        "center": [
+          1829,
+          455
+        ],
+        "area": 1088,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_016",
+        "bbox": [
+          1854,
+          432,
+          32,
+          32
+        ],
+        "center": [
+          1870,
+          448
+        ],
+        "area": 1024,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_017",
+        "bbox": [
+          1630,
+          425,
+          131,
+          112
+        ],
+        "center": [
+          1695,
+          481
+        ],
+        "area": 14672,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_018",
+        "bbox": [
+          1070,
+          389,
+          30,
+          37
+        ],
+        "center": [
+          1085,
+          407
+        ],
+        "area": 1110,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_019",
+        "bbox": [
+          1018,
+          387,
+          59,
+          62
+        ],
+        "center": [
+          1047,
+          418
+        ],
+        "area": 3658,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_020",
+        "bbox": [
+          1092,
+          385,
+          27,
+          59
+        ],
+        "center": [
+          1105,
+          414
+        ],
+        "area": 1593,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_021",
+        "bbox": [
+          1745,
+          236,
+          64,
+          69
+        ],
+        "center": [
+          1777,
+          270
+        ],
+        "area": 4416,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_002_red_022",
+        "bbox": [
+          1898,
+          166,
+          375,
+          287
+        ],
+        "center": [
+          2085,
+          309
+        ],
+        "area": 107625,
+        "confidence": "high"
+      }
+    ],
+    "total_marks": 22,
+    "rejection_stats": {
+      "rectangles": 9,
+      "uniform": 0,
+      "ui_stroke": 2
+    }
+  },
+  "slide_003": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_003_red_mask.png",
+    "red_marks": [],
+    "total_marks": 0,
+    "rejection_stats": {
+      "rectangles": 2,
+      "uniform": 0,
+      "ui_stroke": 0
+    }
+  },
+  "slide_004": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_004_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "slide_004_red_001",
+        "bbox": [
+          1325,
+          1301,
+          555,
+          124
+        ],
+        "center": [
+          1602,
+          1363
+        ],
+        "area": 68820,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_004_red_002",
+        "bbox": [
+          1912,
+          1260,
+          33,
+          36
+        ],
+        "center": [
+          1928,
+          1278
+        ],
+        "area": 1188,
+        "confidence": "high"
+      }
+    ],
+    "total_marks": 2,
+    "rejection_stats": {
+      "rectangles": 7,
+      "uniform": 0,
+      "ui_stroke": 0
+    }
+  },
+  "slide_005": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_005_red_mask.png",
+    "red_marks": [],
+    "total_marks": 0,
+    "rejection_stats": {
+      "rectangles": 1,
+      "uniform": 0,
+      "ui_stroke": 0
+    }
+  },
+  "slide_006": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_006_red_mask.png",
+    "red_marks": [],
+    "total_marks": 0,
+    "rejection_stats": {
+      "rectangles": 1,
+      "uniform": 0,
+      "ui_stroke": 1
+    }
+  },
+  "slide_007": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_007_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "slide_007_red_001",
+        "bbox": [
+          2515,
+          457,
+          194,
+          107
+        ],
+        "center": [
+          2612,
+          510
+        ],
+        "area": 20758,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_007_red_002",
+        "bbox": [
+          1991,
+          213,
+          76,
+          52
+        ],
+        "center": [
+          2029,
+          239
+        ],
+        "area": 3952,
+        "confidence": "high"
+      }
+    ],
+    "total_marks": 2,
+    "rejection_stats": {
+      "rectangles": 1,
+      "uniform": 0,
+      "ui_stroke": 1
+    }
+  },
+  "slide_008": {
+    "source_mask": "C:\\CSG-Projects\\AI Error Tracker\\output\\detections\\2D-QC_T100309-U06-LR-001_SM_With-short-Codes\\slide_008_red_mask.png",
+    "red_marks": [
+      {
+        "mark_id": "slide_008_red_001",
+        "bbox": [
+          2444,
+          375,
+          234,
+          78
+        ],
+        "center": [
+          2561,
+          414
+        ],
+        "area": 18252,
+        "confidence": "high"
+      },
+      {
+        "mark_id": "slide_008_red_002",
+        "bbox": [
+          1075,
+          339,
+          491,
+          445
+        ],
+        "center": [
+          1320,
+          561
+        ],
+        "area": 218495,
+        "confidence": "high"
+      }
+    ],
+    "total_marks": 2,
+    "rejection_stats": {
+      "rectangles": 3,
+      "uniform": 0,
+      "ui_stroke": 0
+    }
+  }
+}
