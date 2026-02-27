@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+error_tracker_venv/
+.venv/
+venv/
+env/
+
+# Outputs (VERY IMPORTANT)
+output/
+input/
+*.png
+*.jpg
+*.jpeg
+
+# llama binaries
+llama.cpp/*.dll
+llama.cpp/*.exe
+
+# OS
+.DS_Store
+Thumbs.db
